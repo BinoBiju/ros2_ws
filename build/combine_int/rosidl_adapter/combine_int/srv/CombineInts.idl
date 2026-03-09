@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from combine_int/srv/CombineInts.srv
+// generated code does not contain a copyright notice
+
+
+module combine_int {
+  module srv {
+    struct CombineInts_Request {
+      int32 number;
+
+      string text;
+    };
+    struct CombineInts_Response {
+      string result;
+    };
+  };
+};

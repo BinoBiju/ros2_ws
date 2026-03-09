@@ -1,0 +1,8 @@
+setup.py
+string_message/__init__.py
+string_message.egg-info/PKG-INFO
+string_message.egg-info/SOURCES.txt
+string_message.egg-info/dependency_links.txt
+string_message.egg-info/top_level.txt
+string_message/srv/__init__.py
+string_message/srv/_hello_message.py

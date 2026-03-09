@@ -1,0 +1,4 @@
+[console_scripts]
+cons = custom_msg_py.custom_serv:main
+sins = custom_msg_py.custom_sub:main
+

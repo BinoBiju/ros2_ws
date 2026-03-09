@@ -1,0 +1,8 @@
+setup.py
+odded_numbers/__init__.py
+odded_numbers.egg-info/PKG-INFO
+odded_numbers.egg-info/SOURCES.txt
+odded_numbers.egg-info/dependency_links.txt
+odded_numbers.egg-info/top_level.txt
+odded_numbers/srv/__init__.py
+odded_numbers/srv/_get_odd_even.py

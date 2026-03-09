@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/filter_number/filter_number.egg-info/PKG-INFO
+../../build/filter_number/filter_number.egg-info/SOURCES.txt
+../../build/filter_number/filter_number.egg-info/dependency_links.txt
+../../build/filter_number/filter_number.egg-info/entry_points.txt
+../../build/filter_number/filter_number.egg-info/requires.txt
+../../build/filter_number/filter_number.egg-info/top_level.txt
+../../build/filter_number/filter_number.egg-info/zip-safe
+filter_number/__init__.py
+filter_number/filt_cln.py
+filter_number/filt_ser.py
+resource/filter_number
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

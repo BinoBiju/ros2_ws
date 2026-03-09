@@ -1,0 +1,4 @@
+[console_scripts]
+bino = py_pubsub.uppercase:main
+bino_sub = py_pubsub.lowercase:main
+

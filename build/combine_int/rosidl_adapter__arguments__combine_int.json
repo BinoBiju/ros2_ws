@@ -1,0 +1,6 @@
+{
+  "package_name": "combine_int",
+  "non_idl_tuples": [
+    "/home/bino/ros2_ws/src/combine_int:srv/CombineInts.srv"
+  ]
+}

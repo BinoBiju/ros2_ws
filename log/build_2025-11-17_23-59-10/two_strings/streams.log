@@ -1,0 +1,151 @@
+[0.028s] Invoking command in '/home/bino/ros2_ws/build/two_strings': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/two_strings -- -j2 -l2
+[0.339s] [  3%] Built target two_strings__cpp
+[0.482s] [ 12%] Built target two_strings__rosidl_generator_c
+[0.616s] [ 12%] Built target ament_cmake_python_copy_two_strings
+[0.716s] [ 22%] Built target two_strings__rosidl_typesupport_cpp
+[0.792s] [ 32%] Built target two_strings__rosidl_typesupport_fastrtps_c
+[0.852s] [ 41%] Built target two_strings__rosidl_typesupport_introspection_c
+[0.917s] [ 51%] Built target two_strings__rosidl_typesupport_c
+[1.002s] [ 61%] Built target two_strings__rosidl_typesupport_fastrtps_cpp
+[1.086s] [ 70%] Built target two_strings__rosidl_typesupport_introspection_cpp
+[2.112s] running egg_info
+[2.117s] writing two_strings.egg-info/PKG-INFO
+[2.119s] writing dependency_links to two_strings.egg-info/dependency_links.txt
+[2.119s] writing top-level names to two_strings.egg-info/top_level.txt
+[2.126s] reading manifest file 'two_strings.egg-info/SOURCES.txt'
+[2.130s] writing manifest file 'two_strings.egg-info/SOURCES.txt'
+[2.227s] [ 70%] Built target ament_cmake_python_build_two_strings_egg
+[2.270s] [ 70%] Built target two_strings
+[2.322s] [ 74%] Built target two_strings__py
+[2.361s] [ 80%] Built target two_strings__rosidl_generator_py
+[2.429s] [ 87%] Built target two_strings__rosidl_typesupport_fastrtps_c__pyext
+[2.496s] [ 93%] Built target two_strings__rosidl_typesupport_introspection_c__pyext
+[2.570s] [100%] Built target two_strings__rosidl_typesupport_c__pyext
+[2.600s] Invoked command in '/home/bino/ros2_ws/build/two_strings' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/two_strings -- -j2 -l2
+[2.614s] Invoking command in '/home/bino/ros2_ws/build/two_strings': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/two_strings
+[2.632s] -- Install configuration: ""
+[2.633s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/ament_index/resource_index/rosidl_interfaces/two_strings
+[2.634s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings
+[2.634s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/msg
+[2.635s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/msg/rosidl_generator_c__visibility_control.h
+[2.637s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv
+[2.637s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/two_stringed.h
+[2.637s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail
+[2.638s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__struct.h
+[2.638s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__functions.h
+[2.638s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__functions.c
+[2.638s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__type_support.h
+[2.638s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/environment/library_path.sh
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/environment/library_path.dsv
+[2.644s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/lib/libtwo_strings__rosidl_generator_c.so
+[2.644s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings
+[2.646s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/msg
+[2.646s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.648s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv
+[2.649s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail
+[2.649s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__rosidl_typesupport_fastrtps_c.h
+[2.650s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/lib/libtwo_strings__rosidl_typesupport_fastrtps_c.so
+[2.650s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/msg
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__type_support.c
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__rosidl_typesupport_introspection_c.h
+[2.652s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/lib/libtwo_strings__rosidl_typesupport_introspection_c.so
+[2.653s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/lib/libtwo_strings__rosidl_typesupport_c.so
+[2.654s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings
+[2.654s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/msg
+[2.655s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.655s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv
+[2.656s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail
+[2.656s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__struct.hpp
+[2.656s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__builder.hpp
+[2.656s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__type_support.hpp
+[2.656s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__traits.hpp
+[2.656s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/two_stringed.hpp
+[2.657s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings
+[2.657s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/msg
+[2.657s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.657s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv
+[2.657s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail
+[2.658s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__rosidl_typesupport_fastrtps_cpp.hpp
+[2.658s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/dds_fastrtps
+[2.660s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/lib/libtwo_strings__rosidl_typesupport_fastrtps_cpp.so
+[2.661s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings
+[2.661s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv
+[2.662s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail
+[2.662s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__rosidl_typesupport_introspection_cpp.hpp
+[2.663s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/include/two_strings/two_strings/srv/detail/two_stringed__type_support.cpp
+[2.666s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/lib/libtwo_strings__rosidl_typesupport_introspection_cpp.so
+[2.668s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/lib/libtwo_strings__rosidl_typesupport_cpp.so
+[2.669s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/environment/pythonpath.sh
+[2.670s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/environment/pythonpath.dsv
+[2.670s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings-0.0.0-py3.10.egg-info
+[2.670s] -- Installing: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings-0.0.0-py3.10.egg-info/PKG-INFO
+[2.671s] -- Installing: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.672s] -- Installing: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.673s] -- Installing: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings-0.0.0-py3.10.egg-info/top_level.txt
+[2.673s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings
+[2.677s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/two_strings_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.681s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/__init__.py
+[2.682s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/_two_strings_s.ep.rosidl_typesupport_c.c
+[2.682s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/_two_strings_s.ep.rosidl_typesupport_introspection_c.c
+[2.684s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/srv
+[2.684s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/srv/__init__.py
+[2.684s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/srv/_two_stringed_s.c
+[2.684s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/srv/_two_stringed.py
+[2.685s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/two_strings_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.685s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/_two_strings_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.687s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/libtwo_strings__rosidl_generator_py.so
+[2.687s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/two_strings_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.804s] Listing '/home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings'...
+[2.805s] Listing '/home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/srv'...
+[2.810s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/two_strings_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.811s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/two_strings_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.815s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages/two_strings/two_strings_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.820s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/lib/libtwo_strings__rosidl_generator_py.so
+[2.823s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/srv/TwoStringed.idl
+[2.823s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/srv/TwoStringed.srv
+[2.823s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/srv/TwoStringed_Request.msg
+[2.823s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/srv/TwoStringed_Response.msg
+[2.823s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/ament_index/resource_index/package_run_dependencies/two_strings
+[2.823s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/ament_index/resource_index/parent_prefix_path/two_strings
+[2.824s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/environment/ament_prefix_path.sh
+[2.824s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/environment/ament_prefix_path.dsv
+[2.824s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/environment/path.sh
+[2.824s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/environment/path.dsv
+[2.828s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/local_setup.bash
+[2.829s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/local_setup.sh
+[2.829s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/local_setup.zsh
+[2.830s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/local_setup.dsv
+[2.830s] -- Installing: /home/bino/ros2_ws/install/two_strings/share/two_strings/package.dsv
+[2.830s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/ament_index/resource_index/packages/two_strings
+[2.831s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/export_two_strings__rosidl_generator_cExport.cmake
+[2.831s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/export_two_strings__rosidl_generator_cExport-noconfig.cmake
+[2.832s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/export_two_strings__rosidl_typesupport_fastrtps_cExport.cmake
+[2.833s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/export_two_strings__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.833s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/two_strings__rosidl_typesupport_introspection_cExport.cmake
+[2.833s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/two_strings__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.837s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/two_strings__rosidl_typesupport_cExport.cmake
+[2.838s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/two_strings__rosidl_typesupport_cExport-noconfig.cmake
+[2.838s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/export_two_strings__rosidl_generator_cppExport.cmake
+[2.841s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/export_two_strings__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.841s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/export_two_strings__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.841s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/two_strings__rosidl_typesupport_introspection_cppExport.cmake
+[2.842s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/two_strings__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.842s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/two_strings__rosidl_typesupport_cppExport.cmake
+[2.842s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/two_strings__rosidl_typesupport_cppExport-noconfig.cmake
+[2.846s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/export_two_strings__rosidl_generator_pyExport.cmake
+[2.846s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/export_two_strings__rosidl_generator_pyExport-noconfig.cmake
+[2.846s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/rosidl_cmake-extras.cmake
+[2.846s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.846s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/ament_cmake_export_libraries-extras.cmake
+[2.847s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/ament_cmake_export_targets-extras.cmake
+[2.847s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.847s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.847s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.847s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/two_stringsConfig.cmake
+[2.847s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/cmake/two_stringsConfig-version.cmake
+[2.847s] -- Up-to-date: /home/bino/ros2_ws/install/two_strings/share/two_strings/package.xml
+[2.862s] Invoked command in '/home/bino/ros2_ws/build/two_strings' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/two_strings

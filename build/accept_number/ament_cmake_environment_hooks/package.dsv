@@ -1,0 +1,4 @@
+source;share/accept_number/local_setup.bash
+source;share/accept_number/local_setup.dsv
+source;share/accept_number/local_setup.sh
+source;share/accept_number/local_setup.zsh

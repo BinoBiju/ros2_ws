@@ -1,0 +1,22 @@
+[1.338s] Invoking command in '/home/bino/ros2_ws/src/dvlp_float': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/add_float:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/add_float/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/dvlp_float/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages:/home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dvlp_float build --build-base /home/bino/ros2_ws/build/dvlp_float/build install --record /home/bino/ros2_ws/build/dvlp_float/install.log --single-version-externally-managed install_data
+[1.775s] running egg_info
+[1.777s] writing ../../build/dvlp_float/dvlp_float.egg-info/PKG-INFO
+[1.778s] writing dependency_links to ../../build/dvlp_float/dvlp_float.egg-info/dependency_links.txt
+[1.779s] writing entry points to ../../build/dvlp_float/dvlp_float.egg-info/entry_points.txt
+[1.779s] writing requirements to ../../build/dvlp_float/dvlp_float.egg-info/requires.txt
+[1.779s] writing top-level names to ../../build/dvlp_float/dvlp_float.egg-info/top_level.txt
+[1.785s] reading manifest file '../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt'
+[1.787s] writing manifest file '../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt'
+[1.787s] running build
+[1.788s] running build_py
+[1.790s] running install
+[1.791s] running install_lib
+[1.795s] running install_data
+[1.796s] running install_egg_info
+[1.801s] removing '/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float-0.0.0-py3.10.egg-info' (and everything under it)
+[1.802s] Copying ../../build/dvlp_float/dvlp_float.egg-info to /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float-0.0.0-py3.10.egg-info
+[1.804s] running install_scripts
+[1.858s] Installing key_server script to /home/bino/ros2_ws/install/dvlp_float/lib/dvlp_float
+[1.860s] Installing sey_client script to /home/bino/ros2_ws/install/dvlp_float/lib/dvlp_float
+[1.861s] writing list of installed files to '/home/bino/ros2_ws/build/dvlp_float/install.log'
+[1.978s] Invoked command in '/home/bino/ros2_ws/src/dvlp_float' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/add_float:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/add_float/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/dvlp_float/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages:/home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dvlp_float build --build-base /home/bino/ros2_ws/build/dvlp_float/build install --record /home/bino/ros2_ws/build/dvlp_float/install.log --single-version-externally-managed install_data

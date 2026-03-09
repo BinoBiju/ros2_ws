@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/success_bool/success_bool.egg-info/PKG-INFO
+../../build/success_bool/success_bool.egg-info/SOURCES.txt
+../../build/success_bool/success_bool.egg-info/dependency_links.txt
+../../build/success_bool/success_bool.egg-info/entry_points.txt
+../../build/success_bool/success_bool.egg-info/requires.txt
+../../build/success_bool/success_bool.egg-info/top_level.txt
+../../build/success_bool/success_bool.egg-info/zip-safe
+resource/success_bool
+success_bool/__init__.py
+success_bool/bool_clin.py
+success_bool/bool_srv.py
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

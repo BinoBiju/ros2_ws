@@ -1,0 +1,6 @@
+Invoking command in '/home/bino/ros2_ws/build/std_srvs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/std_srvs -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/std_srvs
+Invoked command in '/home/bino/ros2_ws/build/std_srvs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/std_srvs -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/std_srvs
+Invoking command in '/home/bino/ros2_ws/build/std_srvs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/std_srvs -- -j2 -l2
+Invoked command in '/home/bino/ros2_ws/build/std_srvs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/std_srvs -- -j2 -l2
+Invoking command in '/home/bino/ros2_ws/build/std_srvs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/std_srvs
+Invoked command in '/home/bino/ros2_ws/build/std_srvs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/std_srvs

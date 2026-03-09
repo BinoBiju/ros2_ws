@@ -1,0 +1,151 @@
+[0.061s] Invoking command in '/home/bino/ros2_ws/build/add_float': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/add_float -- -j2 -l2
+[0.600s] [  3%] Built target add_float__cpp
+[0.748s] [ 12%] Built target add_float__rosidl_generator_c
+[0.871s] [ 12%] Built target ament_cmake_python_copy_add_float
+[1.002s] [ 22%] Built target add_float__rosidl_typesupport_fastrtps_cpp
+[1.120s] [ 32%] Built target add_float__rosidl_typesupport_introspection_cpp
+[1.246s] [ 41%] Built target add_float__rosidl_typesupport_cpp
+[1.449s] [ 51%] Built target add_float__rosidl_typesupport_fastrtps_c
+[1.612s] [ 61%] Built target add_float__rosidl_typesupport_introspection_c
+[1.770s] [ 70%] Built target add_float__rosidl_typesupport_c
+[3.242s] running egg_info
+[3.250s] writing add_float.egg-info/PKG-INFO
+[3.250s] writing dependency_links to add_float.egg-info/dependency_links.txt
+[3.252s] writing top-level names to add_float.egg-info/top_level.txt
+[3.269s] reading manifest file 'add_float.egg-info/SOURCES.txt'
+[3.273s] writing manifest file 'add_float.egg-info/SOURCES.txt'
+[3.549s] [ 70%] Built target ament_cmake_python_build_add_float_egg
+[3.762s] [ 70%] Built target add_float
+[3.923s] [ 74%] Built target add_float__py
+[4.112s] [ 80%] Built target add_float__rosidl_generator_py
+[4.281s] [ 87%] Built target add_float__rosidl_typesupport_fastrtps_c__pyext
+[4.396s] [ 93%] Built target add_float__rosidl_typesupport_introspection_c__pyext
+[4.523s] [100%] Built target add_float__rosidl_typesupport_c__pyext
+[4.635s] Invoked command in '/home/bino/ros2_ws/build/add_float' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/add_float -- -j2 -l2
+[4.667s] Invoking command in '/home/bino/ros2_ws/build/add_float': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/add_float
+[4.713s] -- Install configuration: ""
+[4.736s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/ament_index/resource_index/rosidl_interfaces/add_float
+[4.746s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float
+[4.746s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/msg
+[4.749s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/msg/rosidl_generator_c__visibility_control.h
+[4.751s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv
+[4.754s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail
+[4.756s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__functions.c
+[4.757s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__functions.h
+[4.757s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__struct.h
+[4.757s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__type_support.h
+[4.757s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/float_ints.h
+[4.767s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/environment/library_path.sh
+[4.767s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/environment/library_path.dsv
+[4.780s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/lib/libadd_float__rosidl_generator_c.so
+[4.781s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float
+[4.781s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/msg
+[4.791s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.791s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv
+[4.792s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail
+[4.792s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__rosidl_typesupport_fastrtps_c.h
+[4.811s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/lib/libadd_float__rosidl_typesupport_fastrtps_c.so
+[4.816s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float
+[4.816s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/msg
+[4.816s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.816s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv
+[4.821s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail
+[4.821s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__rosidl_typesupport_introspection_c.h
+[4.821s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__type_support.c
+[4.833s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/lib/libadd_float__rosidl_typesupport_introspection_c.so
+[4.851s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/lib/libadd_float__rosidl_typesupport_c.so
+[4.851s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float
+[4.852s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/msg
+[4.855s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.864s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv
+[4.865s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail
+[4.870s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__type_support.hpp
+[4.871s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__struct.hpp
+[4.873s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__builder.hpp
+[4.876s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__traits.hpp
+[4.876s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/float_ints.hpp
+[4.877s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float
+[4.877s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/msg
+[4.879s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.879s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv
+[4.880s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail
+[4.880s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[4.881s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/dds_fastrtps
+[4.903s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/lib/libadd_float__rosidl_typesupport_fastrtps_cpp.so
+[4.917s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float
+[4.917s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv
+[4.918s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail
+[4.919s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__type_support.cpp
+[4.919s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/include/add_float/add_float/srv/detail/float_ints__rosidl_typesupport_introspection_cpp.hpp
+[4.941s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/lib/libadd_float__rosidl_typesupport_introspection_cpp.so
+[4.945s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/lib/libadd_float__rosidl_typesupport_cpp.so
+[4.947s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/environment/pythonpath.sh
+[4.955s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/environment/pythonpath.dsv
+[4.963s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float-0.0.0-py3.10.egg-info
+[4.968s] -- Installing: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float-0.0.0-py3.10.egg-info/PKG-INFO
+[4.978s] -- Installing: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float-0.0.0-py3.10.egg-info/SOURCES.txt
+[4.985s] -- Installing: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float-0.0.0-py3.10.egg-info/dependency_links.txt
+[4.987s] -- Installing: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float-0.0.0-py3.10.egg-info/top_level.txt
+[4.987s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float
+[4.995s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/__init__.py
+[4.995s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/libadd_float__rosidl_generator_py.so
+[4.995s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/srv
+[5.009s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/srv/__init__.py
+[5.014s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/srv/_float_ints.py
+[5.017s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/srv/_float_ints_s.c
+[5.017s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/_add_float_s.ep.rosidl_typesupport_c.c
+[5.018s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/_add_float_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.018s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/add_float_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.018s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/add_float_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.018s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/add_float_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.019s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/_add_float_s.ep.rosidl_typesupport_introspection_c.c
+[5.198s] Listing '/home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float'...
+[5.200s] Listing '/home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/srv'...
+[5.212s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/add_float_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.219s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/add_float_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.222s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/local/lib/python3.10/dist-packages/add_float/add_float_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.227s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/lib/libadd_float__rosidl_generator_py.so
+[5.232s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/srv/FloatInts.idl
+[5.232s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/srv/FloatInts.srv
+[5.232s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/srv/FloatInts_Request.msg
+[5.232s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/srv/FloatInts_Response.msg
+[5.234s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/ament_index/resource_index/package_run_dependencies/add_float
+[5.236s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/ament_index/resource_index/parent_prefix_path/add_float
+[5.237s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/environment/ament_prefix_path.sh
+[5.239s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/environment/ament_prefix_path.dsv
+[5.240s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/environment/path.sh
+[5.240s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/environment/path.dsv
+[5.244s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/local_setup.bash
+[5.244s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/local_setup.sh
+[5.244s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/local_setup.zsh
+[5.244s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/local_setup.dsv
+[5.245s] -- Installing: /home/bino/ros2_ws/install/add_float/share/add_float/package.dsv
+[5.249s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/ament_index/resource_index/packages/add_float
+[5.257s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/export_add_float__rosidl_generator_cExport.cmake
+[5.258s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/export_add_float__rosidl_generator_cExport-noconfig.cmake
+[5.263s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/export_add_float__rosidl_typesupport_fastrtps_cExport.cmake
+[5.263s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/export_add_float__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.268s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/add_float__rosidl_typesupport_introspection_cExport.cmake
+[5.268s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/add_float__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.269s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/add_float__rosidl_typesupport_cExport.cmake
+[5.269s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/add_float__rosidl_typesupport_cExport-noconfig.cmake
+[5.272s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/export_add_float__rosidl_generator_cppExport.cmake
+[5.275s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/export_add_float__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.275s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/export_add_float__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.280s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/add_float__rosidl_typesupport_introspection_cppExport.cmake
+[5.285s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/add_float__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.285s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/add_float__rosidl_typesupport_cppExport.cmake
+[5.285s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/add_float__rosidl_typesupport_cppExport-noconfig.cmake
+[5.289s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/export_add_float__rosidl_generator_pyExport.cmake
+[5.290s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/export_add_float__rosidl_generator_pyExport-noconfig.cmake
+[5.290s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/rosidl_cmake-extras.cmake
+[5.294s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.294s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/ament_cmake_export_libraries-extras.cmake
+[5.294s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/ament_cmake_export_targets-extras.cmake
+[5.294s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.295s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.297s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.297s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/add_floatConfig.cmake
+[5.298s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/cmake/add_floatConfig-version.cmake
+[5.298s] -- Up-to-date: /home/bino/ros2_ws/install/add_float/share/add_float/package.xml
+[5.331s] Invoked command in '/home/bino/ros2_ws/build/add_float' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/add_float

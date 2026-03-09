@@ -1,0 +1,23 @@
+[5.764s] Invoking command in '/home/bino/ros2_ws/src/add_three_ints_py': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/three_ints:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/three_ints LD_LIBRARY_PATH=/home/bino/ros2_ws/install/three_ints/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/add_three_ints_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages:/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/add_three_ints_py build --build-base /home/bino/ros2_ws/build/add_three_ints_py/build install --record /home/bino/ros2_ws/build/add_three_ints_py/install.log --single-version-externally-managed install_data
+[7.623s] running egg_info
+[7.628s] writing ../../build/add_three_ints_py/add_three_ints_py.egg-info/PKG-INFO
+[7.631s] writing dependency_links to ../../build/add_three_ints_py/add_three_ints_py.egg-info/dependency_links.txt
+[7.632s] writing entry points to ../../build/add_three_ints_py/add_three_ints_py.egg-info/entry_points.txt
+[7.633s] writing requirements to ../../build/add_three_ints_py/add_three_ints_py.egg-info/requires.txt
+[7.633s] writing top-level names to ../../build/add_three_ints_py/add_three_ints_py.egg-info/top_level.txt
+[7.647s] reading manifest file '../../build/add_three_ints_py/add_three_ints_py.egg-info/SOURCES.txt'
+[7.650s] writing manifest file '../../build/add_three_ints_py/add_three_ints_py.egg-info/SOURCES.txt'
+[7.650s] running build
+[7.652s] running build_py
+[7.654s] running install
+[7.657s] running install_lib
+[7.661s] running install_data
+[7.665s] running install_egg_info
+[7.670s] removing '/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages/add_three_ints_py-0.0.0-py3.10.egg-info' (and everything under it)
+[7.672s] Copying ../../build/add_three_ints_py/add_three_ints_py.egg-info to /home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages/add_three_ints_py-0.0.0-py3.10.egg-info
+[7.677s] running install_scripts
+[7.836s] Installing add_three_ints_cliented script to /home/bino/ros2_ws/install/add_three_ints_py/lib/add_three_ints_py
+[7.845s] Installing add_three_ints_server script to /home/bino/ros2_ws/install/add_three_ints_py/lib/add_three_ints_py
+[7.848s] Installing addpara script to /home/bino/ros2_ws/install/add_three_ints_py/lib/add_three_ints_py
+[7.859s] writing list of installed files to '/home/bino/ros2_ws/build/add_three_ints_py/install.log'
+[8.145s] Invoked command in '/home/bino/ros2_ws/src/add_three_ints_py' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/three_ints:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/three_ints LD_LIBRARY_PATH=/home/bino/ros2_ws/install/three_ints/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/add_three_ints_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages:/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/add_three_ints_py build --build-base /home/bino/ros2_ws/build/add_three_ints_py/build install --record /home/bino/ros2_ws/build/add_three_ints_py/install.log --single-version-externally-managed install_data

@@ -1,0 +1,2 @@
+Invoking command in '/home/bino/ros2_ws/build/two_strings': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/two_strings -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/two_strings
+Invoked command in '/home/bino/ros2_ws/build/two_strings' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/two_strings -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/two_strings

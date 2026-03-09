@@ -1,0 +1,4 @@
+source;share/odded_numbers/environment/ament_prefix_path.sh
+source;share/odded_numbers/environment/library_path.sh
+source;share/odded_numbers/environment/path.sh
+source;share/odded_numbers/environment/pythonpath.sh

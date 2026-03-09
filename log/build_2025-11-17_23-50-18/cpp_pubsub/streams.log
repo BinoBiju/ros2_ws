@@ -1,0 +1,22 @@
+[0.031s] Invoking command in '/home/bino/ros2_ws/build/cpp_pubsub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/cpp_pubsub -- -j2 -l2
+[0.453s] [100%] Built target simple
+[1.690s] Invoked command in '/home/bino/ros2_ws/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/cpp_pubsub -- -j2 -l2
+[1.702s] Invoking command in '/home/bino/ros2_ws/build/cpp_pubsub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/cpp_pubsub
+[1.810s] -- Install configuration: ""
+[1.816s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/lib/cpp_pubsub/simple
+[1.818s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub
+[1.818s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub
+[1.818s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh
+[1.819s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv
+[1.819s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh
+[1.819s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv
+[1.819s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash
+[1.822s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh
+[1.822s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh
+[1.823s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv
+[1.823s] -- Installing: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.dsv
+[1.826s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub
+[1.827s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake
+[1.832s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake
+[1.832s] -- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.xml
+[1.840s] Invoked command in '/home/bino/ros2_ws/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/cpp_pubsub

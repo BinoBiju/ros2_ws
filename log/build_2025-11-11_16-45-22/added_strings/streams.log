@@ -1,0 +1,22 @@
+[3.589s] Invoking command in '/home/bino/ros2_ws/src/added_strings': PYTHONPATH=/home/bino/ros2_ws/build/added_strings/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/added_strings build --build-base /home/bino/ros2_ws/build/added_strings/build install --record /home/bino/ros2_ws/build/added_strings/install.log --single-version-externally-managed install_data
+[4.653s] running egg_info
+[4.653s] writing ../../build/added_strings/added_strings.egg-info/PKG-INFO
+[4.655s] writing dependency_links to ../../build/added_strings/added_strings.egg-info/dependency_links.txt
+[4.655s] writing entry points to ../../build/added_strings/added_strings.egg-info/entry_points.txt
+[4.655s] writing requirements to ../../build/added_strings/added_strings.egg-info/requires.txt
+[4.655s] writing top-level names to ../../build/added_strings/added_strings.egg-info/top_level.txt
+[4.661s] reading manifest file '../../build/added_strings/added_strings.egg-info/SOURCES.txt'
+[4.664s] writing manifest file '../../build/added_strings/added_strings.egg-info/SOURCES.txt'
+[4.668s] running build
+[4.668s] running build_py
+[4.669s] running install
+[4.674s] running install_lib
+[4.677s] running install_data
+[4.677s] running install_egg_info
+[4.698s] removing '/home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings-0.0.0-py3.10.egg-info' (and everything under it)
+[4.698s] Copying ../../build/added_strings/added_strings.egg-info to /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings-0.0.0-py3.10.egg-info
+[4.701s] running install_scripts
+[4.856s] Installing key_clr script to /home/bino/ros2_ws/install/added_strings/lib/added_strings
+[4.856s] Installing say_ssr script to /home/bino/ros2_ws/install/added_strings/lib/added_strings
+[4.866s] writing list of installed files to '/home/bino/ros2_ws/build/added_strings/install.log'
+[5.063s] Invoked command in '/home/bino/ros2_ws/src/added_strings' returned '0': PYTHONPATH=/home/bino/ros2_ws/build/added_strings/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/added_strings build --build-base /home/bino/ros2_ws/build/added_strings/build install --record /home/bino/ros2_ws/build/added_strings/install.log --single-version-externally-managed install_data

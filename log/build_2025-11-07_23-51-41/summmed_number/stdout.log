@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/summmed_number/summmed_number.egg-info
+writing ../../build/summmed_number/summmed_number.egg-info/PKG-INFO
+writing dependency_links to ../../build/summmed_number/summmed_number.egg-info/dependency_links.txt
+writing entry points to ../../build/summmed_number/summmed_number.egg-info/entry_points.txt
+writing requirements to ../../build/summmed_number/summmed_number.egg-info/requires.txt
+writing top-level names to ../../build/summmed_number/summmed_number.egg-info/top_level.txt
+writing manifest file '../../build/summmed_number/summmed_number.egg-info/SOURCES.txt'
+reading manifest file '../../build/summmed_number/summmed_number.egg-info/SOURCES.txt'
+writing manifest file '../../build/summmed_number/summmed_number.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/bino/ros2_ws/build/summmed_number/build
+creating /home/bino/ros2_ws/build/summmed_number/build/lib
+creating /home/bino/ros2_ws/build/summmed_number/build/lib/summmed_number
+copying summmed_number/__init__.py -> /home/bino/ros2_ws/build/summmed_number/build/lib/summmed_number
+copying summmed_number/summing_inte.py -> /home/bino/ros2_ws/build/summmed_number/build/lib/summmed_number
+running install
+running install_lib
+creating /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number
+copying /home/bino/ros2_ws/build/summmed_number/build/lib/summmed_number/__init__.py -> /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number
+copying /home/bino/ros2_ws/build/summmed_number/build/lib/summmed_number/summing_inte.py -> /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number
+byte-compiling /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number/summing_inte.py to summing_inte.cpython-310.pyc
+running install_data
+creating /home/bino/ros2_ws/install/summmed_number/share/ament_index
+creating /home/bino/ros2_ws/install/summmed_number/share/ament_index/resource_index
+creating /home/bino/ros2_ws/install/summmed_number/share/ament_index/resource_index/packages
+copying resource/summmed_number -> /home/bino/ros2_ws/install/summmed_number/share/ament_index/resource_index/packages
+copying package.xml -> /home/bino/ros2_ws/install/summmed_number/share/summmed_number
+running install_egg_info
+Copying ../../build/summmed_number/summmed_number.egg-info to /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number-0.0.0-py3.10.egg-info
+running install_scripts
+Installing indl script to /home/bino/ros2_ws/install/summmed_number/lib/summmed_number
+writing list of installed files to '/home/bino/ros2_ws/build/summmed_number/install.log'

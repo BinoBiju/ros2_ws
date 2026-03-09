@@ -1,0 +1,6 @@
+Invoking command in '/home/bino/ros2_ws/build/array_number': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/array_number -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/array_number
+Invoked command in '/home/bino/ros2_ws/build/array_number' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/array_number -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/array_number
+Invoking command in '/home/bino/ros2_ws/build/array_number': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/array_number -- -j2 -l2
+Invoked command in '/home/bino/ros2_ws/build/array_number' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/array_number -- -j2 -l2
+Invoking command in '/home/bino/ros2_ws/build/array_number': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/array_number
+Invoked command in '/home/bino/ros2_ws/build/array_number' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/array_number

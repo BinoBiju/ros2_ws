@@ -1,0 +1,22 @@
+[1.241s] Invoking command in '/home/bino/ros2_ws/src/sting_number': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/accept_number:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/accept_number LD_LIBRARY_PATH=/home/bino/ros2_ws/install/accept_number/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/sting_number/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/sting_number/lib/python3.10/site-packages:/home/bino/ros2_ws/install/accept_number/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sting_number build --build-base /home/bino/ros2_ws/build/sting_number/build install --record /home/bino/ros2_ws/build/sting_number/install.log --single-version-externally-managed install_data
+[1.865s] running egg_info
+[1.866s] writing ../../build/sting_number/sting_number.egg-info/PKG-INFO
+[1.867s] writing dependency_links to ../../build/sting_number/sting_number.egg-info/dependency_links.txt
+[1.867s] writing entry points to ../../build/sting_number/sting_number.egg-info/entry_points.txt
+[1.867s] writing requirements to ../../build/sting_number/sting_number.egg-info/requires.txt
+[1.868s] writing top-level names to ../../build/sting_number/sting_number.egg-info/top_level.txt
+[1.871s] reading manifest file '../../build/sting_number/sting_number.egg-info/SOURCES.txt'
+[1.871s] writing manifest file '../../build/sting_number/sting_number.egg-info/SOURCES.txt'
+[1.871s] running build
+[1.871s] running build_py
+[1.872s] running install
+[1.872s] running install_lib
+[1.874s] running install_data
+[1.874s] running install_egg_info
+[1.879s] removing '/home/bino/ros2_ws/install/sting_number/lib/python3.10/site-packages/sting_number-0.0.0-py3.10.egg-info' (and everything under it)
+[1.879s] Copying ../../build/sting_number/sting_number.egg-info to /home/bino/ros2_ws/install/sting_number/lib/python3.10/site-packages/sting_number-0.0.0-py3.10.egg-info
+[1.879s] running install_scripts
+[1.913s] Installing bib script to /home/bino/ros2_ws/install/sting_number/lib/sting_number
+[1.913s] Installing nib script to /home/bino/ros2_ws/install/sting_number/lib/sting_number
+[1.913s] writing list of installed files to '/home/bino/ros2_ws/build/sting_number/install.log'
+[1.972s] Invoked command in '/home/bino/ros2_ws/src/sting_number' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/accept_number:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/accept_number LD_LIBRARY_PATH=/home/bino/ros2_ws/install/accept_number/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/sting_number/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/sting_number/lib/python3.10/site-packages:/home/bino/ros2_ws/install/accept_number/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sting_number build --build-base /home/bino/ros2_ws/build/sting_number/build install --record /home/bino/ros2_ws/build/sting_number/install.log --single-version-externally-managed install_data

@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/evened_numbers/evened_numbers.egg-info/PKG-INFO
+../../build/evened_numbers/evened_numbers.egg-info/SOURCES.txt
+../../build/evened_numbers/evened_numbers.egg-info/dependency_links.txt
+../../build/evened_numbers/evened_numbers.egg-info/entry_points.txt
+../../build/evened_numbers/evened_numbers.egg-info/requires.txt
+../../build/evened_numbers/evened_numbers.egg-info/top_level.txt
+../../build/evened_numbers/evened_numbers.egg-info/zip-safe
+evened_numbers/__init__.py
+evened_numbers/ineven_sir.py
+evened_numbers/inodd_sir.py
+resource/evened_numbers
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

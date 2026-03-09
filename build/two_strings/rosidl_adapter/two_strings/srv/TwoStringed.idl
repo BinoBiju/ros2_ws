@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from two_strings/srv/TwoStringed.srv
+// generated code does not contain a copyright notice
+
+
+module two_strings {
+  module srv {
+    struct TwoStringed_Request {
+      string str1;
+
+      string str2;
+    };
+    struct TwoStringed_Response {
+      string result;
+    };
+  };
+};

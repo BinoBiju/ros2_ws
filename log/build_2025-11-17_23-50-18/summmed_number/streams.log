@@ -1,0 +1,22 @@
+[2.187s] Invoking command in '/home/bino/ros2_ws/src/summmed_number': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/product_number:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/product_number LD_LIBRARY_PATH=/home/bino/ros2_ws/install/product_number/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/summmed_number/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages:/home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/summmed_number build --build-base /home/bino/ros2_ws/build/summmed_number/build install --record /home/bino/ros2_ws/build/summmed_number/install.log --single-version-externally-managed install_data
+[2.863s] running egg_info
+[2.865s] writing ../../build/summmed_number/summmed_number.egg-info/PKG-INFO
+[2.866s] writing dependency_links to ../../build/summmed_number/summmed_number.egg-info/dependency_links.txt
+[2.867s] writing entry points to ../../build/summmed_number/summmed_number.egg-info/entry_points.txt
+[2.868s] writing requirements to ../../build/summmed_number/summmed_number.egg-info/requires.txt
+[2.868s] writing top-level names to ../../build/summmed_number/summmed_number.egg-info/top_level.txt
+[2.874s] reading manifest file '../../build/summmed_number/summmed_number.egg-info/SOURCES.txt'
+[2.878s] writing manifest file '../../build/summmed_number/summmed_number.egg-info/SOURCES.txt'
+[2.878s] running build
+[2.878s] running build_py
+[2.879s] running install
+[2.879s] running install_lib
+[2.883s] running install_data
+[2.883s] running install_egg_info
+[2.887s] removing '/home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number-0.0.0-py3.10.egg-info' (and everything under it)
+[2.888s] Copying ../../build/summmed_number/summmed_number.egg-info to /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number-0.0.0-py3.10.egg-info
+[2.891s] running install_scripts
+[2.950s] Installing cltl script to /home/bino/ros2_ws/install/summmed_number/lib/summmed_number
+[2.950s] Installing indl script to /home/bino/ros2_ws/install/summmed_number/lib/summmed_number
+[2.951s] writing list of installed files to '/home/bino/ros2_ws/build/summmed_number/install.log'
+[3.010s] Invoked command in '/home/bino/ros2_ws/src/summmed_number' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/product_number:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/product_number LD_LIBRARY_PATH=/home/bino/ros2_ws/install/product_number/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/summmed_number/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages:/home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/summmed_number build --build-base /home/bino/ros2_ws/build/summmed_number/build install --record /home/bino/ros2_ws/build/summmed_number/install.log --single-version-externally-managed install_data

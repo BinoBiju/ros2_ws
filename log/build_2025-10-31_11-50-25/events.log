@@ -1,0 +1,427 @@
+[0.000000] (-) TimerEvent: {}
+[0.000241] (cpp_pubsub) JobQueued: {'identifier': 'cpp_pubsub', 'dependencies': OrderedDict()}
+[0.000312] (py_pubsub) JobQueued: {'identifier': 'py_pubsub', 'dependencies': OrderedDict()}
+[0.000349] (three_ints) JobQueued: {'identifier': 'three_ints', 'dependencies': OrderedDict()}
+[0.001528] (cpp_pubsub) JobStarted: {'identifier': 'cpp_pubsub'}
+[0.024656] (py_pubsub) JobStarted: {'identifier': 'py_pubsub'}
+[0.055092] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'cmake'}
+[0.061452] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'build'}
+[0.061592] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/bino/ros2_ws/build/cpp_pubsub', '--', '-j2', '-l2'], 'cwd': '/home/bino/ros2_ws/build/cpp_pubsub', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'bino'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/bino'), ('OLDPWD', '/home/bino'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2638'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/bino/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bino'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'bino'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/bino-VirtualBox:@/tmp/.ICE-unix/2611,unix/bino-VirtualBox:/tmp/.ICE-unix/2611'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8182aa80_d5d9_4b12_abf2_408394f72412'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0AXNF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.120'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/bino/ros2_ws/build/cpp_pubsub'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble')]), 'shell': False}
+[0.099741] (-) TimerEvent: {}
+[0.201153] (-) TimerEvent: {}
+[0.305069] (-) TimerEvent: {}
+[0.413319] (-) TimerEvent: {}
+[0.514216] (-) TimerEvent: {}
+[0.589363] (cpp_pubsub) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target simple\x1b[0m\n'}
+[0.589675] (cpp_pubsub) StdoutLine: {'line': b'[100%] Built target simple\n'}
+[0.598760] (cpp_pubsub) CommandEnded: {'returncode': 0}
+[0.601634] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'install'}
+[0.616376] (-) TimerEvent: {}
+[0.618485] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/bino/ros2_ws/build/cpp_pubsub'], 'cwd': '/home/bino/ros2_ws/build/cpp_pubsub', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'bino'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/bino'), ('OLDPWD', '/home/bino'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2638'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/bino/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bino'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'bino'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/bino-VirtualBox:@/tmp/.ICE-unix/2611,unix/bino-VirtualBox:/tmp/.ICE-unix/2611'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8182aa80_d5d9_4b12_abf2_408394f72412'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0AXNF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.120'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/bino/ros2_ws/build/cpp_pubsub'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble')]), 'shell': False}
+[0.632849] (cpp_pubsub) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.633573] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/lib/cpp_pubsub/simple\n'}
+[0.634120] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub\n'}
+[0.634236] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub\n'}
+[0.634656] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh\n'}
+[0.634807] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv\n'}
+[0.634905] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh\n'}
+[0.635283] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv\n'}
+[0.635376] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash\n'}
+[0.635446] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh\n'}
+[0.635818] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh\n'}
+[0.635921] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv\n'}
+[0.636034] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.dsv\n'}
+[0.636432] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub\n'}
+[0.636758] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake\n'}
+[0.636956] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake\n'}
+[0.637165] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.xml\n'}
+[0.641281] (cpp_pubsub) CommandEnded: {'returncode': 0}
+[0.700046] (cpp_pubsub) JobEnded: {'identifier': 'cpp_pubsub', 'rc': 0}
+[0.700933] (three_ints) JobStarted: {'identifier': 'three_ints'}
+[0.709101] (three_ints) JobProgress: {'identifier': 'three_ints', 'progress': 'cmake'}
+[0.709710] (three_ints) Command: {'cmd': ['/usr/bin/cmake', '/home/bino/ros2_ws/src/three_ints', '-DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/three_ints'], 'cwd': '/home/bino/ros2_ws/build/three_ints', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'bino'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/bino'), ('OLDPWD', '/home/bino'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2638'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/bino/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bino'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'bino'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/bino-VirtualBox:@/tmp/.ICE-unix/2611,unix/bino-VirtualBox:/tmp/.ICE-unix/2611'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8182aa80_d5d9_4b12_abf2_408394f72412'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0AXNF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.120'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/bino/ros2_ws/build/three_ints'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble')]), 'shell': False}
+[0.718498] (-) TimerEvent: {}
+[0.830627] (-) TimerEvent: {}
+[0.931241] (-) TimerEvent: {}
+[0.965686] (three_ints) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.031615] (-) TimerEvent: {}
+[1.115867] (three_ints) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.133158] (-) TimerEvent: {}
+[1.141555] (three_ints) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.233286] (-) TimerEvent: {}
+[1.288146] (three_ints) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.302942] (three_ints) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.303887] (three_ints) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.305684] (three_ints) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.315724] (three_ints) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.333704] (-) TimerEvent: {}
+[1.429262] (py_pubsub) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/py_pubsub', 'build', '--build-base', '/home/bino/ros2_ws/build/py_pubsub/build', 'install', '--record', '/home/bino/ros2_ws/build/py_pubsub/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/bino/ros2_ws/src/py_pubsub', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_IN:en', 'USER': 'bino', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/bino', 'OLDPWD': '/home/bino', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2638', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/bino/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'bino', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'bino', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/bino-VirtualBox:@/tmp/.ICE-unix/2611,unix/bino-VirtualBox:/tmp/.ICE-unix/2611', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8182aa80_d5d9_4b12_abf2_408394f72412', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.0AXNF3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.120', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/bino/ros2_ws/build/py_pubsub', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/bino/ros2_ws/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/bino/ros2_ws/install/cpp_pubsub'}, 'shell': False}
+[1.434624] (-) TimerEvent: {}
+[1.515780] (three_ints) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.527653] (three_ints) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.527839] (three_ints) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.527919] (three_ints) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.535636] (-) TimerEvent: {}
+[1.536114] (three_ints) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.636625] (-) TimerEvent: {}
+[1.737478] (-) TimerEvent: {}
+[1.826162] (three_ints) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.846070] (-) TimerEvent: {}
+[1.861785] (py_pubsub) StdoutLine: {'line': b'running egg_info\n'}
+[1.862950] (py_pubsub) StdoutLine: {'line': b'creating ../../build/py_pubsub/py_pubsub.egg-info\n'}
+[1.864268] (py_pubsub) StdoutLine: {'line': b'writing ../../build/py_pubsub/py_pubsub.egg-info/PKG-INFO\n'}
+[1.864951] (py_pubsub) StdoutLine: {'line': b'writing dependency_links to ../../build/py_pubsub/py_pubsub.egg-info/dependency_links.txt\n'}
+[1.865636] (py_pubsub) StdoutLine: {'line': b'writing entry points to ../../build/py_pubsub/py_pubsub.egg-info/entry_points.txt\n'}
+[1.866311] (py_pubsub) StdoutLine: {'line': b'writing requirements to ../../build/py_pubsub/py_pubsub.egg-info/requires.txt\n'}
+[1.866527] (py_pubsub) StdoutLine: {'line': b'writing top-level names to ../../build/py_pubsub/py_pubsub.egg-info/top_level.txt\n'}
+[1.867265] (py_pubsub) StdoutLine: {'line': b"writing manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'\n"}
+[1.870974] (py_pubsub) StdoutLine: {'line': b"reading manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'\n"}
+[1.871293] (py_pubsub) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[1.872361] (py_pubsub) StdoutLine: {'line': b"writing manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'\n"}
+[1.873231] (py_pubsub) StdoutLine: {'line': b'running build\n'}
+[1.873819] (py_pubsub) StdoutLine: {'line': b'running build_py\n'}
+[1.874253] (py_pubsub) StdoutLine: {'line': b'creating /home/bino/ros2_ws/build/py_pubsub/build\n'}
+[1.874542] (py_pubsub) StdoutLine: {'line': b'creating /home/bino/ros2_ws/build/py_pubsub/build/lib\n'}
+[1.874788] (py_pubsub) StdoutLine: {'line': b'creating /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub\n'}
+[1.875136] (py_pubsub) StdoutLine: {'line': b'copying py_pubsub/__init__.py -> /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub\n'}
+[1.875714] (py_pubsub) StdoutLine: {'line': b'copying py_pubsub/lowercase.py -> /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub\n'}
+[1.876740] (py_pubsub) StdoutLine: {'line': b'copying py_pubsub/simple_publisher.py -> /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub\n'}
+[1.877948] (py_pubsub) StdoutLine: {'line': b'copying py_pubsub/random.py -> /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub\n'}
+[1.878714] (py_pubsub) StdoutLine: {'line': b'copying py_pubsub/pubs.py -> /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub\n'}
+[1.880244] (py_pubsub) StdoutLine: {'line': b'copying py_pubsub/simple_subscriber.py -> /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub\n'}
+[1.880987] (py_pubsub) StdoutLine: {'line': b'copying py_pubsub/random_sub.py -> /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub\n'}
+[1.886854] (py_pubsub) StdoutLine: {'line': b'copying py_pubsub/uppercase.py -> /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub\n'}
+[1.897630] (py_pubsub) StdoutLine: {'line': b'running install\n'}
+[1.903494] (py_pubsub) StdoutLine: {'line': b'running install_lib\n'}
+[1.904448] (py_pubsub) StdoutLine: {'line': b'creating /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub\n'}
+[1.906004] (py_pubsub) StdoutLine: {'line': b'copying /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub/__init__.py -> /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub\n'}
+[1.906106] (py_pubsub) StdoutLine: {'line': b'copying /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub/lowercase.py -> /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub\n'}
+[1.906179] (py_pubsub) StdoutLine: {'line': b'copying /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub/simple_publisher.py -> /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub\n'}
+[1.906248] (py_pubsub) StdoutLine: {'line': b'copying /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub/random.py -> /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub\n'}
+[1.906315] (py_pubsub) StdoutLine: {'line': b'copying /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub/pubs.py -> /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub\n'}
+[1.906379] (py_pubsub) StdoutLine: {'line': b'copying /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub/simple_subscriber.py -> /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub\n'}
+[1.906444] (py_pubsub) StdoutLine: {'line': b'copying /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub/random_sub.py -> /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub\n'}
+[1.906508] (py_pubsub) StdoutLine: {'line': b'copying /home/bino/ros2_ws/build/py_pubsub/build/lib/py_pubsub/uppercase.py -> /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub\n'}
+[1.906571] (py_pubsub) StdoutLine: {'line': b'byte-compiling /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/__init__.py to __init__.cpython-310.pyc\n'}
+[1.906636] (py_pubsub) StdoutLine: {'line': b'byte-compiling /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/lowercase.py to lowercase.cpython-310.pyc\n'}
+[1.906720] (py_pubsub) StdoutLine: {'line': b'byte-compiling /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/simple_publisher.py to simple_publisher.cpython-310.pyc\n'}
+[1.906786] (py_pubsub) StdoutLine: {'line': b'byte-compiling /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/random.py to random.cpython-310.pyc\n'}
+[1.906850] (py_pubsub) StdoutLine: {'line': b'byte-compiling /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/pubs.py to pubs.cpython-310.pyc\n'}
+[1.908143] (py_pubsub) StdoutLine: {'line': b'byte-compiling /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/simple_subscriber.py to simple_subscriber.cpython-310.pyc\n'}
+[1.908360] (py_pubsub) StdoutLine: {'line': b'byte-compiling /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/random_sub.py to random_sub.cpython-310.pyc\n'}
+[1.909087] (py_pubsub) StdoutLine: {'line': b'byte-compiling /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/uppercase.py to uppercase.cpython-310.pyc\n'}
+[1.909862] (py_pubsub) StdoutLine: {'line': b'running install_data\n'}
+[1.910342] (py_pubsub) StdoutLine: {'line': b'creating /home/bino/ros2_ws/install/py_pubsub/share/ament_index\n'}
+[1.910665] (py_pubsub) StdoutLine: {'line': b'creating /home/bino/ros2_ws/install/py_pubsub/share/ament_index/resource_index\n'}
+[1.911028] (py_pubsub) StdoutLine: {'line': b'creating /home/bino/ros2_ws/install/py_pubsub/share/ament_index/resource_index/packages\n'}
+[1.911178] (py_pubsub) StdoutLine: {'line': b'copying resource/py_pubsub -> /home/bino/ros2_ws/install/py_pubsub/share/ament_index/resource_index/packages\n'}
+[1.911716] (py_pubsub) StdoutLine: {'line': b'copying package.xml -> /home/bino/ros2_ws/install/py_pubsub/share/py_pubsub\n'}
+[1.912402] (py_pubsub) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.916597] (py_pubsub) StdoutLine: {'line': b'Copying ../../build/py_pubsub/py_pubsub.egg-info to /home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub-0.0.0-py3.10.egg-info\n'}
+[1.916823] (py_pubsub) StdoutLine: {'line': b'running install_scripts\n'}
+[1.946210] (-) TimerEvent: {}
+[1.950413] (py_pubsub) StdoutLine: {'line': b'Installing bino script to /home/bino/ros2_ws/install/py_pubsub/lib/py_pubsub\n'}
+[1.951113] (py_pubsub) StdoutLine: {'line': b'Installing bino_sub script to /home/bino/ros2_ws/install/py_pubsub/lib/py_pubsub\n'}
+[1.951973] (py_pubsub) StdoutLine: {'line': b"writing list of installed files to '/home/bino/ros2_ws/build/py_pubsub/install.log'\n"}
+[2.036988] (py_pubsub) CommandEnded: {'returncode': 0}
+[2.048008] (-) TimerEvent: {}
+[2.051860] (py_pubsub) JobEnded: {'identifier': 'py_pubsub', 'rc': 0}
+[2.138991] (three_ints) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[2.148476] (-) TimerEvent: {}
+[2.153370] (three_ints) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.168114] (three_ints) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.249723] (-) TimerEvent: {}
+[2.301918] (three_ints) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.350885] (-) TimerEvent: {}
+[2.403000] (three_ints) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.453952] (-) TimerEvent: {}
+[2.555607] (-) TimerEvent: {}
+[2.656331] (-) TimerEvent: {}
+[2.756939] (-) TimerEvent: {}
+[2.840929] (three_ints) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.857971] (-) TimerEvent: {}
+[2.958445] (-) TimerEvent: {}
+[3.059476] (-) TimerEvent: {}
+[3.156242] (three_ints) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.159782] (-) TimerEvent: {}
+[3.269929] (-) TimerEvent: {}
+[3.373512] (-) TimerEvent: {}
+[3.474584] (-) TimerEvent: {}
+[3.485030] (three_ints) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.520534] (three_ints) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[3.523867] (three_ints) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[3.576055] (three_ints) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[3.576294] (-) TimerEvent: {}
+[3.576530] (three_ints) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.576639] (three_ints) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[3.576711] (three_ints) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[3.607485] (three_ints) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[3.676505] (-) TimerEvent: {}
+[3.682816] (three_ints) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.689288] (three_ints) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.712611] (three_ints) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.762785] (three_ints) StdoutLine: {'line': b'-- Generating done\n'}
+[3.772445] (three_ints) StdoutLine: {'line': b'-- Build files have been written to: /home/bino/ros2_ws/build/three_ints\n'}
+[3.778566] (-) TimerEvent: {}
+[3.782053] (three_ints) CommandEnded: {'returncode': 0}
+[3.782966] (three_ints) JobProgress: {'identifier': 'three_ints', 'progress': 'build'}
+[3.784633] (three_ints) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/bino/ros2_ws/build/three_ints', '--', '-j2', '-l2'], 'cwd': '/home/bino/ros2_ws/build/three_ints', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'bino'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/bino'), ('OLDPWD', '/home/bino'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2638'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/bino/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bino'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'bino'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/bino-VirtualBox:@/tmp/.ICE-unix/2611,unix/bino-VirtualBox:/tmp/.ICE-unix/2611'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8182aa80_d5d9_4b12_abf2_408394f72412'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0AXNF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.120'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/bino/ros2_ws/build/three_ints'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble')]), 'shell': False}
+[3.850800] (three_ints) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[3.878976] (-) TimerEvent: {}
+[3.891958] (three_ints) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[3.979201] (-) TimerEvent: {}
+[4.079891] (-) TimerEvent: {}
+[4.195032] (-) TimerEvent: {}
+[4.301695] (-) TimerEvent: {}
+[4.406597] (-) TimerEvent: {}
+[4.463572] (three_ints) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/three_ints__rosidl_generator_c.dir/rosidl_generator_c/three_ints/srv/detail/add_three_ints__functions.c.o\x1b[0m\n'}
+[4.493625] (three_ints) StdoutLine: {'line': b'[  9%] Built target three_ints__cpp\n'}
+[4.509856] (-) TimerEvent: {}
+[4.560705] (three_ints) StdoutLine: {'line': b'[  9%] Built target ament_cmake_python_copy_three_ints\n'}
+[4.584007] (three_ints) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[4.610328] (-) TimerEvent: {}
+[4.615738] (three_ints) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking C shared library libthree_ints__rosidl_generator_c.so\x1b[0m\n'}
+[4.679683] (three_ints) StdoutLine: {'line': b'[ 16%] Built target three_ints__rosidl_generator_c\n'}
+[4.679952] (three_ints) StdoutLine: {'line': b'[ 19%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[4.710549] (-) TimerEvent: {}
+[4.811471] (-) TimerEvent: {}
+[4.913262] (-) TimerEvent: {}
+[5.014342] (-) TimerEvent: {}
+[5.018719] (three_ints) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/three_ints__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/three_ints/srv/add_three_ints__type_support.cpp.o\x1b[0m\n'}
+[5.115127] (-) TimerEvent: {}
+[5.197405] (three_ints) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/three_ints__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/three_ints/srv/detail/dds_fastrtps/add_three_ints__type_support.cpp.o\x1b[0m\n'}
+[5.225576] (-) TimerEvent: {}
+[5.328889] (-) TimerEvent: {}
+[5.433040] (-) TimerEvent: {}
+[5.535953] (-) TimerEvent: {}
+[5.545679] (three_ints) StdoutLine: {'line': b'[ 29%] \x1b[32m\x1b[1mLinking CXX shared library libthree_ints__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[5.616552] (three_ints) StdoutLine: {'line': b'[ 29%] Built target three_ints__rosidl_typesupport_cpp\n'}
+[5.633091] (three_ints) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[5.643044] (-) TimerEvent: {}
+[5.745465] (-) TimerEvent: {}
+[5.857606] (-) TimerEvent: {}
+[5.959201] (-) TimerEvent: {}
+[6.073176] (-) TimerEvent: {}
+[6.131847] (three_ints) StdoutLine: {'line': b'[ 35%] \x1b[32m\x1b[1mLinking CXX shared library libthree_ints__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[6.151069] (three_ints) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/three_ints__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/three_ints/srv/detail/add_three_ints__type_support.cpp.o\x1b[0m\n'}
+[6.174652] (-) TimerEvent: {}
+[6.277482] (-) TimerEvent: {}
+[6.284144] (three_ints) StdoutLine: {'line': b'[ 38%] Built target three_ints__rosidl_typesupport_fastrtps_cpp\n'}
+[6.388602] (-) TimerEvent: {}
+[6.494597] (-) TimerEvent: {}
+[6.606774] (-) TimerEvent: {}
+[6.703171] (three_ints) StdoutLine: {'line': b'running egg_info\n'}
+[6.704084] (three_ints) StdoutLine: {'line': b'creating three_ints.egg-info\n'}
+[6.704287] (three_ints) StdoutLine: {'line': b'writing three_ints.egg-info/PKG-INFO\n'}
+[6.704573] (three_ints) StdoutLine: {'line': b'writing dependency_links to three_ints.egg-info/dependency_links.txt\n'}
+[6.704804] (three_ints) StdoutLine: {'line': b'writing top-level names to three_ints.egg-info/top_level.txt\n'}
+[6.705094] (three_ints) StdoutLine: {'line': b"writing manifest file 'three_ints.egg-info/SOURCES.txt'\n"}
+[6.707700] (-) TimerEvent: {}
+[6.708028] (three_ints) StdoutLine: {'line': b"reading manifest file 'three_ints.egg-info/SOURCES.txt'\n"}
+[6.708559] (three_ints) StdoutLine: {'line': b"writing manifest file 'three_ints.egg-info/SOURCES.txt'\n"}
+[6.768114] (three_ints) StdoutLine: {'line': b'[ 38%] Built target ament_cmake_python_build_three_ints_egg\n'}
+[6.778131] (three_ints) StdoutLine: {'line': b'[ 41%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.811434] (-) TimerEvent: {}
+[6.913634] (-) TimerEvent: {}
+[6.970027] (three_ints) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking CXX shared library libthree_ints__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[7.016957] (-) TimerEvent: {}
+[7.032705] (three_ints) StdoutLine: {'line': b'[ 45%] Built target three_ints__rosidl_typesupport_introspection_cpp\n'}
+[7.049391] (three_ints) StdoutLine: {'line': b'[ 48%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[7.119916] (-) TimerEvent: {}
+[7.227950] (-) TimerEvent: {}
+[7.328743] (-) TimerEvent: {}
+[7.383600] (three_ints) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/three_ints__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/three_ints/srv/detail/add_three_ints__type_support_c.cpp.o\x1b[0m\n'}
+[7.434841] (-) TimerEvent: {}
+[7.538307] (-) TimerEvent: {}
+[7.553081] (three_ints) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/three_ints__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/three_ints/srv/detail/add_three_ints__type_support.c.o\x1b[0m\n'}
+[7.630078] (three_ints) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking C shared library libthree_ints__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.638792] (-) TimerEvent: {}
+[7.670677] (three_ints) StdoutLine: {'line': b'[ 58%] Built target three_ints__rosidl_typesupport_introspection_c\n'}
+[7.700653] (three_ints) StdoutLine: {'line': b'[ 61%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.742117] (-) TimerEvent: {}
+[7.844563] (-) TimerEvent: {}
+[7.945309] (-) TimerEvent: {}
+[8.061850] (-) TimerEvent: {}
+[8.146757] (three_ints) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libthree_ints__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[8.162086] (-) TimerEvent: {}
+[8.177806] (three_ints) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/three_ints__rosidl_typesupport_c.dir/rosidl_typesupport_c/three_ints/srv/add_three_ints__type_support.cpp.o\x1b[0m\n'}
+[8.259789] (three_ints) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libthree_ints__rosidl_typesupport_c.so\x1b[0m\n'}
+[8.262400] (-) TimerEvent: {}
+[8.318156] (three_ints) StdoutLine: {'line': b'[ 70%] Built target three_ints__rosidl_typesupport_c\n'}
+[8.342667] (three_ints) StdoutLine: {'line': b'[ 70%] Built target three_ints__rosidl_typesupport_fastrtps_c\n'}
+[8.370152] (three_ints) StdoutLine: {'line': b'[ 70%] Built target three_ints\n'}
+[8.370374] (-) TimerEvent: {}
+[8.395900] (three_ints) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[8.476655] (-) TimerEvent: {}
+[8.588923] (-) TimerEvent: {}
+[8.693240] (-) TimerEvent: {}
+[8.793688] (-) TimerEvent: {}
+[8.894426] (-) TimerEvent: {}
+[8.923088] (three_ints) StdoutLine: {'line': b'[ 74%] Built target three_ints__py\n'}
+[8.954496] (three_ints) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/three_ints__rosidl_generator_py.dir/rosidl_generator_py/three_ints/srv/_add_three_ints_s.c.o\x1b[0m\n'}
+[8.995096] (-) TimerEvent: {}
+[9.095518] (-) TimerEvent: {}
+[9.196150] (-) TimerEvent: {}
+[9.296808] (-) TimerEvent: {}
+[9.298101] (three_ints) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/three_ints/libthree_ints__rosidl_generator_py.so\x1b[0m\n'}
+[9.372825] (three_ints) StdoutLine: {'line': b'[ 80%] Built target three_ints__rosidl_generator_py\n'}
+[9.397678] (-) TimerEvent: {}
+[9.398030] (three_ints) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/three_ints__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/three_ints/_three_ints_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[9.398855] (three_ints) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/three_ints__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/three_ints/_three_ints_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[9.499007] (-) TimerEvent: {}
+[9.548642] (three_ints) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/three_ints/three_ints_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.566800] (three_ints) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/three_ints/three_ints_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.605738] (-) TimerEvent: {}
+[9.607188] (three_ints) StdoutLine: {'line': b'[ 93%] Built target three_ints__rosidl_typesupport_fastrtps_c__pyext\n'}
+[9.620299] (three_ints) StdoutLine: {'line': b'[ 93%] Built target three_ints__rosidl_typesupport_introspection_c__pyext\n'}
+[9.636138] (three_ints) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/three_ints__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/three_ints/_three_ints_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[9.709170] (-) TimerEvent: {}
+[9.752215] (three_ints) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/three_ints/three_ints_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.800804] (three_ints) StdoutLine: {'line': b'[100%] Built target three_ints__rosidl_typesupport_c__pyext\n'}
+[9.812088] (-) TimerEvent: {}
+[9.815038] (three_ints) CommandEnded: {'returncode': 0}
+[9.815871] (three_ints) JobProgress: {'identifier': 'three_ints', 'progress': 'install'}
+[9.817879] (three_ints) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/bino/ros2_ws/build/three_ints'], 'cwd': '/home/bino/ros2_ws/build/three_ints', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'bino'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/bino'), ('OLDPWD', '/home/bino'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2638'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/bino/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bino'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'bino'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/bino-VirtualBox:@/tmp/.ICE-unix/2611,unix/bino-VirtualBox:/tmp/.ICE-unix/2611'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8182aa80_d5d9_4b12_abf2_408394f72412'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0AXNF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.120'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/bino/ros2_ws/build/three_ints'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/bino/ros2_ws/install/cpp_pubsub:/opt/ros/humble')]), 'shell': False}
+[9.837104] (three_ints) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.837354] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/ament_index/resource_index/rosidl_interfaces/three_ints\n'}
+[9.837475] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints\n'}
+[9.837555] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg\n'}
+[9.837627] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg/rosidl_generator_c__visibility_control.h\n'}
+[9.837697] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv\n'}
+[9.837765] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail\n'}
+[9.837832] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__functions.h\n'}
+[9.837910] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__type_support.h\n'}
+[9.837979] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__struct.h\n'}
+[9.838060] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__functions.c\n'}
+[9.838139] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/add_three_ints.h\n'}
+[9.838207] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/library_path.sh\n'}
+[9.838274] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/library_path.dsv\n'}
+[9.838341] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_generator_c.so\n'}
+[9.838446] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_generator_c.so" to ""\n'}
+[9.838524] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints\n'}
+[9.838594] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg\n'}
+[9.838662] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[9.838730] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv\n'}
+[9.838798] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail\n'}
+[9.838865] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_c.h\n'}
+[9.838941] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_fastrtps_c.so\n'}
+[9.839012] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[9.839079] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints\n'}
+[9.839145] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg\n'}
+[9.839211] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[9.839278] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv\n'}
+[9.839345] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail\n'}
+[9.839440] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__rosidl_typesupport_introspection_c.h\n'}
+[9.839519] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__type_support.c\n'}
+[9.839587] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_introspection_c.so\n'}
+[9.839653] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_introspection_c.so" to ""\n'}
+[9.839720] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_c.so\n'}
+[9.839786] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_c.so" to ""\n'}
+[9.839855] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints\n'}
+[9.839931] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg\n'}
+[9.840006] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[9.840074] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv\n'}
+[9.840140] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/add_three_ints.hpp\n'}
+[9.840208] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail\n'}
+[9.840274] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__traits.hpp\n'}
+[9.840340] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__builder.hpp\n'}
+[9.840448] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__struct.hpp\n'}
+[9.840527] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__type_support.hpp\n'}
+[9.840596] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints\n'}
+[9.840663] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg\n'}
+[9.840729] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[9.840796] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv\n'}
+[9.840873] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail\n'}
+[9.840941] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/dds_fastrtps\n'}
+[9.841018] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[9.841087] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_fastrtps_cpp.so\n'}
+[9.841153] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[9.841219] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints\n'}
+[9.841285] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv\n'}
+[9.841372] (three_ints) StdoutLine: {'line': b'-- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail\n'}
+[9.841442] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__type_support.cpp\n'}
+[9.841518] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__rosidl_typesupport_introspection_cpp.hpp\n'}
+[9.841588] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_introspection_cpp.so\n'}
+[9.841654] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[9.841720] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_cpp.so\n'}
+[9.841794] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_cpp.so" to ""\n'}
+[9.841860] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/pythonpath.sh\n'}
+[9.841931] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/pythonpath.dsv\n'}
+[9.842002] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints-0.0.0-py3.10.egg-info\n'}
+[9.842078] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[9.842145] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[9.842211] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[9.842277] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[9.842371] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints\n'}
+[9.842442] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/__init__.py\n'}
+[9.842509] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/_three_ints_s.ep.rosidl_typesupport_c.c\n'}
+[9.842584] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/_three_ints_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[9.842653] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.842723] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv\n'}
+[9.842788] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv/__init__.py\n'}
+[9.842854] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv/_add_three_ints.py\n'}
+[9.842923] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv/_add_three_ints_s.c\n'}
+[9.842990] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.843061] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.843134] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/_three_ints_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[9.843215] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/libthree_ints__rosidl_generator_py.so\n'}
+[9.901564] (three_ints) StdoutLine: {'line': b"Listing '/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints'...\n"}
+[9.902404] (three_ints) StdoutLine: {'line': b"Compiling '/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/__init__.py'...\n"}
+[9.902539] (three_ints) StdoutLine: {'line': b"Listing '/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv'...\n"}
+[9.902625] (three_ints) StdoutLine: {'line': b"Compiling '/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv/__init__.py'...\n"}
+[9.902707] (three_ints) StdoutLine: {'line': b"Compiling '/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv/_add_three_ints.py'...\n"}
+[9.902845] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.903419] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[9.903874] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.904414] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[9.904865] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.905402] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[9.905705] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_generator_py.so\n'}
+[9.906416] (three_ints) StdoutLine: {'line': b'-- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_generator_py.so" to ""\n'}
+[9.906579] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/srv/AddThreeInts.idl\n'}
+[9.907171] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/srv/AddThreeInts.srv\n'}
+[9.907562] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/srv/AddThreeInts_Request.msg\n'}
+[9.907718] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/srv/AddThreeInts_Response.msg\n'}
+[9.908421] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/ament_index/resource_index/package_run_dependencies/three_ints\n'}
+[9.908604] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/ament_index/resource_index/parent_prefix_path/three_ints\n'}
+[9.909161] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/ament_prefix_path.sh\n'}
+[9.909346] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/ament_prefix_path.dsv\n'}
+[9.909827] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/path.sh\n'}
+[9.909964] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/path.dsv\n'}
+[9.910272] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/local_setup.bash\n'}
+[9.910977] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/local_setup.sh\n'}
+[9.912941] (-) TimerEvent: {}
+[9.914764] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/local_setup.zsh\n'}
+[9.914943] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/local_setup.dsv\n'}
+[9.915418] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/package.dsv\n'}
+[9.915525] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/ament_index/resource_index/packages/three_ints\n'}
+[9.915715] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_generator_cExport.cmake\n'}
+[9.916060] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_generator_cExport-noconfig.cmake\n'}
+[9.916412] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[9.916832] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[9.917203] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_introspection_cExport.cmake\n'}
+[9.917628] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[9.917994] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_cExport.cmake\n'}
+[9.918532] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[9.918972] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_generator_cppExport.cmake\n'}
+[9.919125] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[9.919441] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[9.920036] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[9.920190] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[9.920533] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_cppExport.cmake\n'}
+[9.920951] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[9.921298] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_generator_pyExport.cmake\n'}
+[9.921692] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_generator_pyExport-noconfig.cmake\n'}
+[9.922029] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/rosidl_cmake-extras.cmake\n'}
+[9.922348] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[9.922746] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[9.923082] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[9.923406] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[9.923743] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[9.924124] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[9.924455] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_intsConfig.cmake\n'}
+[9.924762] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_intsConfig-version.cmake\n'}
+[9.925206] (three_ints) StdoutLine: {'line': b'-- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/package.xml\n'}
+[9.934698] (three_ints) CommandEnded: {'returncode': 0}
+[9.969586] (three_ints) JobEnded: {'identifier': 'three_ints', 'rc': 0}
+[9.971976] (-) EventReactorShutdown: {}

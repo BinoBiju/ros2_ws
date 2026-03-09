@@ -1,0 +1,2 @@
+Invoking command in '/home/bino/ros2_ws/build/combine_int': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/combine_int -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/combine_int
+Invoked command in '/home/bino/ros2_ws/build/combine_int' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/combine_int -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/combine_int

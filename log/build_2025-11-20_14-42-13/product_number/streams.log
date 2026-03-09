@@ -1,0 +1,151 @@
+[0.012s] Invoking command in '/home/bino/ros2_ws/build/product_number': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/lifecycle_py:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/custom_msg_py:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/product_number -- -j2 -l2
+[0.178s] [  3%] Built target product_number__cpp
+[0.189s] [ 12%] Built target product_number__rosidl_generator_c
+[0.277s] [ 22%] Built target product_number__rosidl_typesupport_introspection_cpp
+[0.301s] [ 22%] Built target ament_cmake_python_copy_product_number
+[0.359s] [ 32%] Built target product_number__rosidl_typesupport_cpp
+[0.405s] [ 41%] Built target product_number__rosidl_typesupport_fastrtps_c
+[0.485s] [ 51%] Built target product_number__rosidl_typesupport_introspection_c
+[0.511s] [ 61%] Built target product_number__rosidl_typesupport_c
+[0.581s] [ 70%] Built target product_number__rosidl_typesupport_fastrtps_cpp
+[0.678s] [ 70%] Built target product_number
+[0.765s] [ 74%] Built target product_number__py
+[0.855s] [ 80%] Built target product_number__rosidl_generator_py
+[0.980s] [ 87%] Built target product_number__rosidl_typesupport_fastrtps_c__pyext
+[1.085s] [ 93%] Built target product_number__rosidl_typesupport_introspection_c__pyext
+[1.177s] [100%] Built target product_number__rosidl_typesupport_c__pyext
+[1.376s] running egg_info
+[1.377s] writing product_number.egg-info/PKG-INFO
+[1.378s] writing dependency_links to product_number.egg-info/dependency_links.txt
+[1.381s] writing top-level names to product_number.egg-info/top_level.txt
+[1.382s] reading manifest file 'product_number.egg-info/SOURCES.txt'
+[1.385s] writing manifest file 'product_number.egg-info/SOURCES.txt'
+[1.443s] [100%] Built target ament_cmake_python_build_product_number_egg
+[1.478s] Invoked command in '/home/bino/ros2_ws/build/product_number' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/lifecycle_py:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/custom_msg_py:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/product_number -- -j2 -l2
+[1.486s] Invoking command in '/home/bino/ros2_ws/build/product_number': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/lifecycle_py:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/custom_msg_py:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/product_number
+[1.496s] -- Install configuration: ""
+[1.496s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/ament_index/resource_index/rosidl_interfaces/product_number
+[1.496s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number
+[1.496s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/msg
+[1.496s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/msg/rosidl_generator_c__visibility_control.h
+[1.496s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv
+[1.496s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/product_sum.h
+[1.496s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail
+[1.497s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__type_support.h
+[1.497s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__functions.h
+[1.497s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__struct.h
+[1.499s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__functions.c
+[1.499s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/environment/library_path.sh
+[1.499s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/environment/library_path.dsv
+[1.499s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/lib/libproduct_number__rosidl_generator_c.so
+[1.499s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number
+[1.499s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/msg
+[1.499s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__rosidl_typesupport_fastrtps_c.h
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/lib/libproduct_number__rosidl_typesupport_fastrtps_c.so
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/msg
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__rosidl_typesupport_introspection_c.h
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__type_support.c
+[1.500s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/lib/libproduct_number__rosidl_typesupport_introspection_c.so
+[1.501s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/lib/libproduct_number__rosidl_typesupport_c.so
+[1.501s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number
+[1.501s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/msg
+[1.501s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.501s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv
+[1.501s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail
+[1.501s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__type_support.hpp
+[1.501s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__struct.hpp
+[1.501s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__builder.hpp
+[1.502s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__traits.hpp
+[1.502s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/product_sum.hpp
+[1.502s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number
+[1.502s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/msg
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__rosidl_typesupport_fastrtps_cpp.hpp
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/dds_fastrtps
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/lib/libproduct_number__rosidl_typesupport_fastrtps_cpp.so
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__rosidl_typesupport_introspection_cpp.hpp
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/include/product_number/product_number/srv/detail/product_sum__type_support.cpp
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/lib/libproduct_number__rosidl_typesupport_introspection_cpp.so
+[1.503s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/lib/libproduct_number__rosidl_typesupport_cpp.so
+[1.504s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/environment/pythonpath.sh
+[1.504s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/environment/pythonpath.dsv
+[1.504s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number-0.0.0-py3.10.egg-info
+[1.504s] -- Installing: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number-0.0.0-py3.10.egg-info/PKG-INFO
+[1.504s] -- Installing: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number-0.0.0-py3.10.egg-info/SOURCES.txt
+[1.504s] -- Installing: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number-0.0.0-py3.10.egg-info/dependency_links.txt
+[1.504s] -- Installing: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number-0.0.0-py3.10.egg-info/top_level.txt
+[1.504s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number
+[1.504s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/__init__.py
+[1.504s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/libproduct_number__rosidl_generator_py.so
+[1.504s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/_product_number_s.ep.rosidl_typesupport_c.c
+[1.504s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/product_number_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.505s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/_product_number_s.ep.rosidl_typesupport_introspection_c.c
+[1.505s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/product_number_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.505s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/_product_number_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.505s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/srv
+[1.505s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/srv/__init__.py
+[1.505s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/srv/_product_sum.py
+[1.505s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/srv/_product_sum_s.c
+[1.505s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/product_number_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.587s] Listing '/home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number'...
+[1.587s] Listing '/home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/srv'...
+[1.596s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/product_number_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.596s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/product_number_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.607s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/local/lib/python3.10/dist-packages/product_number/product_number_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.607s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/lib/libproduct_number__rosidl_generator_py.so
+[1.607s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/srv/ProductSum.idl
+[1.607s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/srv/ProductSum.srv
+[1.608s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/srv/ProductSum_Request.msg
+[1.608s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/srv/ProductSum_Response.msg
+[1.608s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/ament_index/resource_index/package_run_dependencies/product_number
+[1.609s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/ament_index/resource_index/parent_prefix_path/product_number
+[1.610s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/environment/ament_prefix_path.sh
+[1.611s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/environment/ament_prefix_path.dsv
+[1.612s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/environment/path.sh
+[1.612s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/environment/path.dsv
+[1.613s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/local_setup.bash
+[1.613s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/local_setup.sh
+[1.613s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/local_setup.zsh
+[1.614s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/local_setup.dsv
+[1.614s] -- Installing: /home/bino/ros2_ws/install/product_number/share/product_number/package.dsv
+[1.614s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/ament_index/resource_index/packages/product_number
+[1.614s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/export_product_number__rosidl_generator_cExport.cmake
+[1.614s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/export_product_number__rosidl_generator_cExport-noconfig.cmake
+[1.615s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/export_product_number__rosidl_typesupport_fastrtps_cExport.cmake
+[1.615s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/export_product_number__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.617s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/product_number__rosidl_typesupport_introspection_cExport.cmake
+[1.617s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/product_number__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.619s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/product_number__rosidl_typesupport_cExport.cmake
+[1.619s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/product_number__rosidl_typesupport_cExport-noconfig.cmake
+[1.622s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/export_product_number__rosidl_generator_cppExport.cmake
+[1.624s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/export_product_number__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.625s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/export_product_number__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.628s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/product_number__rosidl_typesupport_introspection_cppExport.cmake
+[1.629s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/product_number__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.630s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/product_number__rosidl_typesupport_cppExport.cmake
+[1.631s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/product_number__rosidl_typesupport_cppExport-noconfig.cmake
+[1.633s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/export_product_number__rosidl_generator_pyExport.cmake
+[1.634s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/export_product_number__rosidl_generator_pyExport-noconfig.cmake
+[1.634s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/rosidl_cmake-extras.cmake
+[1.634s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.634s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/ament_cmake_export_libraries-extras.cmake
+[1.635s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/ament_cmake_export_targets-extras.cmake
+[1.635s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.635s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.636s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.636s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/product_numberConfig.cmake
+[1.636s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/cmake/product_numberConfig-version.cmake
+[1.636s] -- Up-to-date: /home/bino/ros2_ws/install/product_number/share/product_number/package.xml
+[1.644s] Invoked command in '/home/bino/ros2_ws/build/product_number' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/lifecycle_py:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/custom_msg_py:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/product_number

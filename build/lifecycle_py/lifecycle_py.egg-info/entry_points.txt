@@ -1,0 +1,3 @@
+[console_scripts]
+lifese = lifecycle_py.lifecycle:main
+

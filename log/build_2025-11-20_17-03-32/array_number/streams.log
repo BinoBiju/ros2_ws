@@ -1,0 +1,151 @@
+[0.088s] Invoking command in '/home/bino/ros2_ws/build/array_number': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/lifecycle_py:/home/bino/ros2_ws/install/lifecycle_pub_sub:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/custom_msg_py:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/array_number -- -j2 -l2
+[0.505s] [  3%] Built target array_number__cpp
+[0.726s] [ 12%] Built target array_number__rosidl_generator_c
+[0.990s] [ 12%] Built target ament_cmake_python_copy_array_number
+[1.220s] [ 22%] Built target array_number__rosidl_typesupport_fastrtps_cpp
+[1.388s] [ 32%] Built target array_number__rosidl_typesupport_introspection_cpp
+[1.627s] [ 41%] Built target array_number__rosidl_typesupport_cpp
+[1.800s] [ 51%] Built target array_number__rosidl_typesupport_fastrtps_c
+[1.923s] [ 61%] Built target array_number__rosidl_typesupport_introspection_c
+[2.082s] [ 70%] Built target array_number__rosidl_typesupport_c
+[4.546s] running egg_info
+[4.552s] writing array_number.egg-info/PKG-INFO
+[4.565s] writing dependency_links to array_number.egg-info/dependency_links.txt
+[4.565s] writing top-level names to array_number.egg-info/top_level.txt
+[4.586s] reading manifest file 'array_number.egg-info/SOURCES.txt'
+[4.588s] writing manifest file 'array_number.egg-info/SOURCES.txt'
+[4.854s] [ 70%] Built target ament_cmake_python_build_array_number_egg
+[5.031s] [ 70%] Built target array_number
+[5.225s] [ 74%] Built target array_number__py
+[5.388s] [ 80%] Built target array_number__rosidl_generator_py
+[5.574s] [ 87%] Built target array_number__rosidl_typesupport_fastrtps_c__pyext
+[5.776s] [ 93%] Built target array_number__rosidl_typesupport_introspection_c__pyext
+[5.948s] [100%] Built target array_number__rosidl_typesupport_c__pyext
+[6.049s] Invoked command in '/home/bino/ros2_ws/build/array_number' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/lifecycle_py:/home/bino/ros2_ws/install/lifecycle_pub_sub:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/custom_msg_py:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/array_number -- -j2 -l2
+[6.050s] Invoking command in '/home/bino/ros2_ws/build/array_number': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/lifecycle_py:/home/bino/ros2_ws/install/lifecycle_pub_sub:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/custom_msg_py:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/array_number
+[6.105s] -- Install configuration: ""
+[6.105s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/ament_index/resource_index/rosidl_interfaces/array_number
+[6.105s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number
+[6.105s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/msg
+[6.105s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/msg/rosidl_generator_c__visibility_control.h
+[6.106s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv
+[6.106s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/arrayed_number.h
+[6.106s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail
+[6.106s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__type_support.h
+[6.106s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__functions.c
+[6.106s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__struct.h
+[6.106s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__functions.h
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/environment/library_path.sh
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/environment/library_path.dsv
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/lib/libarray_number__rosidl_generator_c.so
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/msg
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__rosidl_typesupport_fastrtps_c.h
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/lib/libarray_number__rosidl_typesupport_fastrtps_c.so
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number
+[6.113s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/msg
+[6.114s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.114s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__type_support.c
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__rosidl_typesupport_introspection_c.h
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/lib/libarray_number__rosidl_typesupport_introspection_c.so
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/lib/libarray_number__rosidl_typesupport_c.so
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/msg
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail
+[6.130s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__struct.hpp
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__traits.hpp
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__builder.hpp
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__type_support.hpp
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/arrayed_number.hpp
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/msg
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__rosidl_typesupport_fastrtps_cpp.hpp
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/dds_fastrtps
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/lib/libarray_number__rosidl_typesupport_fastrtps_cpp.so
+[6.131s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number
+[6.148s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv
+[6.148s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail
+[6.148s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__type_support.cpp
+[6.148s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/include/array_number/array_number/srv/detail/arrayed_number__rosidl_typesupport_introspection_cpp.hpp
+[6.148s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/lib/libarray_number__rosidl_typesupport_introspection_cpp.so
+[6.148s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/lib/libarray_number__rosidl_typesupport_cpp.so
+[6.148s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/environment/pythonpath.sh
+[6.148s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/environment/pythonpath.dsv
+[6.148s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number-0.0.0-py3.10.egg-info
+[6.148s] -- Installing: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number-0.0.0-py3.10.egg-info/PKG-INFO
+[6.148s] -- Installing: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number-0.0.0-py3.10.egg-info/SOURCES.txt
+[6.148s] -- Installing: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number-0.0.0-py3.10.egg-info/dependency_links.txt
+[6.149s] -- Installing: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number-0.0.0-py3.10.egg-info/top_level.txt
+[6.149s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number
+[6.149s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/array_number_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.149s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/__init__.py
+[6.149s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/libarray_number__rosidl_generator_py.so
+[6.149s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/_array_number_s.ep.rosidl_typesupport_c.c
+[6.149s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/_array_number_s.ep.rosidl_typesupport_introspection_c.c
+[6.164s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/_array_number_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.164s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/array_number_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.164s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/srv
+[6.164s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/srv/_arrayed_number.py
+[6.164s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/srv/__init__.py
+[6.164s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/srv/_arrayed_number_s.c
+[6.164s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/array_number_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.606s] Listing '/home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number'...
+[6.606s] Listing '/home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/srv'...
+[6.656s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/array_number_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.656s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/array_number_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.657s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages/array_number/array_number_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.658s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/lib/libarray_number__rosidl_generator_py.so
+[6.658s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/srv/ArrayedNumber.idl
+[6.658s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/srv/ArrayedNumber.srv
+[6.658s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/srv/ArrayedNumber_Request.msg
+[6.665s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/srv/ArrayedNumber_Response.msg
+[6.665s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/ament_index/resource_index/package_run_dependencies/array_number
+[6.666s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/ament_index/resource_index/parent_prefix_path/array_number
+[6.666s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/environment/ament_prefix_path.sh
+[6.666s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/environment/ament_prefix_path.dsv
+[6.666s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/environment/path.sh
+[6.666s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/environment/path.dsv
+[6.684s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/local_setup.bash
+[6.684s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/local_setup.sh
+[6.685s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/local_setup.zsh
+[6.685s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/local_setup.dsv
+[6.685s] -- Installing: /home/bino/ros2_ws/install/array_number/share/array_number/package.dsv
+[6.685s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/ament_index/resource_index/packages/array_number
+[6.685s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/export_array_number__rosidl_generator_cExport.cmake
+[6.685s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/export_array_number__rosidl_generator_cExport-noconfig.cmake
+[6.685s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/export_array_number__rosidl_typesupport_fastrtps_cExport.cmake
+[6.686s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/export_array_number__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.686s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/array_number__rosidl_typesupport_introspection_cExport.cmake
+[6.686s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/array_number__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.686s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/array_number__rosidl_typesupport_cExport.cmake
+[6.686s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/array_number__rosidl_typesupport_cExport-noconfig.cmake
+[6.686s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/export_array_number__rosidl_generator_cppExport.cmake
+[6.686s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/export_array_number__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.700s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/export_array_number__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.701s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/array_number__rosidl_typesupport_introspection_cppExport.cmake
+[6.701s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/array_number__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.701s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/array_number__rosidl_typesupport_cppExport.cmake
+[6.701s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/array_number__rosidl_typesupport_cppExport-noconfig.cmake
+[6.701s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/export_array_number__rosidl_generator_pyExport.cmake
+[6.702s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/export_array_number__rosidl_generator_pyExport-noconfig.cmake
+[6.702s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/rosidl_cmake-extras.cmake
+[6.702s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.702s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/ament_cmake_export_libraries-extras.cmake
+[6.702s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/ament_cmake_export_targets-extras.cmake
+[6.702s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.702s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.719s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.719s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/array_numberConfig.cmake
+[6.719s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/cmake/array_numberConfig-version.cmake
+[6.720s] -- Up-to-date: /home/bino/ros2_ws/install/array_number/share/array_number/package.xml
+[6.727s] Invoked command in '/home/bino/ros2_ws/build/array_number' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/lifecycle_py:/home/bino/ros2_ws/install/lifecycle_pub_sub:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/custom_msg_py:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/array_number

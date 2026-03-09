@@ -1,0 +1,22 @@
+[1.379s] Invoking command in '/home/bino/ros2_ws/src/convey_message': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/two_strings:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/three_integers:/home/bino/ros2_ws/install/odded_numbers:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/two_strings/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/three_integers/lib:/home/bino/ros2_ws/install/odded_numbers/lib:/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/convey_message/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/convey_message build --build-base /home/bino/ros2_ws/build/convey_message/build install --record /home/bino/ros2_ws/build/convey_message/install.log --single-version-externally-managed install_data
+[1.789s] running egg_info
+[1.789s] writing ../../build/convey_message/convey_message.egg-info/PKG-INFO
+[1.789s] writing dependency_links to ../../build/convey_message/convey_message.egg-info/dependency_links.txt
+[1.789s] writing entry points to ../../build/convey_message/convey_message.egg-info/entry_points.txt
+[1.789s] writing requirements to ../../build/convey_message/convey_message.egg-info/requires.txt
+[1.789s] writing top-level names to ../../build/convey_message/convey_message.egg-info/top_level.txt
+[1.792s] reading manifest file '../../build/convey_message/convey_message.egg-info/SOURCES.txt'
+[1.793s] writing manifest file '../../build/convey_message/convey_message.egg-info/SOURCES.txt'
+[1.793s] running build
+[1.793s] running build_py
+[1.793s] running install
+[1.794s] running install_lib
+[1.800s] running install_data
+[1.800s] running install_egg_info
+[1.800s] removing '/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages/convey_message-0.0.0-py3.10.egg-info' (and everything under it)
+[1.800s] Copying ../../build/convey_message/convey_message.egg-info to /home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages/convey_message-0.0.0-py3.10.egg-info
+[1.802s] running install_scripts
+[1.840s] Installing string_client script to /home/bino/ros2_ws/install/convey_message/lib/convey_message
+[1.840s] Installing string_server script to /home/bino/ros2_ws/install/convey_message/lib/convey_message
+[1.840s] writing list of installed files to '/home/bino/ros2_ws/build/convey_message/install.log'
+[1.905s] Invoked command in '/home/bino/ros2_ws/src/convey_message' returned '0': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/two_strings:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/three_integers:/home/bino/ros2_ws/install/odded_numbers:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/two_strings/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/three_integers/lib:/home/bino/ros2_ws/install/odded_numbers/lib:/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/convey_message/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/convey_message build --build-base /home/bino/ros2_ws/build/convey_message/build install --record /home/bino/ros2_ws/build/convey_message/install.log --single-version-externally-managed install_data

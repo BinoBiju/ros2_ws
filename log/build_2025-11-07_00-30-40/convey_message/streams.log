@@ -1,0 +1,22 @@
+[1.483s] Invoking command in '/home/bino/ros2_ws/src/convey_message': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/convey_message/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/convey_message build --build-base /home/bino/ros2_ws/build/convey_message/build install --record /home/bino/ros2_ws/build/convey_message/install.log --single-version-externally-managed install_data
+[2.142s] running egg_info
+[2.143s] writing ../../build/convey_message/convey_message.egg-info/PKG-INFO
+[2.144s] writing dependency_links to ../../build/convey_message/convey_message.egg-info/dependency_links.txt
+[2.144s] writing entry points to ../../build/convey_message/convey_message.egg-info/entry_points.txt
+[2.145s] writing requirements to ../../build/convey_message/convey_message.egg-info/requires.txt
+[2.146s] writing top-level names to ../../build/convey_message/convey_message.egg-info/top_level.txt
+[2.159s] reading manifest file '../../build/convey_message/convey_message.egg-info/SOURCES.txt'
+[2.159s] writing manifest file '../../build/convey_message/convey_message.egg-info/SOURCES.txt'
+[2.164s] running build
+[2.164s] running build_py
+[2.164s] running install
+[2.165s] running install_lib
+[2.165s] running install_data
+[2.165s] running install_egg_info
+[2.165s] removing '/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages/convey_message-0.0.0-py3.10.egg-info' (and everything under it)
+[2.165s] Copying ../../build/convey_message/convey_message.egg-info to /home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages/convey_message-0.0.0-py3.10.egg-info
+[2.179s] running install_scripts
+[2.213s] Installing string_client script to /home/bino/ros2_ws/install/convey_message/lib/convey_message
+[2.214s] Installing string_server script to /home/bino/ros2_ws/install/convey_message/lib/convey_message
+[2.214s] writing list of installed files to '/home/bino/ros2_ws/build/convey_message/install.log'
+[2.262s] Invoked command in '/home/bino/ros2_ws/src/convey_message' returned '0': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/convey_message/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/convey_message build --build-base /home/bino/ros2_ws/build/convey_message/build install --record /home/bino/ros2_ws/build/convey_message/install.log --single-version-externally-managed install_data

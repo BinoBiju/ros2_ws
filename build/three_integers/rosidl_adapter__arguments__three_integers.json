@@ -1,0 +1,6 @@
+{
+  "package_name": "three_integers",
+  "non_idl_tuples": [
+    "/home/bino/ros2_ws/src/three_integers:srv/MaximumThree.srv"
+  ]
+}

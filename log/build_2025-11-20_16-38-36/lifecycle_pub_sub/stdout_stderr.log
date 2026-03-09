@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/PKG-INFO
+writing dependency_links to ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/dependency_links.txt
+writing entry points to ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/entry_points.txt
+writing requirements to ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/requires.txt
+writing top-level names to ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/top_level.txt
+reading manifest file '../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/SOURCES.txt'
+writing manifest file '../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/SOURCES.txt'
+running build
+running build_py
+copying lifecycle_pub_sub/sub.py -> /home/bino/ros2_ws/build/lifecycle_pub_sub/build/lib/lifecycle_pub_sub
+running install
+running install_lib
+copying /home/bino/ros2_ws/build/lifecycle_pub_sub/build/lib/lifecycle_pub_sub/sub.py -> /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub
+byte-compiling /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub/sub.py to sub.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info to /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub-0.0.0-py3.10.egg-info
+running install_scripts
+Installing pune script to /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/lifecycle_pub_sub
+Installing sune script to /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/lifecycle_pub_sub
+writing list of installed files to '/home/bino/ros2_ws/build/lifecycle_pub_sub/install.log'

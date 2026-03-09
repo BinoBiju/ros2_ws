@@ -1,0 +1,688 @@
+[0.147s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.147s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7cf3b4752f20>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7cf3b4752950>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7cf3b4752950>>, mixin_verb=('build',))
+[0.344s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.344s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.344s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.344s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.344s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.344s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.344s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/bino/ros2_ws'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_float) by extensions ['ignore', 'ignore_ament_install']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_float) by extension 'ignore'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_float) by extension 'ignore_ament_install'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_float) by extensions ['colcon_pkg']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_float) by extension 'colcon_pkg'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_float) by extensions ['colcon_meta']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_float) by extension 'colcon_meta'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_float) by extensions ['ros']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_float) by extension 'ros'
+[0.364s] DEBUG:colcon.colcon_core.package_identification:Package 'src/add_float' with type 'ros.ament_cmake' and name 'add_float'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_three_ints_py) by extensions ['ignore', 'ignore_ament_install']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_three_ints_py) by extension 'ignore'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_three_ints_py) by extension 'ignore_ament_install'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_three_ints_py) by extensions ['colcon_pkg']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_three_ints_py) by extension 'colcon_pkg'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_three_ints_py) by extensions ['colcon_meta']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_three_ints_py) by extension 'colcon_meta'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_three_ints_py) by extensions ['ros']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/add_three_ints_py) by extension 'ros'
+[0.366s] DEBUG:colcon.colcon_core.package_identification:Package 'src/add_three_ints_py' with type 'ros.ament_python' and name 'add_three_ints_py'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_int) by extensions ['ignore', 'ignore_ament_install']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_int) by extension 'ignore'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_int) by extension 'ignore_ament_install'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_int) by extensions ['colcon_pkg']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_int) by extension 'colcon_pkg'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_int) by extensions ['colcon_meta']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_int) by extension 'colcon_meta'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_int) by extensions ['ros']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_int) by extension 'ros'
+[0.368s] DEBUG:colcon.colcon_core.package_identification:Package 'src/combine_int' with type 'ros.ament_cmake' and name 'combine_int'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_string) by extensions ['ignore', 'ignore_ament_install']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_string) by extension 'ignore'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_string) by extension 'ignore_ament_install'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_string) by extensions ['colcon_pkg']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_string) by extension 'colcon_pkg'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_string) by extensions ['colcon_meta']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_string) by extension 'colcon_meta'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_string) by extensions ['ros']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(src/combine_string) by extension 'ros'
+[0.369s] DEBUG:colcon.colcon_core.package_identification:Package 'src/combine_string' with type 'ros.ament_python' and name 'combine_string'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/convey_message) by extensions ['ignore', 'ignore_ament_install']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/convey_message) by extension 'ignore'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/convey_message) by extension 'ignore_ament_install'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/convey_message) by extensions ['colcon_pkg']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/convey_message) by extension 'colcon_pkg'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/convey_message) by extensions ['colcon_meta']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/convey_message) by extension 'colcon_meta'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/convey_message) by extensions ['ros']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/convey_message) by extension 'ros'
+[0.370s] DEBUG:colcon.colcon_core.package_identification:Package 'src/convey_message' with type 'ros.ament_python' and name 'convey_message'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extensions ['ignore', 'ignore_ament_install']
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extension 'ignore'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extension 'ignore_ament_install'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extensions ['colcon_pkg']
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extension 'colcon_pkg'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extensions ['colcon_meta']
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extension 'colcon_meta'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extensions ['ros']
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extension 'ros'
+[0.371s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cpp_pubsub' with type 'ros.ament_cmake' and name 'cpp_pubsub'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvlp_float) by extensions ['ignore', 'ignore_ament_install']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvlp_float) by extension 'ignore'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvlp_float) by extension 'ignore_ament_install'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvlp_float) by extensions ['colcon_pkg']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvlp_float) by extension 'colcon_pkg'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvlp_float) by extensions ['colcon_meta']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvlp_float) by extension 'colcon_meta'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvlp_float) by extensions ['ros']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvlp_float) by extension 'ros'
+[0.372s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dvlp_float' with type 'ros.ament_python' and name 'dvlp_float'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['ignore', 'ignore_ament_install']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'ignore'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'ignore_ament_install'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['colcon_pkg']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'colcon_pkg'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['colcon_meta']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'colcon_meta'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['ros']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'ros'
+[0.373s] DEBUG:colcon.colcon_core.package_identification:Package 'src/py_pubsub' with type 'ros.ament_python' and name 'py_pubsub'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/string_message) by extensions ['ignore', 'ignore_ament_install']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/string_message) by extension 'ignore'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/string_message) by extension 'ignore_ament_install'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/string_message) by extensions ['colcon_pkg']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/string_message) by extension 'colcon_pkg'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/string_message) by extensions ['colcon_meta']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/string_message) by extension 'colcon_meta'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/string_message) by extensions ['ros']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/string_message) by extension 'ros'
+[0.374s] DEBUG:colcon.colcon_core.package_identification:Package 'src/string_message' with type 'ros.ament_cmake' and name 'string_message'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/three_ints) by extensions ['ignore', 'ignore_ament_install']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/three_ints) by extension 'ignore'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/three_ints) by extension 'ignore_ament_install'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/three_ints) by extensions ['colcon_pkg']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/three_ints) by extension 'colcon_pkg'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/three_ints) by extensions ['colcon_meta']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/three_ints) by extension 'colcon_meta'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/three_ints) by extensions ['ros']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/three_ints) by extension 'ros'
+[0.375s] DEBUG:colcon.colcon_core.package_identification:Package 'src/three_ints' with type 'ros.ament_cmake' and name 'three_ints'
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.418s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.418s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.421s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 10 installed packages in /home/bino/ros2_ws/install
+[0.423s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 271 installed packages in /opt/ros/humble
+[0.424s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'add_float' build argument 'cmake_args' from command line to 'None'
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'add_float' build argument 'cmake_target' from command line to 'None'
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'add_float' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'add_float' build argument 'cmake_clean_cache' from command line to 'False'
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'add_float' build argument 'cmake_clean_first' from command line to 'False'
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'add_float' build argument 'cmake_force_configure' from command line to 'False'
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'add_float' build argument 'ament_cmake_args' from command line to 'None'
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'add_float' build argument 'catkin_cmake_args' from command line to 'None'
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'add_float' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.470s] DEBUG:colcon.colcon_core.verb:Building package 'add_float' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/ros2_ws/build/add_float', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/ros2_ws/install/add_float', 'merge_install': False, 'path': '/home/bino/ros2_ws/src/add_float', 'symlink_install': False, 'test_result_base': None}
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'combine_int' build argument 'cmake_args' from command line to 'None'
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'combine_int' build argument 'cmake_target' from command line to 'None'
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'combine_int' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'combine_int' build argument 'cmake_clean_cache' from command line to 'False'
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'combine_int' build argument 'cmake_clean_first' from command line to 'False'
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'combine_int' build argument 'cmake_force_configure' from command line to 'False'
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'combine_int' build argument 'ament_cmake_args' from command line to 'None'
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'combine_int' build argument 'catkin_cmake_args' from command line to 'None'
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'combine_int' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.470s] DEBUG:colcon.colcon_core.verb:Building package 'combine_int' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/ros2_ws/build/combine_int', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/ros2_ws/install/combine_int', 'merge_install': False, 'path': '/home/bino/ros2_ws/src/combine_int', 'symlink_install': False, 'test_result_base': None}
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_args' from command line to 'None'
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_target' from command line to 'None'
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_clean_first' from command line to 'False'
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_force_configure' from command line to 'False'
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'ament_cmake_args' from command line to 'None'
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.471s] DEBUG:colcon.colcon_core.verb:Building package 'cpp_pubsub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/ros2_ws/build/cpp_pubsub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/ros2_ws/install/cpp_pubsub', 'merge_install': False, 'path': '/home/bino/ros2_ws/src/cpp_pubsub', 'symlink_install': False, 'test_result_base': None}
+[0.472s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_args' from command line to 'None'
+[0.472s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_target' from command line to 'None'
+[0.472s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.472s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.472s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_clean_first' from command line to 'False'
+[0.472s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_force_configure' from command line to 'False'
+[0.472s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'ament_cmake_args' from command line to 'None'
+[0.472s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.472s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.472s] DEBUG:colcon.colcon_core.verb:Building package 'py_pubsub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/ros2_ws/build/py_pubsub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/ros2_ws/install/py_pubsub', 'merge_install': False, 'path': '/home/bino/ros2_ws/src/py_pubsub', 'symlink_install': False, 'test_result_base': None}
+[0.473s] Level 5:colcon.colcon_core.verb:set package 'string_message' build argument 'cmake_args' from command line to 'None'
+[0.473s] Level 5:colcon.colcon_core.verb:set package 'string_message' build argument 'cmake_target' from command line to 'None'
+[0.473s] Level 5:colcon.colcon_core.verb:set package 'string_message' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.473s] Level 5:colcon.colcon_core.verb:set package 'string_message' build argument 'cmake_clean_cache' from command line to 'False'
+[0.473s] Level 5:colcon.colcon_core.verb:set package 'string_message' build argument 'cmake_clean_first' from command line to 'False'
+[0.474s] Level 5:colcon.colcon_core.verb:set package 'string_message' build argument 'cmake_force_configure' from command line to 'False'
+[0.474s] Level 5:colcon.colcon_core.verb:set package 'string_message' build argument 'ament_cmake_args' from command line to 'None'
+[0.474s] Level 5:colcon.colcon_core.verb:set package 'string_message' build argument 'catkin_cmake_args' from command line to 'None'
+[0.474s] Level 5:colcon.colcon_core.verb:set package 'string_message' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.474s] DEBUG:colcon.colcon_core.verb:Building package 'string_message' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/ros2_ws/build/string_message', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/ros2_ws/install/string_message', 'merge_install': False, 'path': '/home/bino/ros2_ws/src/string_message', 'symlink_install': False, 'test_result_base': None}
+[0.475s] Level 5:colcon.colcon_core.verb:set package 'three_ints' build argument 'cmake_args' from command line to 'None'
+[0.475s] Level 5:colcon.colcon_core.verb:set package 'three_ints' build argument 'cmake_target' from command line to 'None'
+[0.475s] Level 5:colcon.colcon_core.verb:set package 'three_ints' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'three_ints' build argument 'cmake_clean_cache' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'three_ints' build argument 'cmake_clean_first' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'three_ints' build argument 'cmake_force_configure' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'three_ints' build argument 'ament_cmake_args' from command line to 'None'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'three_ints' build argument 'catkin_cmake_args' from command line to 'None'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'three_ints' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.476s] DEBUG:colcon.colcon_core.verb:Building package 'three_ints' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/ros2_ws/build/three_ints', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/ros2_ws/install/three_ints', 'merge_install': False, 'path': '/home/bino/ros2_ws/src/three_ints', 'symlink_install': False, 'test_result_base': None}
+[0.477s] Level 5:colcon.colcon_core.verb:set package 'add_three_ints_py' build argument 'cmake_args' from command line to 'None'
+[0.477s] Level 5:colcon.colcon_core.verb:set package 'add_three_ints_py' build argument 'cmake_target' from command line to 'None'
+[0.477s] Level 5:colcon.colcon_core.verb:set package 'add_three_ints_py' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.477s] Level 5:colcon.colcon_core.verb:set package 'add_three_ints_py' build argument 'cmake_clean_cache' from command line to 'False'
+[0.477s] Level 5:colcon.colcon_core.verb:set package 'add_three_ints_py' build argument 'cmake_clean_first' from command line to 'False'
+[0.477s] Level 5:colcon.colcon_core.verb:set package 'add_three_ints_py' build argument 'cmake_force_configure' from command line to 'False'
+[0.477s] Level 5:colcon.colcon_core.verb:set package 'add_three_ints_py' build argument 'ament_cmake_args' from command line to 'None'
+[0.477s] Level 5:colcon.colcon_core.verb:set package 'add_three_ints_py' build argument 'catkin_cmake_args' from command line to 'None'
+[0.477s] Level 5:colcon.colcon_core.verb:set package 'add_three_ints_py' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.477s] DEBUG:colcon.colcon_core.verb:Building package 'add_three_ints_py' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/ros2_ws/build/add_three_ints_py', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/ros2_ws/install/add_three_ints_py', 'merge_install': False, 'path': '/home/bino/ros2_ws/src/add_three_ints_py', 'symlink_install': False, 'test_result_base': None}
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'combine_string' build argument 'cmake_args' from command line to 'None'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'combine_string' build argument 'cmake_target' from command line to 'None'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'combine_string' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'combine_string' build argument 'cmake_clean_cache' from command line to 'False'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'combine_string' build argument 'cmake_clean_first' from command line to 'False'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'combine_string' build argument 'cmake_force_configure' from command line to 'False'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'combine_string' build argument 'ament_cmake_args' from command line to 'None'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'combine_string' build argument 'catkin_cmake_args' from command line to 'None'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'combine_string' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.478s] DEBUG:colcon.colcon_core.verb:Building package 'combine_string' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/ros2_ws/build/combine_string', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/ros2_ws/install/combine_string', 'merge_install': False, 'path': '/home/bino/ros2_ws/src/combine_string', 'symlink_install': False, 'test_result_base': None}
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'convey_message' build argument 'cmake_args' from command line to 'None'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'convey_message' build argument 'cmake_target' from command line to 'None'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'convey_message' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.478s] Level 5:colcon.colcon_core.verb:set package 'convey_message' build argument 'cmake_clean_cache' from command line to 'False'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'convey_message' build argument 'cmake_clean_first' from command line to 'False'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'convey_message' build argument 'cmake_force_configure' from command line to 'False'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'convey_message' build argument 'ament_cmake_args' from command line to 'None'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'convey_message' build argument 'catkin_cmake_args' from command line to 'None'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'convey_message' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.479s] DEBUG:colcon.colcon_core.verb:Building package 'convey_message' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/ros2_ws/build/convey_message', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/ros2_ws/install/convey_message', 'merge_install': False, 'path': '/home/bino/ros2_ws/src/convey_message', 'symlink_install': False, 'test_result_base': None}
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'dvlp_float' build argument 'cmake_args' from command line to 'None'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'dvlp_float' build argument 'cmake_target' from command line to 'None'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'dvlp_float' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'dvlp_float' build argument 'cmake_clean_cache' from command line to 'False'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'dvlp_float' build argument 'cmake_clean_first' from command line to 'False'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'dvlp_float' build argument 'cmake_force_configure' from command line to 'False'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'dvlp_float' build argument 'ament_cmake_args' from command line to 'None'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'dvlp_float' build argument 'catkin_cmake_args' from command line to 'None'
+[0.479s] Level 5:colcon.colcon_core.verb:set package 'dvlp_float' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.479s] DEBUG:colcon.colcon_core.verb:Building package 'dvlp_float' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/ros2_ws/build/dvlp_float', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/ros2_ws/install/dvlp_float', 'merge_install': False, 'path': '/home/bino/ros2_ws/src/dvlp_float', 'symlink_install': False, 'test_result_base': None}
+[0.480s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.481s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.482s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/bino/ros2_ws/src/add_float' with build type 'ament_cmake'
+[0.483s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/bino/ros2_ws/src/add_float'
+[0.486s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.486s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.486s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.493s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/bino/ros2_ws/src/combine_int' with build type 'ament_cmake'
+[0.494s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/bino/ros2_ws/src/combine_int'
+[0.494s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.494s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.523s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/build/add_float': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/add_float -- -j2 -l2
+[0.570s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/build/combine_int': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/combine_int -- -j2 -l2
+[1.991s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/build/combine_int' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/combine_int -- -j2 -l2
+[2.012s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/build/combine_int': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/combine_int
+[2.130s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/build/add_float' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/add_float -- -j2 -l2
+[2.138s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/build/add_float': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/add_float
+[2.190s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(combine_int)
+[2.194s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/build/combine_int' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/combine_int
+[2.198s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int' for CMake module files
+[2.199s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int' for CMake config files
+[2.199s] Level 1:colcon.colcon_core.shell:create_environment_hook('combine_int', 'cmake_prefix_path')
+[2.200s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/cmake_prefix_path.ps1'
+[2.204s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/cmake_prefix_path.dsv'
+[2.206s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/cmake_prefix_path.sh'
+[2.210s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int/lib'
+[2.210s] Level 1:colcon.colcon_core.shell:create_environment_hook('combine_int', 'ld_library_path_lib')
+[2.211s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/ld_library_path_lib.ps1'
+[2.212s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/ld_library_path_lib.dsv'
+[2.213s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/ld_library_path_lib.sh'
+[2.214s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int/bin'
+[2.214s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int/lib/pkgconfig/combine_int.pc'
+[2.215s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int/lib/python3.10/site-packages'
+[2.215s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int/bin'
+[2.216s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_int/share/combine_int/package.ps1'
+[2.217s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/combine_int/share/combine_int/package.dsv'
+[2.218s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_int/share/combine_int/package.sh'
+[2.220s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_int/share/combine_int/package.bash'
+[2.221s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_int/share/combine_int/package.zsh'
+[2.222s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/combine_int/share/colcon-core/packages/combine_int)
+[2.223s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(combine_int)
+[2.224s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int' for CMake module files
+[2.224s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int' for CMake config files
+[2.225s] Level 1:colcon.colcon_core.shell:create_environment_hook('combine_int', 'cmake_prefix_path')
+[2.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/cmake_prefix_path.ps1'
+[2.226s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/cmake_prefix_path.dsv'
+[2.227s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/cmake_prefix_path.sh'
+[2.228s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int/lib'
+[2.228s] Level 1:colcon.colcon_core.shell:create_environment_hook('combine_int', 'ld_library_path_lib')
+[2.228s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/ld_library_path_lib.ps1'
+[2.229s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/ld_library_path_lib.dsv'
+[2.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_int/share/combine_int/hook/ld_library_path_lib.sh'
+[2.231s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int/bin'
+[2.231s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int/lib/pkgconfig/combine_int.pc'
+[2.231s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int/lib/python3.10/site-packages'
+[2.232s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_int/bin'
+[2.232s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_int/share/combine_int/package.ps1'
+[2.233s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/combine_int/share/combine_int/package.dsv'
+[2.234s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_int/share/combine_int/package.sh'
+[2.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_int/share/combine_int/package.bash'
+[2.236s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_int/share/combine_int/package.zsh'
+[2.236s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/combine_int/share/colcon-core/packages/combine_int)
+[2.238s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/bino/ros2_ws/src/string_message' with build type 'ament_cmake'
+[2.238s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/bino/ros2_ws/src/string_message'
+[2.238s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.239s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.277s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/build/string_message': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/string_message -- -j2 -l2
+[2.416s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(add_float)
+[2.416s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float' for CMake module files
+[2.417s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float' for CMake config files
+[2.418s] Level 1:colcon.colcon_core.shell:create_environment_hook('add_float', 'cmake_prefix_path')
+[2.418s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_float/share/add_float/hook/cmake_prefix_path.ps1'
+[2.419s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/build/add_float' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/add_float
+[2.424s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/add_float/share/add_float/hook/cmake_prefix_path.dsv'
+[2.424s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_float/share/add_float/hook/cmake_prefix_path.sh'
+[2.426s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float/lib'
+[2.426s] Level 1:colcon.colcon_core.shell:create_environment_hook('add_float', 'ld_library_path_lib')
+[2.427s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_float/share/add_float/hook/ld_library_path_lib.ps1'
+[2.428s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/add_float/share/add_float/hook/ld_library_path_lib.dsv'
+[2.431s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_float/share/add_float/hook/ld_library_path_lib.sh'
+[2.435s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float/bin'
+[2.435s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float/lib/pkgconfig/add_float.pc'
+[2.436s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float/lib/python3.10/site-packages'
+[2.436s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float/bin'
+[2.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_float/share/add_float/package.ps1'
+[2.440s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/add_float/share/add_float/package.dsv'
+[2.442s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_float/share/add_float/package.sh'
+[2.443s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_float/share/add_float/package.bash'
+[2.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_float/share/add_float/package.zsh'
+[2.454s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/add_float/share/colcon-core/packages/add_float)
+[2.456s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(add_float)
+[2.456s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float' for CMake module files
+[2.457s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float' for CMake config files
+[2.458s] Level 1:colcon.colcon_core.shell:create_environment_hook('add_float', 'cmake_prefix_path')
+[2.458s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_float/share/add_float/hook/cmake_prefix_path.ps1'
+[2.473s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/add_float/share/add_float/hook/cmake_prefix_path.dsv'
+[2.474s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_float/share/add_float/hook/cmake_prefix_path.sh'
+[2.483s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float/lib'
+[2.483s] Level 1:colcon.colcon_core.shell:create_environment_hook('add_float', 'ld_library_path_lib')
+[2.483s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_float/share/add_float/hook/ld_library_path_lib.ps1'
+[2.486s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/add_float/share/add_float/hook/ld_library_path_lib.dsv'
+[2.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_float/share/add_float/hook/ld_library_path_lib.sh'
+[2.489s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float/bin'
+[2.489s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float/lib/pkgconfig/add_float.pc'
+[2.490s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float/lib/python3.10/site-packages'
+[2.490s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_float/bin'
+[2.491s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_float/share/add_float/package.ps1'
+[2.491s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/add_float/share/add_float/package.dsv'
+[2.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_float/share/add_float/package.sh'
+[2.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_float/share/add_float/package.bash'
+[2.494s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_float/share/add_float/package.zsh'
+[2.495s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/add_float/share/colcon-core/packages/add_float)
+[2.499s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/bino/ros2_ws/src/three_ints' with build type 'ament_cmake'
+[2.500s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/bino/ros2_ws/src/three_ints'
+[2.503s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.503s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.533s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/build/three_ints': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/three_ints -- -j2 -l2
+[3.961s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/build/string_message' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/string_message -- -j2 -l2
+[3.966s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/build/string_message': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/string_message
+[4.131s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(string_message)
+[4.131s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message' for CMake module files
+[4.139s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message' for CMake config files
+[4.142s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/build/string_message' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/string_message
+[4.144s] Level 1:colcon.colcon_core.shell:create_environment_hook('string_message', 'cmake_prefix_path')
+[4.147s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/string_message/share/string_message/hook/cmake_prefix_path.ps1'
+[4.148s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/string_message/share/string_message/hook/cmake_prefix_path.dsv'
+[4.149s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/string_message/share/string_message/hook/cmake_prefix_path.sh'
+[4.159s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message/lib'
+[4.159s] Level 1:colcon.colcon_core.shell:create_environment_hook('string_message', 'ld_library_path_lib')
+[4.160s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/string_message/share/string_message/hook/ld_library_path_lib.ps1'
+[4.162s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/string_message/share/string_message/hook/ld_library_path_lib.dsv'
+[4.163s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/string_message/share/string_message/hook/ld_library_path_lib.sh'
+[4.165s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message/bin'
+[4.165s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message/lib/pkgconfig/string_message.pc'
+[4.166s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message/lib/python3.10/site-packages'
+[4.167s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message/bin'
+[4.168s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/string_message/share/string_message/package.ps1'
+[4.169s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/string_message/share/string_message/package.dsv'
+[4.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/string_message/share/string_message/package.sh'
+[4.172s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/string_message/share/string_message/package.bash'
+[4.173s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/string_message/share/string_message/package.zsh'
+[4.174s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/string_message/share/colcon-core/packages/string_message)
+[4.175s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(string_message)
+[4.176s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message' for CMake module files
+[4.177s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message' for CMake config files
+[4.178s] Level 1:colcon.colcon_core.shell:create_environment_hook('string_message', 'cmake_prefix_path')
+[4.179s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/string_message/share/string_message/hook/cmake_prefix_path.ps1'
+[4.180s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/string_message/share/string_message/hook/cmake_prefix_path.dsv'
+[4.181s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/string_message/share/string_message/hook/cmake_prefix_path.sh'
+[4.183s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message/lib'
+[4.183s] Level 1:colcon.colcon_core.shell:create_environment_hook('string_message', 'ld_library_path_lib')
+[4.184s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/string_message/share/string_message/hook/ld_library_path_lib.ps1'
+[4.187s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/string_message/share/string_message/hook/ld_library_path_lib.dsv'
+[4.190s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/string_message/share/string_message/hook/ld_library_path_lib.sh'
+[4.192s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message/bin'
+[4.193s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message/lib/pkgconfig/string_message.pc'
+[4.193s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message/lib/python3.10/site-packages'
+[4.194s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/string_message/bin'
+[4.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/string_message/share/string_message/package.ps1'
+[4.195s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/string_message/share/string_message/package.dsv'
+[4.198s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/string_message/share/string_message/package.sh'
+[4.200s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/string_message/share/string_message/package.bash'
+[4.201s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/string_message/share/string_message/package.zsh'
+[4.202s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/string_message/share/colcon-core/packages/string_message)
+[4.203s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/bino/ros2_ws/src/cpp_pubsub' with build type 'ament_cmake'
+[4.203s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/bino/ros2_ws/src/cpp_pubsub'
+[4.203s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.204s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/build/three_ints' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/three_ints -- -j2 -l2
+[4.216s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/build/three_ints': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/three_ints
+[4.227s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/cpp_pubsub -- -j2 -l2
+[4.463s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(three_ints)
+[4.464s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints' for CMake module files
+[4.465s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/build/three_ints' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/three_ints
+[4.467s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints' for CMake config files
+[4.468s] Level 1:colcon.colcon_core.shell:create_environment_hook('three_ints', 'cmake_prefix_path')
+[4.468s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/cmake_prefix_path.ps1'
+[4.472s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/cmake_prefix_path.dsv'
+[4.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/cmake_prefix_path.sh'
+[4.481s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints/lib'
+[4.481s] Level 1:colcon.colcon_core.shell:create_environment_hook('three_ints', 'ld_library_path_lib')
+[4.481s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/ld_library_path_lib.ps1'
+[4.482s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/ld_library_path_lib.dsv'
+[4.483s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/ld_library_path_lib.sh'
+[4.483s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints/bin'
+[4.484s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints/lib/pkgconfig/three_ints.pc'
+[4.484s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints/lib/python3.10/site-packages'
+[4.484s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints/bin'
+[4.485s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/three_ints/share/three_ints/package.ps1'
+[4.486s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/three_ints/share/three_ints/package.dsv'
+[4.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/three_ints/share/three_ints/package.sh'
+[4.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/three_ints/share/three_ints/package.bash'
+[4.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/three_ints/share/three_ints/package.zsh'
+[4.489s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/three_ints/share/colcon-core/packages/three_ints)
+[4.491s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(three_ints)
+[4.491s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints' for CMake module files
+[4.492s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints' for CMake config files
+[4.492s] Level 1:colcon.colcon_core.shell:create_environment_hook('three_ints', 'cmake_prefix_path')
+[4.493s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/cmake_prefix_path.ps1'
+[4.493s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/cmake_prefix_path.dsv'
+[4.496s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/cmake_prefix_path.sh'
+[4.498s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints/lib'
+[4.498s] Level 1:colcon.colcon_core.shell:create_environment_hook('three_ints', 'ld_library_path_lib')
+[4.498s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/ld_library_path_lib.ps1'
+[4.500s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/ld_library_path_lib.dsv'
+[4.503s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/three_ints/share/three_ints/hook/ld_library_path_lib.sh'
+[4.504s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints/bin'
+[4.505s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints/lib/pkgconfig/three_ints.pc'
+[4.505s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints/lib/python3.10/site-packages'
+[4.506s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/three_ints/bin'
+[4.506s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/three_ints/share/three_ints/package.ps1'
+[4.510s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/three_ints/share/three_ints/package.dsv'
+[4.511s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/three_ints/share/three_ints/package.sh'
+[4.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/three_ints/share/three_ints/package.bash'
+[4.514s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/three_ints/share/three_ints/package.zsh'
+[4.516s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/three_ints/share/colcon-core/packages/three_ints)
+[4.517s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bino/ros2_ws/src/py_pubsub' with build type 'ament_python'
+[4.522s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_pubsub', 'ament_prefix_path')
+[4.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/hook/ament_prefix_path.ps1'
+[4.524s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/hook/ament_prefix_path.dsv'
+[4.525s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/hook/ament_prefix_path.sh'
+[4.528s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.528s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.080s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bino/ros2_ws/src/py_pubsub'
+[5.081s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.081s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.088s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/cpp_pubsub -- -j2 -l2
+[5.092s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/cpp_pubsub
+[5.144s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cpp_pubsub)
+[5.145s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub' for CMake module files
+[5.145s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/cpp_pubsub
+[5.148s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub' for CMake config files
+[5.151s] Level 1:colcon.colcon_core.shell:create_environment_hook('cpp_pubsub', 'cmake_prefix_path')
+[5.151s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.ps1'
+[5.152s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.dsv'
+[5.152s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.sh'
+[5.154s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub/lib'
+[5.154s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub/bin'
+[5.154s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub/lib/pkgconfig/cpp_pubsub.pc'
+[5.154s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub/lib/python3.10/site-packages'
+[5.155s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub/bin'
+[5.155s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.ps1'
+[5.156s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.dsv'
+[5.157s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.sh'
+[5.157s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.bash'
+[5.158s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.zsh'
+[5.159s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/cpp_pubsub/share/colcon-core/packages/cpp_pubsub)
+[5.160s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cpp_pubsub)
+[5.160s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub' for CMake module files
+[5.160s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub' for CMake config files
+[5.161s] Level 1:colcon.colcon_core.shell:create_environment_hook('cpp_pubsub', 'cmake_prefix_path')
+[5.161s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.ps1'
+[5.162s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.dsv'
+[5.162s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.sh'
+[5.163s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub/lib'
+[5.164s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub/bin'
+[5.164s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub/lib/pkgconfig/cpp_pubsub.pc'
+[5.164s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub/lib/python3.10/site-packages'
+[5.164s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/cpp_pubsub/bin'
+[5.165s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.ps1'
+[5.166s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.dsv'
+[5.167s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.sh'
+[5.170s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.bash'
+[5.173s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.zsh'
+[5.174s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/cpp_pubsub/share/colcon-core/packages/cpp_pubsub)
+[5.174s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bino/ros2_ws/src/add_three_ints_py' with build type 'ament_python'
+[5.175s] Level 1:colcon.colcon_core.shell:create_environment_hook('add_three_ints_py', 'ament_prefix_path')
+[5.175s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/hook/ament_prefix_path.ps1'
+[5.176s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/hook/ament_prefix_path.dsv'
+[5.177s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/hook/ament_prefix_path.sh'
+[5.178s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.179s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.858s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bino/ros2_ws/src/add_three_ints_py'
+[5.858s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.858s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/src/py_pubsub': PYTHONPATH=/home/bino/ros2_ws/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /home/bino/ros2_ws/build/py_pubsub/build install --record /home/bino/ros2_ws/build/py_pubsub/install.log --single-version-externally-managed install_data
+[6.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/src/add_three_ints_py': PYTHONPATH=/home/bino/ros2_ws/build/add_three_ints_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/add_three_ints_py build --build-base /home/bino/ros2_ws/build/add_three_ints_py/build install --record /home/bino/ros2_ws/build/add_three_ints_py/install.log --single-version-externally-managed install_data
+[6.776s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/py_pubsub' for CMake module files
+[6.778s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/py_pubsub' for CMake config files
+[6.779s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/src/py_pubsub' returned '0': PYTHONPATH=/home/bino/ros2_ws/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /home/bino/ros2_ws/build/py_pubsub/build install --record /home/bino/ros2_ws/build/py_pubsub/install.log --single-version-externally-managed install_data
+[6.786s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/py_pubsub/lib'
+[6.786s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/py_pubsub/bin'
+[6.786s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/py_pubsub/lib/pkgconfig/py_pubsub.pc'
+[6.786s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/py_pubsub/lib/python3.10/site-packages'
+[6.786s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_pubsub', 'pythonpath')
+[6.787s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/hook/pythonpath.ps1'
+[6.788s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/hook/pythonpath.dsv'
+[6.789s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/hook/pythonpath.sh'
+[6.791s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/py_pubsub/bin'
+[6.791s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(py_pubsub)
+[6.791s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/package.ps1'
+[6.793s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/package.dsv'
+[6.794s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/package.sh'
+[6.794s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/package.bash'
+[6.795s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/py_pubsub/share/py_pubsub/package.zsh'
+[6.796s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/py_pubsub/share/colcon-core/packages/py_pubsub)
+[6.796s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bino/ros2_ws/src/combine_string' with build type 'ament_python'
+[6.796s] Level 1:colcon.colcon_core.shell:create_environment_hook('combine_string', 'ament_prefix_path')
+[6.797s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_string/share/combine_string/hook/ament_prefix_path.ps1'
+[6.798s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/combine_string/share/combine_string/hook/ament_prefix_path.dsv'
+[6.799s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_string/share/combine_string/hook/ament_prefix_path.sh'
+[6.802s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.802s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.443s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bino/ros2_ws/src/combine_string'
+[7.444s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.444s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.451s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_three_ints_py' for CMake module files
+[7.453s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/src/add_three_ints_py' returned '0': PYTHONPATH=/home/bino/ros2_ws/build/add_three_ints_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/add_three_ints_py build --build-base /home/bino/ros2_ws/build/add_three_ints_py/build install --record /home/bino/ros2_ws/build/add_three_ints_py/install.log --single-version-externally-managed install_data
+[7.455s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_three_ints_py' for CMake config files
+[7.460s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_three_ints_py/lib'
+[7.460s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_three_ints_py/bin'
+[7.461s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_three_ints_py/lib/pkgconfig/add_three_ints_py.pc'
+[7.462s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages'
+[7.462s] Level 1:colcon.colcon_core.shell:create_environment_hook('add_three_ints_py', 'pythonpath')
+[7.463s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/hook/pythonpath.ps1'
+[7.465s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/hook/pythonpath.dsv'
+[7.468s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/hook/pythonpath.sh'
+[7.471s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/add_three_ints_py/bin'
+[7.471s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(add_three_ints_py)
+[7.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/package.ps1'
+[7.474s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/package.dsv'
+[7.475s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/package.sh'
+[7.477s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/package.bash'
+[7.478s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/add_three_ints_py/share/add_three_ints_py/package.zsh'
+[7.479s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/add_three_ints_py/share/colcon-core/packages/add_three_ints_py)
+[7.481s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bino/ros2_ws/src/convey_message' with build type 'ament_python'
+[7.481s] Level 1:colcon.colcon_core.shell:create_environment_hook('convey_message', 'ament_prefix_path')
+[7.482s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/convey_message/share/convey_message/hook/ament_prefix_path.ps1'
+[7.483s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/convey_message/share/convey_message/hook/ament_prefix_path.dsv'
+[7.485s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/convey_message/share/convey_message/hook/ament_prefix_path.sh'
+[7.486s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.487s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.099s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bino/ros2_ws/src/convey_message'
+[8.099s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.099s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.394s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/src/combine_string': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/combine_string/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/combine_string build --build-base /home/bino/ros2_ws/build/combine_string/build install --record /home/bino/ros2_ws/build/combine_string/install.log --single-version-externally-managed install_data
+[8.888s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/src/convey_message': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/convey_message/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/convey_message build --build-base /home/bino/ros2_ws/build/convey_message/build install --record /home/bino/ros2_ws/build/convey_message/install.log --single-version-externally-managed install_data
+[9.051s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_string' for CMake module files
+[9.055s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/src/combine_string' returned '0': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/combine_string/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/combine_string build --build-base /home/bino/ros2_ws/build/combine_string/build install --record /home/bino/ros2_ws/build/combine_string/install.log --single-version-externally-managed install_data
+[9.055s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_string' for CMake config files
+[9.056s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_string/lib'
+[9.056s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_string/bin'
+[9.056s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_string/lib/pkgconfig/combine_string.pc'
+[9.057s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages'
+[9.057s] Level 1:colcon.colcon_core.shell:create_environment_hook('combine_string', 'pythonpath')
+[9.057s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_string/share/combine_string/hook/pythonpath.ps1'
+[9.058s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/combine_string/share/combine_string/hook/pythonpath.dsv'
+[9.059s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/combine_string/share/combine_string/hook/pythonpath.sh'
+[9.060s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/combine_string/bin'
+[9.060s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(combine_string)
+[9.061s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_string/share/combine_string/package.ps1'
+[9.061s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/combine_string/share/combine_string/package.dsv'
+[9.062s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_string/share/combine_string/package.sh'
+[9.063s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_string/share/combine_string/package.bash'
+[9.064s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/combine_string/share/combine_string/package.zsh'
+[9.064s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/combine_string/share/colcon-core/packages/combine_string)
+[9.065s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bino/ros2_ws/src/dvlp_float' with build type 'ament_python'
+[9.065s] Level 1:colcon.colcon_core.shell:create_environment_hook('dvlp_float', 'ament_prefix_path')
+[9.066s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/hook/ament_prefix_path.ps1'
+[9.069s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/hook/ament_prefix_path.dsv'
+[9.072s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/hook/ament_prefix_path.sh'
+[9.073s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[9.073s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[9.713s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bino/ros2_ws/src/dvlp_float'
+[9.713s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[9.713s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[9.720s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/convey_message' for CMake module files
+[9.721s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/convey_message' for CMake config files
+[9.722s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/convey_message/lib'
+[9.722s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/convey_message/bin'
+[9.722s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/convey_message/lib/pkgconfig/convey_message.pc'
+[9.722s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages'
+[9.722s] Level 1:colcon.colcon_core.shell:create_environment_hook('convey_message', 'pythonpath')
+[9.723s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/convey_message/share/convey_message/hook/pythonpath.ps1'
+[9.724s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/src/convey_message' returned '0': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/convey_message/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/convey_message build --build-base /home/bino/ros2_ws/build/convey_message/build install --record /home/bino/ros2_ws/build/convey_message/install.log --single-version-externally-managed install_data
+[9.724s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/convey_message/share/convey_message/hook/pythonpath.dsv'
+[9.725s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/convey_message/share/convey_message/hook/pythonpath.sh'
+[9.726s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/convey_message/bin'
+[9.726s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(convey_message)
+[9.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/convey_message/share/convey_message/package.ps1'
+[9.728s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/convey_message/share/convey_message/package.dsv'
+[9.729s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/convey_message/share/convey_message/package.sh'
+[9.730s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/convey_message/share/convey_message/package.bash'
+[9.731s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/convey_message/share/convey_message/package.zsh'
+[9.731s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/convey_message/share/colcon-core/packages/convey_message)
+[10.331s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/ros2_ws/src/dvlp_float': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/add_float:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int LD_LIBRARY_PATH=/home/bino/ros2_ws/install/add_float/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/combine_int/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/dvlp_float/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dvlp_float build --build-base /home/bino/ros2_ws/build/dvlp_float/build install --record /home/bino/ros2_ws/build/dvlp_float/install.log --single-version-externally-managed install_data
+[10.833s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/dvlp_float' for CMake module files
+[10.835s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/ros2_ws/src/dvlp_float' returned '0': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/add_float:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int LD_LIBRARY_PATH=/home/bino/ros2_ws/install/add_float/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/combine_int/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/dvlp_float/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dvlp_float build --build-base /home/bino/ros2_ws/build/dvlp_float/build install --record /home/bino/ros2_ws/build/dvlp_float/install.log --single-version-externally-managed install_data
+[10.835s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/dvlp_float' for CMake config files
+[10.836s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/dvlp_float/lib'
+[10.836s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/dvlp_float/bin'
+[10.836s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/dvlp_float/lib/pkgconfig/dvlp_float.pc'
+[10.836s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages'
+[10.837s] Level 1:colcon.colcon_core.shell:create_environment_hook('dvlp_float', 'pythonpath')
+[10.837s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/hook/pythonpath.ps1'
+[10.838s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/hook/pythonpath.dsv'
+[10.838s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/hook/pythonpath.sh'
+[10.840s] Level 1:colcon.colcon_core.environment:checking '/home/bino/ros2_ws/install/dvlp_float/bin'
+[10.840s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dvlp_float)
+[10.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/package.ps1'
+[10.841s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/package.dsv'
+[10.843s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/package.sh'
+[10.844s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/package.bash'
+[10.845s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/ros2_ws/install/dvlp_float/share/dvlp_float/package.zsh'
+[10.846s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/ros2_ws/install/dvlp_float/share/colcon-core/packages/dvlp_float)
+[10.846s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[10.847s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[10.847s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[10.847s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[10.855s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[10.856s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[10.856s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[10.884s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[10.885s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bino/ros2_ws/install/local_setup.ps1'
+[10.887s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/bino/ros2_ws/install/_local_setup_util_ps1.py'
+[10.892s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bino/ros2_ws/install/setup.ps1'
+[10.894s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bino/ros2_ws/install/local_setup.sh'
+[10.895s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/bino/ros2_ws/install/_local_setup_util_sh.py'
+[10.896s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bino/ros2_ws/install/setup.sh'
+[10.901s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bino/ros2_ws/install/local_setup.bash'
+[10.902s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bino/ros2_ws/install/setup.bash'
+[10.906s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bino/ros2_ws/install/local_setup.zsh'
+[10.909s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bino/ros2_ws/install/setup.zsh'

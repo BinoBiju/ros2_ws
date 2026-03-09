@@ -1,0 +1,22 @@
+[1.590s] Invoking command in '/home/bino/ros2_ws/src/add_three_ints_py': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/odded_numbers:/home/bino/ros2_ws/install/two_strings:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/odded_numbers/lib:/home/bino/ros2_ws/install/two_strings/lib:/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/add_three_ints_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/add_three_ints_py build --build-base /home/bino/ros2_ws/build/add_three_ints_py/build install --record /home/bino/ros2_ws/build/add_three_ints_py/install.log --single-version-externally-managed install_data
+[1.998s] running egg_info
+[1.998s] writing ../../build/add_three_ints_py/add_three_ints_py.egg-info/PKG-INFO
+[1.998s] writing dependency_links to ../../build/add_three_ints_py/add_three_ints_py.egg-info/dependency_links.txt
+[1.998s] writing entry points to ../../build/add_three_ints_py/add_three_ints_py.egg-info/entry_points.txt
+[1.998s] writing requirements to ../../build/add_three_ints_py/add_three_ints_py.egg-info/requires.txt
+[1.998s] writing top-level names to ../../build/add_three_ints_py/add_three_ints_py.egg-info/top_level.txt
+[2.004s] reading manifest file '../../build/add_three_ints_py/add_three_ints_py.egg-info/SOURCES.txt'
+[2.005s] writing manifest file '../../build/add_three_ints_py/add_three_ints_py.egg-info/SOURCES.txt'
+[2.005s] running build
+[2.005s] running build_py
+[2.005s] running install
+[2.005s] running install_lib
+[2.018s] running install_data
+[2.023s] running install_egg_info
+[2.025s] removing '/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages/add_three_ints_py-0.0.0-py3.10.egg-info' (and everything under it)
+[2.028s] Copying ../../build/add_three_ints_py/add_three_ints_py.egg-info to /home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages/add_three_ints_py-0.0.0-py3.10.egg-info
+[2.028s] running install_scripts
+[2.065s] Installing add_three_ints_cliented script to /home/bino/ros2_ws/install/add_three_ints_py/lib/add_three_ints_py
+[2.065s] Installing add_three_ints_server script to /home/bino/ros2_ws/install/add_three_ints_py/lib/add_three_ints_py
+[2.066s] writing list of installed files to '/home/bino/ros2_ws/build/add_three_ints_py/install.log'
+[2.135s] Invoked command in '/home/bino/ros2_ws/src/add_three_ints_py' returned '0': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/odded_numbers:/home/bino/ros2_ws/install/two_strings:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/odded_numbers/lib:/home/bino/ros2_ws/install/two_strings/lib:/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/add_three_ints_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/add_three_ints_py build --build-base /home/bino/ros2_ws/build/add_three_ints_py/build install --record /home/bino/ros2_ws/build/add_three_ints_py/install.log --single-version-externally-managed install_data

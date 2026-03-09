@@ -1,0 +1,2 @@
+Invoking command in '/home/bino/ros2_ws/build/lifecycle_pub_sub': /usr/bin/cmake /home/bino/ros2_ws/src/lifecycle_pub_sub -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/lifecycle_pub_sub
+Invoked command in '/home/bino/ros2_ws/build/lifecycle_pub_sub' returned '1': /usr/bin/cmake /home/bino/ros2_ws/src/lifecycle_pub_sub -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/lifecycle_pub_sub

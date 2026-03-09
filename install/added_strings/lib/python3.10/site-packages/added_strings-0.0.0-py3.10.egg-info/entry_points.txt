@@ -1,0 +1,4 @@
+[console_scripts]
+key_clr = added_strings.adding_clin:main
+say_ssr = added_strings.adding_sir:main
+

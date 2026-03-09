@@ -1,0 +1,1 @@
+Invoking command in '/home/bino/ros2_ws/build/string_message': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/string_message -- -j2 -l2

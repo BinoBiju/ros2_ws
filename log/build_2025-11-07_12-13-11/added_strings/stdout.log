@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/added_strings/added_strings.egg-info/PKG-INFO
+writing dependency_links to ../../build/added_strings/added_strings.egg-info/dependency_links.txt
+writing entry points to ../../build/added_strings/added_strings.egg-info/entry_points.txt
+writing requirements to ../../build/added_strings/added_strings.egg-info/requires.txt
+writing top-level names to ../../build/added_strings/added_strings.egg-info/top_level.txt
+reading manifest file '../../build/added_strings/added_strings.egg-info/SOURCES.txt'
+writing manifest file '../../build/added_strings/added_strings.egg-info/SOURCES.txt'
+running build
+running build_py
+copying added_strings/adding_sir.py -> /home/bino/ros2_ws/build/added_strings/build/lib/added_strings
+running install
+running install_lib
+copying /home/bino/ros2_ws/build/added_strings/build/lib/added_strings/adding_sir.py -> /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings
+byte-compiling /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings/adding_sir.py to adding_sir.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/added_strings/added_strings.egg-info to /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings-0.0.0-py3.10.egg-info
+running install_scripts
+Installing key_clr script to /home/bino/ros2_ws/install/added_strings/lib/added_strings
+Installing say_ssr script to /home/bino/ros2_ws/install/added_strings/lib/added_strings
+writing list of installed files to '/home/bino/ros2_ws/build/added_strings/install.log'

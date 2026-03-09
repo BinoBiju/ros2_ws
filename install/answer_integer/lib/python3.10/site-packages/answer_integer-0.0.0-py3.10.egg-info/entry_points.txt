@@ -1,0 +1,4 @@
+[console_scripts]
+abhi = answer_integer.max_three_srv:main
+ftma = answer_integer.max_three_cli:main
+

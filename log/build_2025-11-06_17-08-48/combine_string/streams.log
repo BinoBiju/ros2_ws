@@ -1,0 +1,37 @@
+[0.741s] Invoking command in '/home/bino/ros2_ws/src/combine_string': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/combine_int:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/combine_int LD_LIBRARY_PATH=/home/bino/ros2_ws/install/combine_int/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/combine_string/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages:/home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/combine_string build --build-base /home/bino/ros2_ws/build/combine_string/build install --record /home/bino/ros2_ws/build/combine_string/install.log --single-version-externally-managed install_data
+[1.050s] running egg_info
+[1.050s] creating ../../build/combine_string/combine_string.egg-info
+[1.050s] writing ../../build/combine_string/combine_string.egg-info/PKG-INFO
+[1.051s] writing dependency_links to ../../build/combine_string/combine_string.egg-info/dependency_links.txt
+[1.051s] writing entry points to ../../build/combine_string/combine_string.egg-info/entry_points.txt
+[1.051s] writing requirements to ../../build/combine_string/combine_string.egg-info/requires.txt
+[1.051s] writing top-level names to ../../build/combine_string/combine_string.egg-info/top_level.txt
+[1.051s] writing manifest file '../../build/combine_string/combine_string.egg-info/SOURCES.txt'
+[1.055s] reading manifest file '../../build/combine_string/combine_string.egg-info/SOURCES.txt'
+[1.055s] writing manifest file '../../build/combine_string/combine_string.egg-info/SOURCES.txt'
+[1.055s] running build
+[1.056s] running build_py
+[1.056s] creating /home/bino/ros2_ws/build/combine_string/build
+[1.056s] creating /home/bino/ros2_ws/build/combine_string/build/lib
+[1.056s] creating /home/bino/ros2_ws/build/combine_string/build/lib/combine_string
+[1.056s] copying combine_string/__init__.py -> /home/bino/ros2_ws/build/combine_string/build/lib/combine_string
+[1.058s] copying combine_string/com_int.py -> /home/bino/ros2_ws/build/combine_string/build/lib/combine_string
+[1.059s] running install
+[1.059s] running install_lib
+[1.059s] creating /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string
+[1.059s] copying /home/bino/ros2_ws/build/combine_string/build/lib/combine_string/__init__.py -> /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string
+[1.059s] copying /home/bino/ros2_ws/build/combine_string/build/lib/combine_string/com_int.py -> /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string
+[1.060s] byte-compiling /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string/__init__.py to __init__.cpython-310.pyc
+[1.061s] byte-compiling /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string/com_int.py to com_int.cpython-310.pyc
+[1.061s] running install_data
+[1.062s] creating /home/bino/ros2_ws/install/combine_string/share/ament_index
+[1.062s] creating /home/bino/ros2_ws/install/combine_string/share/ament_index/resource_index
+[1.062s] creating /home/bino/ros2_ws/install/combine_string/share/ament_index/resource_index/packages
+[1.063s] copying resource/combine_string -> /home/bino/ros2_ws/install/combine_string/share/ament_index/resource_index/packages
+[1.063s] copying package.xml -> /home/bino/ros2_ws/install/combine_string/share/combine_string
+[1.063s] running install_egg_info
+[1.065s] Copying ../../build/combine_string/combine_string.egg-info to /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string-0.0.0-py3.10.egg-info
+[1.065s] running install_scripts
+[1.090s] Installing inte_server script to /home/bino/ros2_ws/install/combine_string/lib/combine_string
+[1.090s] writing list of installed files to '/home/bino/ros2_ws/build/combine_string/install.log'
+[1.126s] Invoked command in '/home/bino/ros2_ws/src/combine_string' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/combine_int:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/combine_int LD_LIBRARY_PATH=/home/bino/ros2_ws/install/combine_int/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/combine_string/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages:/home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/combine_string build --build-base /home/bino/ros2_ws/build/combine_string/build install --record /home/bino/ros2_ws/build/combine_string/install.log --single-version-externally-managed install_data

@@ -1,0 +1,4 @@
+source;share/two_strings/environment/ament_prefix_path.sh
+source;share/two_strings/environment/library_path.sh
+source;share/two_strings/environment/path.sh
+source;share/two_strings/environment/pythonpath.sh

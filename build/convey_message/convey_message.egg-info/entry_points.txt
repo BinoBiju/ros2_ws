@@ -1,0 +1,4 @@
+[console_scripts]
+string_client = convey_message.messages_client:main
+string_server = convey_message.messages:main
+

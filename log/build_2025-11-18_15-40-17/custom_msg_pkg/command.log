@@ -1,0 +1,6 @@
+Invoking command in '/home/bino/ros2_ws/build/custom_msg_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/custom_msg_pkg -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/custom_msg_pkg
+Invoked command in '/home/bino/ros2_ws/build/custom_msg_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/custom_msg_pkg -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/custom_msg_pkg
+Invoking command in '/home/bino/ros2_ws/build/custom_msg_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/custom_msg_pkg -- -j2 -l2
+Invoked command in '/home/bino/ros2_ws/build/custom_msg_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/custom_msg_pkg -- -j2 -l2
+Invoking command in '/home/bino/ros2_ws/build/custom_msg_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/custom_msg_pkg
+Invoked command in '/home/bino/ros2_ws/build/custom_msg_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/custom_msg_pkg

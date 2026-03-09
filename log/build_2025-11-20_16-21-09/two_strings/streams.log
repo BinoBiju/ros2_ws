@@ -1,0 +1,23 @@
+[0.015s] Invoking command in '/home/bino/ros2_ws/build/two_strings': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/success_bool:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/lifecycle_py:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/custom_msg_py:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/two_strings -- -j2 -l2
+[0.206s] [  3%] Built target two_strings__cpp
+[0.237s] [ 12%] Built target two_strings__rosidl_generator_c
+[0.303s] [ 12%] Built target ament_cmake_python_copy_two_strings
+[0.303s] [ 22%] Built target two_strings__rosidl_typesupport_cpp
+[0.361s] [ 32%] Built target two_strings__rosidl_typesupport_introspection_c
+[0.384s] [ 41%] Built target two_strings__rosidl_typesupport_fastrtps_c
+[0.482s] [ 51%] Built target two_strings__rosidl_typesupport_c
+[0.497s] [ 61%] Built target two_strings__rosidl_typesupport_fastrtps_cpp
+[0.568s] [ 70%] Built target two_strings__rosidl_typesupport_introspection_cpp
+[0.630s] [ 70%] Built target two_strings
+[0.683s] [ 74%] Built target two_strings__py
+[0.759s] [ 80%] Built target two_strings__rosidl_generator_py
+[0.866s] [ 87%] Built target two_strings__rosidl_typesupport_fastrtps_c__pyext
+[0.941s] [ 93%] Built target two_strings__rosidl_typesupport_introspection_c__pyext
+[1.016s] [100%] Built target two_strings__rosidl_typesupport_c__pyext
+[1.134s] running egg_info
+[1.135s] writing two_strings.egg-info/PKG-INFO
+[1.136s] writing dependency_links to two_strings.egg-info/dependency_links.txt
+[1.137s] writing top-level names to two_strings.egg-info/top_level.txt
+[1.140s] reading manifest file 'two_strings.egg-info/SOURCES.txt'
+[1.141s] writing manifest file 'two_strings.egg-info/SOURCES.txt'
+[1.196s] [100%] Built target ament_cmake_python_build_two_strings_egg

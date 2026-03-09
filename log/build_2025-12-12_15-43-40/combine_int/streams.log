@@ -1,0 +1,175 @@
+[0.016s] Invoking command in '/home/bino/ros2_ws/build/combine_int': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/combine_int -- -j2 -l2
+[0.293s] [  3%] Built target combine_int__cpp
+[0.328s] [ 12%] Built target combine_int__rosidl_generator_c
+[0.449s] [ 16%] [32mBuilding CXX object CMakeFiles/combine_int__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/combine_int/srv/detail/dds_fastrtps/combine_ints__type_support.cpp.o[0m
+[0.568s] [ 16%] Built target ament_cmake_python_copy_combine_int
+[0.641s] [ 19%] [32mBuilding CXX object CMakeFiles/combine_int__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/combine_int/srv/detail/combine_ints__type_support.cpp.o[0m
+[2.332s] [ 22%] [32m[1mLinking CXX shared library libcombine_int__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.501s] [ 25%] [32m[1mLinking CXX shared library libcombine_int__rosidl_typesupport_introspection_cpp.so[0m
+[2.587s] [ 29%] Built target combine_int__rosidl_typesupport_fastrtps_cpp
+[2.735s] [ 32%] [32mBuilding CXX object CMakeFiles/combine_int__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/combine_int/srv/combine_ints__type_support.cpp.o[0m
+[2.743s] [ 35%] Built target combine_int__rosidl_typesupport_introspection_cpp
+[2.811s] [ 38%] [32mBuilding CXX object CMakeFiles/combine_int__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/combine_int/srv/detail/combine_ints__type_support_c.cpp.o[0m
+[3.549s] [ 41%] [32m[1mLinking CXX shared library libcombine_int__rosidl_typesupport_cpp.so[0m
+[3.687s] [ 45%] Built target combine_int__rosidl_typesupport_cpp
+[3.762s] [ 54%] Built target combine_int__rosidl_typesupport_introspection_c
+[3.824s] [ 64%] Built target combine_int__rosidl_typesupport_c
+[3.993s] [ 67%] [32m[1mLinking CXX shared library libcombine_int__rosidl_typesupport_fastrtps_c.so[0m
+[4.310s] [ 70%] Built target combine_int__rosidl_typesupport_fastrtps_c
+[4.566s] [ 70%] Built target combine_int
+[4.667s] [ 74%] Built target combine_int__py
+[4.832s] [ 77%] [32mBuilding C object CMakeFiles/combine_int__rosidl_generator_py.dir/rosidl_generator_py/combine_int/srv/_combine_ints_s.c.o[0m
+[5.217s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/combine_int/libcombine_int__rosidl_generator_py.so[0m
+[5.219s] running egg_info
+[5.222s] writing combine_int.egg-info/PKG-INFO
+[5.222s] writing dependency_links to combine_int.egg-info/dependency_links.txt
+[5.222s] writing top-level names to combine_int.egg-info/top_level.txt
+[5.225s] reading manifest file 'combine_int.egg-info/SOURCES.txt'
+[5.229s] writing manifest file 'combine_int.egg-info/SOURCES.txt'
+[5.294s] [ 80%] Built target ament_cmake_python_build_combine_int_egg
+[5.315s] [ 80%] Built target combine_int__rosidl_generator_py
+[5.381s] [ 83%] [32mBuilding C object CMakeFiles/combine_int__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/combine_int/_combine_int_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.390s] [ 87%] [32mBuilding C object CMakeFiles/combine_int__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/combine_int/_combine_int_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.537s] [ 90%] [32m[1mLinking C shared library rosidl_generator_py/combine_int/combine_int_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.637s] [ 90%] Built target combine_int__rosidl_typesupport_fastrtps_c__pyext
+[5.700s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/combine_int/combine_int_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.748s] [ 96%] [32mBuilding C object CMakeFiles/combine_int__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/combine_int/_combine_int_s.ep.rosidl_typesupport_c.c.o[0m
+[5.899s] [ 96%] Built target combine_int__rosidl_typesupport_introspection_c__pyext
+[6.143s] [100%] [32m[1mLinking C shared library rosidl_generator_py/combine_int/combine_int_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.203s] [100%] Built target combine_int__rosidl_typesupport_c__pyext
+[6.221s] Invoked command in '/home/bino/ros2_ws/build/combine_int' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/combine_int -- -j2 -l2
+[6.238s] Invoking command in '/home/bino/ros2_ws/build/combine_int': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/combine_int
+[6.258s] -- Install configuration: ""
+[6.260s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/ament_index/resource_index/rosidl_interfaces/combine_int
+[6.261s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int
+[6.262s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/msg
+[6.262s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/msg/rosidl_generator_c__visibility_control.h
+[6.263s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv
+[6.264s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail
+[6.264s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__functions.c
+[6.264s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__struct.h
+[6.264s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__type_support.h
+[6.264s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__functions.h
+[6.264s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/combine_ints.h
+[6.265s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/environment/library_path.sh
+[6.265s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/environment/library_path.dsv
+[6.267s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_generator_c.so
+[6.268s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int
+[6.270s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/msg
+[6.271s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.271s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv
+[6.271s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail
+[6.271s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__rosidl_typesupport_fastrtps_c.h
+[6.271s] -- Installing: /home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_typesupport_fastrtps_c.so
+[6.273s] -- Set runtime path of "/home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_typesupport_fastrtps_c.so" to ""
+[6.273s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int
+[6.273s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/msg
+[6.273s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.273s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv
+[6.273s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail
+[6.273s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__rosidl_typesupport_introspection_c.h
+[6.274s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__type_support.c
+[6.274s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_typesupport_introspection_c.so
+[6.276s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_typesupport_c.so
+[6.277s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int
+[6.277s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/msg
+[6.277s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.277s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv
+[6.277s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/combine_ints.hpp
+[6.277s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail
+[6.278s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__type_support.hpp
+[6.278s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__builder.hpp
+[6.278s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__struct.hpp
+[6.278s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__traits.hpp
+[6.278s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int
+[6.278s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/msg
+[6.278s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.278s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv
+[6.279s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail
+[6.279s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[6.279s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/dds_fastrtps
+[6.281s] -- Installing: /home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_typesupport_fastrtps_cpp.so
+[6.282s] -- Set runtime path of "/home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.282s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int
+[6.282s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv
+[6.282s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail
+[6.282s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__rosidl_typesupport_introspection_cpp.hpp
+[6.282s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/include/combine_int/combine_int/srv/detail/combine_ints__type_support.cpp
+[6.284s] -- Installing: /home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_typesupport_introspection_cpp.so
+[6.284s] -- Set runtime path of "/home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_typesupport_introspection_cpp.so" to ""
+[6.285s] -- Installing: /home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_typesupport_cpp.so
+[6.286s] -- Set runtime path of "/home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_typesupport_cpp.so" to ""
+[6.286s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/environment/pythonpath.sh
+[6.286s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/environment/pythonpath.dsv
+[6.288s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int-0.0.0-py3.10.egg-info
+[6.289s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int-0.0.0-py3.10.egg-info/PKG-INFO
+[6.289s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int-0.0.0-py3.10.egg-info/SOURCES.txt
+[6.290s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int-0.0.0-py3.10.egg-info/dependency_links.txt
+[6.290s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int-0.0.0-py3.10.egg-info/top_level.txt
+[6.291s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int
+[6.291s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/__init__.py
+[6.291s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/combine_int_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.292s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/libcombine_int__rosidl_generator_py.so
+[6.293s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/_combine_int_s.ep.rosidl_typesupport_introspection_c.c
+[6.293s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/_combine_int_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.294s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/srv
+[6.294s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/srv/__init__.py
+[6.294s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/srv/_combine_ints.py
+[6.295s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/srv/_combine_ints_s.c
+[6.295s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/combine_int_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.295s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/_combine_int_s.ep.rosidl_typesupport_c.c
+[6.295s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/combine_int_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.359s] Listing '/home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int'...
+[6.359s] Listing '/home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/srv'...
+[6.370s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/combine_int_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.371s] -- Set runtime path of "/home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/combine_int_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.371s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/combine_int_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.372s] -- Set runtime path of "/home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/combine_int_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.373s] -- Installing: /home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/combine_int_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.375s] -- Set runtime path of "/home/bino/ros2_ws/install/combine_int/local/lib/python3.10/dist-packages/combine_int/combine_int_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.375s] -- Installing: /home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_generator_py.so
+[6.376s] -- Set runtime path of "/home/bino/ros2_ws/install/combine_int/lib/libcombine_int__rosidl_generator_py.so" to ""
+[6.378s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/srv/CombineInts.idl
+[6.378s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/srv/CombineInts.srv
+[6.379s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/srv/CombineInts_Request.msg
+[6.379s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/srv/CombineInts_Response.msg
+[6.380s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/ament_index/resource_index/package_run_dependencies/combine_int
+[6.381s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/ament_index/resource_index/parent_prefix_path/combine_int
+[6.381s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/environment/ament_prefix_path.sh
+[6.382s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/environment/ament_prefix_path.dsv
+[6.382s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/environment/path.sh
+[6.382s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/environment/path.dsv
+[6.383s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/local_setup.bash
+[6.383s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/local_setup.sh
+[6.383s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/local_setup.zsh
+[6.384s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/local_setup.dsv
+[6.385s] -- Installing: /home/bino/ros2_ws/install/combine_int/share/combine_int/package.dsv
+[6.386s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/ament_index/resource_index/packages/combine_int
+[6.389s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/export_combine_int__rosidl_generator_cExport.cmake
+[6.390s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/export_combine_int__rosidl_generator_cExport-noconfig.cmake
+[6.391s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/export_combine_int__rosidl_typesupport_fastrtps_cExport.cmake
+[6.391s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/export_combine_int__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.393s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/combine_int__rosidl_typesupport_introspection_cExport.cmake
+[6.393s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/combine_int__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.395s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/combine_int__rosidl_typesupport_cExport.cmake
+[6.395s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/combine_int__rosidl_typesupport_cExport-noconfig.cmake
+[6.396s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/export_combine_int__rosidl_generator_cppExport.cmake
+[6.399s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/export_combine_int__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.399s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/export_combine_int__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.400s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/combine_int__rosidl_typesupport_introspection_cppExport.cmake
+[6.400s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/combine_int__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.402s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/combine_int__rosidl_typesupport_cppExport.cmake
+[6.402s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/combine_int__rosidl_typesupport_cppExport-noconfig.cmake
+[6.404s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/export_combine_int__rosidl_generator_pyExport.cmake
+[6.405s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/export_combine_int__rosidl_generator_pyExport-noconfig.cmake
+[6.405s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/rosidl_cmake-extras.cmake
+[6.405s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.405s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/ament_cmake_export_libraries-extras.cmake
+[6.406s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/ament_cmake_export_targets-extras.cmake
+[6.406s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.406s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.406s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.407s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/combine_intConfig.cmake
+[6.407s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/cmake/combine_intConfig-version.cmake
+[6.407s] -- Up-to-date: /home/bino/ros2_ws/install/combine_int/share/combine_int/package.xml
+[6.414s] Invoked command in '/home/bino/ros2_ws/build/combine_int' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/combine_int

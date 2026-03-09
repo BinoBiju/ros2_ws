@@ -1,0 +1,43 @@
+[1.644s] Invoking command in '/home/bino/ros2_ws/src/lifecycle_pub_sub': PYTHONPATH=/home/bino/ros2_ws/build/lifecycle_pub_sub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lifecycle_pub_sub build --build-base /home/bino/ros2_ws/build/lifecycle_pub_sub/build install --record /home/bino/ros2_ws/build/lifecycle_pub_sub/install.log --single-version-externally-managed install_data
+[2.451s] running egg_info
+[2.452s] creating ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info
+[2.452s] writing ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/PKG-INFO
+[2.452s] writing dependency_links to ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/dependency_links.txt
+[2.453s] writing entry points to ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/entry_points.txt
+[2.453s] writing requirements to ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/requires.txt
+[2.453s] writing top-level names to ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/top_level.txt
+[2.454s] writing manifest file '../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/SOURCES.txt'
+[2.459s] reading manifest file '../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/SOURCES.txt'
+[2.459s] writing manifest file '../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info/SOURCES.txt'
+[2.459s] running build
+[2.459s] running build_py
+[2.460s] creating /home/bino/ros2_ws/build/lifecycle_pub_sub/build
+[2.460s] creating /home/bino/ros2_ws/build/lifecycle_pub_sub/build/lib
+[2.460s] creating /home/bino/ros2_ws/build/lifecycle_pub_sub/build/lib/lifecycle_pub_sub
+[2.460s] copying lifecycle_pub_sub/__init__.py -> /home/bino/ros2_ws/build/lifecycle_pub_sub/build/lib/lifecycle_pub_sub
+[2.460s] copying lifecycle_pub_sub/pub.py -> /home/bino/ros2_ws/build/lifecycle_pub_sub/build/lib/lifecycle_pub_sub
+[2.461s] copying lifecycle_pub_sub/sub.py -> /home/bino/ros2_ws/build/lifecycle_pub_sub/build/lib/lifecycle_pub_sub
+[2.461s] running install
+[2.462s] running install_lib
+[2.463s] creating /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub
+[2.465s] copying /home/bino/ros2_ws/build/lifecycle_pub_sub/build/lib/lifecycle_pub_sub/__init__.py -> /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub
+[2.465s] copying /home/bino/ros2_ws/build/lifecycle_pub_sub/build/lib/lifecycle_pub_sub/pub.py -> /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub
+[2.465s] copying /home/bino/ros2_ws/build/lifecycle_pub_sub/build/lib/lifecycle_pub_sub/sub.py -> /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub
+[2.465s] byte-compiling /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub/__init__.py to __init__.cpython-310.pyc
+[2.466s] byte-compiling /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub/pub.py to pub.cpython-310.pyc
+[2.466s] byte-compiling /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub/sub.py to sub.cpython-310.pyc
+[2.467s] running install_data
+[2.468s] creating /home/bino/ros2_ws/install/lifecycle_pub_sub/share
+[2.468s] creating /home/bino/ros2_ws/install/lifecycle_pub_sub/share/ament_index
+[2.468s] creating /home/bino/ros2_ws/install/lifecycle_pub_sub/share/ament_index/resource_index
+[2.468s] creating /home/bino/ros2_ws/install/lifecycle_pub_sub/share/ament_index/resource_index/packages
+[2.470s] copying resource/lifecycle_pub_sub -> /home/bino/ros2_ws/install/lifecycle_pub_sub/share/ament_index/resource_index/packages
+[2.470s] creating /home/bino/ros2_ws/install/lifecycle_pub_sub/share/lifecycle_pub_sub
+[2.470s] copying package.xml -> /home/bino/ros2_ws/install/lifecycle_pub_sub/share/lifecycle_pub_sub
+[2.470s] running install_egg_info
+[2.475s] Copying ../../build/lifecycle_pub_sub/lifecycle_pub_sub.egg-info to /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages/lifecycle_pub_sub-0.0.0-py3.10.egg-info
+[2.475s] running install_scripts
+[2.503s] Installing pune script to /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/lifecycle_pub_sub
+[2.505s] Installing sune script to /home/bino/ros2_ws/install/lifecycle_pub_sub/lib/lifecycle_pub_sub
+[2.505s] writing list of installed files to '/home/bino/ros2_ws/build/lifecycle_pub_sub/install.log'
+[2.548s] Invoked command in '/home/bino/ros2_ws/src/lifecycle_pub_sub' returned '0': PYTHONPATH=/home/bino/ros2_ws/build/lifecycle_pub_sub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/lifecycle_pub_sub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lifecycle_pub_sub build --build-base /home/bino/ros2_ws/build/lifecycle_pub_sub/build install --record /home/bino/ros2_ws/build/lifecycle_pub_sub/install.log --single-version-externally-managed install_data

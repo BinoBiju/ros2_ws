@@ -1,0 +1,4 @@
+[console_scripts]
+evn = evened_numbers.inodd_sir:main
+odde = evened_numbers.ineven_sir:main
+

@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from odded_numbers/srv/GetOddEven.srv
+// generated code does not contain a copyright notice
+
+
+module odded_numbers {
+  module srv {
+    struct GetOddEven_Request {
+      int32 number;
+    };
+    struct GetOddEven_Response {
+      string result;
+    };
+  };
+};

@@ -1,0 +1,225 @@
+[0.112s] Invoking command in '/home/bino/ros2_ws/build/three_ints': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/three_ints -- -j2 -l2
+[0.248s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.229s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.236s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.247s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.414s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.513s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.735s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[3.611s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.852s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.944s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[5.050s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[5.051s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[5.051s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[5.126s] -- Added test 'lint_cmake' to check CMake code style
+[5.127s] -- Added test 'xmllint' to check XML markup files
+[5.141s] -- Configuring done
+[5.251s] -- Generating done
+[5.292s] -- Build files have been written to: /home/bino/ros2_ws/build/three_ints
+[5.425s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[5.490s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[7.086s] [  6%] Built target three_ints__cpp
+[7.281s] [  6%] Built target ament_cmake_python_copy_three_ints
+[7.312s] [  9%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[7.340s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_generator_c[0m
+[7.430s] [ 12%] [32mBuilding C object CMakeFiles/three_ints__rosidl_generator_c.dir/rosidl_generator_c/three_ints/srv/detail/add_three_ints__functions.c.o[0m
+[7.644s] [ 16%] [32m[1mLinking C shared library libthree_ints__rosidl_generator_c.so[0m
+[7.921s] [ 16%] Built target three_ints__rosidl_generator_c
+[7.991s] [ 19%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[9.004s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_typesupport_fastrtps_cpp[0m
+[9.072s] [ 22%] [32mBuilding CXX object CMakeFiles/three_ints__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/three_ints/srv/detail/dds_fastrtps/add_three_ints__type_support.cpp.o[0m
+[9.261s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_typesupport_introspection_cpp[0m
+[9.342s] [ 25%] [32mBuilding CXX object CMakeFiles/three_ints__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/three_ints/srv/detail/add_three_ints__type_support.cpp.o[0m
+[11.389s] [ 19%] [32m[1mLinking CXX shared library libthree_ints__rosidl_typesupport_fastrtps_cpp.so[0m
+[11.426s] [ 22%] [32m[1mLinking CXX shared library libthree_ints__rosidl_typesupport_introspection_cpp.so[0m
+[11.663s] [ 29%] Built target three_ints__rosidl_typesupport_introspection_cpp
+[11.843s] [ 32%] Built target three_ints__rosidl_typesupport_fastrtps_cpp
+[11.914s] [ 35%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[12.878s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_typesupport_cpp[0m
+[12.913s] [ 38%] [32mBuilding CXX object CMakeFiles/three_ints__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/three_ints/srv/add_three_ints__type_support.cpp.o[0m
+[13.832s] [ 41%] [32m[1mLinking CXX shared library libthree_ints__rosidl_typesupport_cpp.so[0m
+[13.988s] [ 41%] Built target three_ints__rosidl_typesupport_cpp
+[14.015s] [ 45%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[15.006s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_typesupport_fastrtps_c[0m
+[15.055s] [ 48%] [32mBuilding CXX object CMakeFiles/three_ints__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/three_ints/srv/detail/add_three_ints__type_support_c.cpp.o[0m
+[16.278s] [ 51%] [32m[1mLinking CXX shared library libthree_ints__rosidl_typesupport_fastrtps_c.so[0m
+[16.621s] [ 51%] Built target three_ints__rosidl_typesupport_fastrtps_c
+[16.673s] [ 54%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[17.819s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_typesupport_introspection_c[0m
+[17.854s] [ 58%] [32mBuilding C object CMakeFiles/three_ints__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/three_ints/srv/detail/add_three_ints__type_support.c.o[0m
+[17.975s] [ 61%] [32m[1mLinking C shared library libthree_ints__rosidl_typesupport_introspection_c.so[0m
+[18.079s] [ 61%] Built target three_ints__rosidl_typesupport_introspection_c
+[18.117s] [ 64%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[19.093s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_typesupport_c[0m
+[19.154s] [ 67%] [32mBuilding CXX object CMakeFiles/three_ints__rosidl_typesupport_c.dir/rosidl_typesupport_c/three_ints/srv/add_three_ints__type_support.cpp.o[0m
+[19.267s] [ 70%] [32m[1mLinking CXX shared library libthree_ints__rosidl_typesupport_c.so[0m
+[19.399s] [ 70%] Built target three_ints__rosidl_typesupport_c
+[20.411s] running egg_info
+[20.413s] writing three_ints.egg-info/PKG-INFO
+[20.415s] writing dependency_links to three_ints.egg-info/dependency_links.txt
+[20.418s] writing top-level names to three_ints.egg-info/top_level.txt
+[20.432s] reading manifest file 'three_ints.egg-info/SOURCES.txt'
+[20.435s] writing manifest file 'three_ints.egg-info/SOURCES.txt'
+[20.586s] [ 70%] Built target ament_cmake_python_build_three_ints_egg
+[20.686s] [ 70%] Built target three_ints
+[20.764s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[22.248s] [ 74%] Built target three_ints__py
+[22.310s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_generator_py[0m
+[22.348s] [ 77%] [32mBuilding C object CMakeFiles/three_ints__rosidl_generator_py.dir/rosidl_generator_py/three_ints/srv/_add_three_ints_s.c.o[0m
+[22.734s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/three_ints/libthree_ints__rosidl_generator_py.so[0m
+[22.894s] [ 80%] Built target three_ints__rosidl_generator_py
+[22.952s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_typesupport_fastrtps_c__pyext[0m
+[23.012s] [ 83%] [32mBuilding C object CMakeFiles/three_ints__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/three_ints/_three_ints_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[23.326s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/three_ints/three_ints_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[23.445s] [ 87%] Built target three_ints__rosidl_typesupport_fastrtps_c__pyext
+[23.478s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_typesupport_introspection_c__pyext[0m
+[23.528s] [ 90%] [32mBuilding C object CMakeFiles/three_ints__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/three_ints/_three_ints_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[23.856s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/three_ints/three_ints_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[23.975s] [ 93%] Built target three_ints__rosidl_typesupport_introspection_c__pyext
+[24.022s] [35m[1mConsolidate compiler generated dependencies of target three_ints__rosidl_typesupport_c__pyext[0m
+[24.062s] [ 96%] [32mBuilding C object CMakeFiles/three_ints__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/three_ints/_three_ints_s.ep.rosidl_typesupport_c.c.o[0m
+[24.329s] [100%] [32m[1mLinking C shared library rosidl_generator_py/three_ints/three_ints_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[24.465s] [100%] Built target three_ints__rosidl_typesupport_c__pyext
+[24.493s] Invoked command in '/home/bino/ros2_ws/build/three_ints' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/three_ints -- -j2 -l2
+[24.498s] Invoking command in '/home/bino/ros2_ws/build/three_ints': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/three_ints
+[24.541s] -- Install configuration: ""
+[24.545s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/ament_index/resource_index/rosidl_interfaces/three_ints
+[24.547s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints
+[24.547s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg
+[24.547s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg/rosidl_generator_c__visibility_control.h
+[24.547s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv
+[24.548s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail
+[24.551s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__functions.h
+[24.551s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__type_support.h
+[24.551s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__struct.h
+[24.551s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__functions.c
+[24.551s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/add_three_ints.h
+[24.551s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/library_path.sh
+[24.551s] -- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/library_path.dsv
+[24.555s] -- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_generator_c.so
+[24.556s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_generator_c.so" to ""
+[24.556s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints
+[24.556s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg
+[24.556s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[24.556s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv
+[24.557s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail
+[24.561s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_c.h
+[24.561s] -- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_fastrtps_c.so
+[24.561s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_fastrtps_c.so" to ""
+[24.561s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints
+[24.561s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg
+[24.562s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[24.562s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv
+[24.562s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail
+[24.562s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__rosidl_typesupport_introspection_c.h
+[24.564s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__type_support.c
+[24.564s] -- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_introspection_c.so
+[24.569s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_introspection_c.so" to ""
+[24.569s] -- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_c.so
+[24.569s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_c.so" to ""
+[24.569s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints
+[24.569s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg
+[24.570s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg/rosidl_generator_cpp__visibility_control.hpp
+[24.570s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv
+[24.570s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/add_three_ints.hpp
+[24.570s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail
+[24.570s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__traits.hpp
+[24.570s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__builder.hpp
+[24.570s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__struct.hpp
+[24.570s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__type_support.hpp
+[24.570s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints
+[24.570s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg
+[24.570s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[24.570s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv
+[24.570s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail
+[24.571s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/dds_fastrtps
+[24.571s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[24.571s] -- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_fastrtps_cpp.so
+[24.574s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_fastrtps_cpp.so" to ""
+[24.574s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints
+[24.574s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv
+[24.574s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail
+[24.574s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__type_support.cpp
+[24.574s] -- Installing: /home/bino/ros2_ws/install/three_ints/include/three_ints/three_ints/srv/detail/add_three_ints__rosidl_typesupport_introspection_cpp.hpp
+[24.574s] -- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_introspection_cpp.so
+[24.574s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_introspection_cpp.so" to ""
+[24.574s] -- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_cpp.so
+[24.574s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_typesupport_cpp.so" to ""
+[24.574s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/pythonpath.sh
+[24.574s] -- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/pythonpath.dsv
+[24.575s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints-0.0.0-py3.10.egg-info
+[24.575s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints-0.0.0-py3.10.egg-info/PKG-INFO
+[24.575s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints-0.0.0-py3.10.egg-info/SOURCES.txt
+[24.581s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints-0.0.0-py3.10.egg-info/dependency_links.txt
+[24.581s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints-0.0.0-py3.10.egg-info/top_level.txt
+[24.581s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints
+[24.581s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/__init__.py
+[24.582s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/_three_ints_s.ep.rosidl_typesupport_c.c
+[24.582s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/_three_ints_s.ep.rosidl_typesupport_introspection_c.c
+[24.582s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[24.582s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv
+[24.582s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv/__init__.py
+[24.585s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv/_add_three_ints.py
+[24.585s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv/_add_three_ints_s.c
+[24.585s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[24.585s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[24.585s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/_three_ints_s.ep.rosidl_typesupport_fastrtps_c.c
+[24.585s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/libthree_ints__rosidl_generator_py.so
+[24.725s] Listing '/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints'...
+[24.725s] Compiling '/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/__init__.py'...
+[24.726s] Listing '/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv'...
+[24.726s] Compiling '/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv/__init__.py'...
+[24.726s] Compiling '/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/srv/_add_three_ints.py'...
+[24.744s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[24.744s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[24.745s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[24.745s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[24.745s] -- Installing: /home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[24.748s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages/three_ints/three_ints_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[24.748s] -- Installing: /home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_generator_py.so
+[24.750s] -- Set runtime path of "/home/bino/ros2_ws/install/three_ints/lib/libthree_ints__rosidl_generator_py.so" to ""
+[24.750s] -- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/srv/AddThreeInts.idl
+[24.751s] -- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/srv/AddThreeInts.srv
+[24.758s] -- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/srv/AddThreeInts_Request.msg
+[24.758s] -- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/srv/AddThreeInts_Response.msg
+[24.758s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/ament_index/resource_index/package_run_dependencies/three_ints
+[24.759s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/ament_index/resource_index/parent_prefix_path/three_ints
+[24.762s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/ament_prefix_path.sh
+[24.762s] -- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/ament_prefix_path.dsv
+[24.763s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/path.sh
+[24.763s] -- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/environment/path.dsv
+[24.763s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/local_setup.bash
+[24.764s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/local_setup.sh
+[24.764s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/local_setup.zsh
+[24.764s] -- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/local_setup.dsv
+[24.768s] -- Installing: /home/bino/ros2_ws/install/three_ints/share/three_ints/package.dsv
+[24.768s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/ament_index/resource_index/packages/three_ints
+[24.768s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_generator_cExport.cmake
+[24.768s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_generator_cExport-noconfig.cmake
+[24.769s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_typesupport_fastrtps_cExport.cmake
+[24.769s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[24.772s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_introspection_cExport.cmake
+[24.777s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[24.777s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_cExport.cmake
+[24.777s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_cExport-noconfig.cmake
+[24.777s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_generator_cppExport.cmake
+[24.778s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_typesupport_fastrtps_cppExport.cmake
+[24.778s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[24.784s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_introspection_cppExport.cmake
+[24.784s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[24.784s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_cppExport.cmake
+[24.784s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_ints__rosidl_typesupport_cppExport-noconfig.cmake
+[24.785s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_generator_pyExport.cmake
+[24.785s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/export_three_ints__rosidl_generator_pyExport-noconfig.cmake
+[24.785s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/rosidl_cmake-extras.cmake
+[24.785s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/ament_cmake_export_include_directories-extras.cmake
+[24.785s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/ament_cmake_export_libraries-extras.cmake
+[24.785s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/ament_cmake_export_targets-extras.cmake
+[24.785s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[24.785s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/ament_cmake_export_dependencies-extras.cmake
+[24.785s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[24.786s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_intsConfig.cmake
+[24.789s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/cmake/three_intsConfig-version.cmake
+[24.790s] -- Up-to-date: /home/bino/ros2_ws/install/three_ints/share/three_ints/package.xml
+[24.790s] Invoked command in '/home/bino/ros2_ws/build/three_ints' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/three_ints

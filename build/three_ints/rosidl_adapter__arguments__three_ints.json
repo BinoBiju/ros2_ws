@@ -1,0 +1,6 @@
+{
+  "package_name": "three_ints",
+  "non_idl_tuples": [
+    "/home/bino/ros2_ws/src/three_ints:srv/AddThreeInts.srv"
+  ]
+}

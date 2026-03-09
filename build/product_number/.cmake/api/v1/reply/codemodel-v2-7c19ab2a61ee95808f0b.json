@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-5fa1d48e32dd745b5a9d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "product_number__py",
+					"jsonFile" : "directory-product_number__py-13543d0ee90a6b398eb1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/bino/ros2_ws/build/product_number/product_number__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "product_number",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_product_number_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_product_number_egg-57d6552b8630d561e484.json",
+					"name" : "ament_cmake_python_build_product_number_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_product_number::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_product_number-aaeabf1e5627af6264ee.json",
+					"name" : "ament_cmake_python_copy_product_number",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number-efb98027c67a2dec1f1e.json",
+					"name" : "product_number",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__cpp-a472d07f4cea5b0ce050.json",
+					"name" : "product_number__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "product_number__py::@b146582b558b9225c207",
+					"jsonFile" : "target-product_number__py-0f2eab791031ac313ec1.json",
+					"name" : "product_number__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_generator_c-46d72315084b7efdf433.json",
+					"name" : "product_number__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_generator_py-89796683175902bb5912.json",
+					"name" : "product_number__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_typesupport_c-539851e4217aeb0d06a0.json",
+					"name" : "product_number__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_typesupport_c__pyext-718843f7a64eabd26f82.json",
+					"name" : "product_number__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_typesupport_cpp-92282898861a63aa8aae.json",
+					"name" : "product_number__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_typesupport_fastrtps_c-a6ec659a6e42cc644f59.json",
+					"name" : "product_number__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_typesupport_fastrtps_c__pyext-680c156343efdcf6612f.json",
+					"name" : "product_number__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_typesupport_fastrtps_cpp-3a88a5801b7a7b3f5878.json",
+					"name" : "product_number__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_typesupport_introspection_c-db0e048ce0de93d7eb2b.json",
+					"name" : "product_number__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_typesupport_introspection_c__pyext-5071280164d8ba20fb80.json",
+					"name" : "product_number__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number__rosidl_typesupport_introspection_cpp-cf5f21c7fbceb698ad85.json",
+					"name" : "product_number__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "product_number_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-product_number_uninstall-e8b4f035f7e8bfe5fa2e.json",
+					"name" : "product_number_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-461d95ae3ab8fd1c7b6f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/bino/ros2_ws/build/product_number",
+		"source" : "/home/bino/ros2_ws/src/product_number"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

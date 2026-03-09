@@ -1,0 +1,144 @@
+[0.010s] Invoking command in '/home/bino/ros2_ws/build/custom_msg_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/custom_msg_pkg -- -j2 -l2
+[0.141s] [  3%] Built target custom_msg_pkg__cpp
+[0.169s] [ 12%] Built target custom_msg_pkg__rosidl_generator_c
+[0.351s] [ 22%] Built target custom_msg_pkg__rosidl_typesupport_cpp
+[0.369s] [ 22%] Built target ament_cmake_python_copy_custom_msg_pkg
+[0.526s] [ 32%] Built target custom_msg_pkg__rosidl_typesupport_fastrtps_c
+[0.527s] [ 41%] Built target custom_msg_pkg__rosidl_typesupport_introspection_c
+[0.671s] [ 51%] Built target custom_msg_pkg__rosidl_typesupport_c
+[0.695s] [ 61%] Built target custom_msg_pkg__rosidl_typesupport_fastrtps_cpp
+[0.798s] [ 70%] Built target custom_msg_pkg__rosidl_typesupport_introspection_cpp
+[0.981s] [ 70%] Built target custom_msg_pkg
+[1.134s] [ 74%] Built target custom_msg_pkg__py
+[1.332s] [ 80%] Built target custom_msg_pkg__rosidl_generator_py
+[1.471s] [ 87%] Built target custom_msg_pkg__rosidl_typesupport_fastrtps_c__pyext
+[1.736s] [ 93%] Built target custom_msg_pkg__rosidl_typesupport_introspection_c__pyext
+[1.886s] [100%] Built target custom_msg_pkg__rosidl_typesupport_c__pyext
+[2.168s] running egg_info
+[2.169s] writing custom_msg_pkg.egg-info/PKG-INFO
+[2.170s] writing dependency_links to custom_msg_pkg.egg-info/dependency_links.txt
+[2.171s] writing top-level names to custom_msg_pkg.egg-info/top_level.txt
+[2.177s] reading manifest file 'custom_msg_pkg.egg-info/SOURCES.txt'
+[2.180s] writing manifest file 'custom_msg_pkg.egg-info/SOURCES.txt'
+[2.261s] [100%] Built target ament_cmake_python_build_custom_msg_pkg_egg
+[2.297s] Invoked command in '/home/bino/ros2_ws/build/custom_msg_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/custom_msg_pkg -- -j2 -l2
+[2.309s] Invoking command in '/home/bino/ros2_ws/build/custom_msg_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/custom_msg_pkg
+[2.355s] -- Install configuration: ""
+[2.393s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/ament_index/resource_index/rosidl_interfaces/custom_msg_pkg
+[2.395s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg
+[2.396s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg
+[2.397s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail
+[2.398s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__type_support.h
+[2.400s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__struct.h
+[2.400s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__functions.c
+[2.400s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__functions.h
+[2.400s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/person.h
+[2.401s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/rosidl_generator_c__visibility_control.h
+[2.402s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/environment/library_path.sh
+[2.403s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/environment/library_path.dsv
+[2.409s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/lib/libcustom_msg_pkg__rosidl_generator_c.so
+[2.410s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg
+[2.410s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg
+[2.410s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.410s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail
+[2.412s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__rosidl_typesupport_fastrtps_c.h
+[2.413s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/lib/libcustom_msg_pkg__rosidl_typesupport_fastrtps_c.so
+[2.413s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg
+[2.413s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg
+[2.414s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.414s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail
+[2.414s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__rosidl_typesupport_introspection_c.h
+[2.414s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__type_support.c
+[2.415s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/lib/libcustom_msg_pkg__rosidl_typesupport_introspection_c.so
+[2.420s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/lib/libcustom_msg_pkg__rosidl_typesupport_c.so
+[2.420s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg
+[2.421s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg
+[2.421s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/person.hpp
+[2.421s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.421s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail
+[2.421s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__struct.hpp
+[2.421s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__traits.hpp
+[2.422s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__type_support.hpp
+[2.422s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__builder.hpp
+[2.422s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg
+[2.422s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg
+[2.422s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.422s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail
+[2.422s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__rosidl_typesupport_fastrtps_cpp.hpp
+[2.422s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/dds_fastrtps
+[2.428s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/lib/libcustom_msg_pkg__rosidl_typesupport_fastrtps_cpp.so
+[2.429s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg
+[2.429s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg
+[2.429s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail
+[2.429s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__type_support.cpp
+[2.429s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/include/custom_msg_pkg/custom_msg_pkg/msg/detail/person__rosidl_typesupport_introspection_cpp.hpp
+[2.430s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/lib/libcustom_msg_pkg__rosidl_typesupport_introspection_cpp.so
+[2.432s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/lib/libcustom_msg_pkg__rosidl_typesupport_cpp.so
+[2.432s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/environment/pythonpath.sh
+[2.432s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/environment/pythonpath.dsv
+[2.435s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg-0.0.0-py3.10.egg-info
+[2.437s] -- Installing: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg-0.0.0-py3.10.egg-info/PKG-INFO
+[2.438s] -- Installing: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.438s] -- Installing: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.438s] -- Installing: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg-0.0.0-py3.10.egg-info/top_level.txt
+[2.438s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg
+[2.439s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/__init__.py
+[2.439s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/libcustom_msg_pkg__rosidl_generator_py.so
+[2.439s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/_custom_msg_pkg_s.ep.rosidl_typesupport_c.c
+[2.440s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/_custom_msg_pkg_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.441s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/_custom_msg_pkg_s.ep.rosidl_typesupport_introspection_c.c
+[2.441s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/custom_msg_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.441s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/msg
+[2.441s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/msg/__init__.py
+[2.441s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/msg/_person.py
+[2.442s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/msg/_person_s.c
+[2.442s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/custom_msg_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.442s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/custom_msg_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.491s] Listing '/home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg'...
+[2.492s] Listing '/home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/msg'...
+[2.503s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/custom_msg_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.506s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/custom_msg_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.508s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages/custom_msg_pkg/custom_msg_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.511s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/lib/libcustom_msg_pkg__rosidl_generator_py.so
+[2.512s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/msg/Person.idl
+[2.513s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/msg/Person.msg
+[2.514s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/ament_index/resource_index/package_run_dependencies/custom_msg_pkg
+[2.515s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/ament_index/resource_index/parent_prefix_path/custom_msg_pkg
+[2.519s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/environment/ament_prefix_path.sh
+[2.519s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/environment/ament_prefix_path.dsv
+[2.519s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/environment/path.sh
+[2.520s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/environment/path.dsv
+[2.520s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/local_setup.bash
+[2.520s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/local_setup.sh
+[2.520s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/local_setup.zsh
+[2.521s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/local_setup.dsv
+[2.521s] -- Installing: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/package.dsv
+[2.521s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/ament_index/resource_index/packages/custom_msg_pkg
+[2.524s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/export_custom_msg_pkg__rosidl_generator_cExport.cmake
+[2.524s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/export_custom_msg_pkg__rosidl_generator_cExport-noconfig.cmake
+[2.527s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/export_custom_msg_pkg__rosidl_typesupport_fastrtps_cExport.cmake
+[2.528s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/export_custom_msg_pkg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.528s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/custom_msg_pkg__rosidl_typesupport_introspection_cExport.cmake
+[2.528s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/custom_msg_pkg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.529s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/custom_msg_pkg__rosidl_typesupport_cExport.cmake
+[2.529s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/custom_msg_pkg__rosidl_typesupport_cExport-noconfig.cmake
+[2.530s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/export_custom_msg_pkg__rosidl_generator_cppExport.cmake
+[2.532s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/export_custom_msg_pkg__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.532s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/export_custom_msg_pkg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.533s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/custom_msg_pkg__rosidl_typesupport_introspection_cppExport.cmake
+[2.534s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/custom_msg_pkg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.536s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/custom_msg_pkg__rosidl_typesupport_cppExport.cmake
+[2.537s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/custom_msg_pkg__rosidl_typesupport_cppExport-noconfig.cmake
+[2.540s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/export_custom_msg_pkg__rosidl_generator_pyExport.cmake
+[2.540s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/export_custom_msg_pkg__rosidl_generator_pyExport-noconfig.cmake
+[2.541s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/rosidl_cmake-extras.cmake
+[2.541s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.541s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/ament_cmake_export_libraries-extras.cmake
+[2.554s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/ament_cmake_export_targets-extras.cmake
+[2.554s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.555s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.555s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.555s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/custom_msg_pkgConfig.cmake
+[2.555s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/cmake/custom_msg_pkgConfig-version.cmake
+[2.555s] -- Up-to-date: /home/bino/ros2_ws/install/custom_msg_pkg/share/custom_msg_pkg/package.xml
+[2.559s] Invoked command in '/home/bino/ros2_ws/build/custom_msg_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/custom_msg_pkg

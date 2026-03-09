@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC -shared -Wl,-soname,libodded_numbers__rosidl_generator_c.so -o libodded_numbers__rosidl_generator_c.so CMakeFiles/odded_numbers__rosidl_generator_c.dir/rosidl_generator_c/odded_numbers/srv/detail/get_odd_even__functions.c.o  -Wl,-rpath,/opt/ros/humble/lib: /opt/ros/humble/lib/librosidl_runtime_c.so /opt/ros/humble/lib/librcutils.so -ldl 

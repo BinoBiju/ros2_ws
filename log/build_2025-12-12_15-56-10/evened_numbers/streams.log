@@ -1,0 +1,22 @@
+[2.059s] Invoking command in '/home/bino/ros2_ws/src/evened_numbers': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/odded_numbers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/odded_numbers LD_LIBRARY_PATH=/home/bino/ros2_ws/install/odded_numbers/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/evened_numbers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/evened_numbers/lib/python3.10/site-packages:/home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/evened_numbers build --build-base /home/bino/ros2_ws/build/evened_numbers/build install --record /home/bino/ros2_ws/build/evened_numbers/install.log --single-version-externally-managed install_data
+[2.707s] running egg_info
+[2.711s] writing ../../build/evened_numbers/evened_numbers.egg-info/PKG-INFO
+[2.712s] writing dependency_links to ../../build/evened_numbers/evened_numbers.egg-info/dependency_links.txt
+[2.712s] writing entry points to ../../build/evened_numbers/evened_numbers.egg-info/entry_points.txt
+[2.712s] writing requirements to ../../build/evened_numbers/evened_numbers.egg-info/requires.txt
+[2.712s] writing top-level names to ../../build/evened_numbers/evened_numbers.egg-info/top_level.txt
+[2.716s] reading manifest file '../../build/evened_numbers/evened_numbers.egg-info/SOURCES.txt'
+[2.718s] writing manifest file '../../build/evened_numbers/evened_numbers.egg-info/SOURCES.txt'
+[2.718s] running build
+[2.719s] running build_py
+[2.722s] running install
+[2.722s] running install_lib
+[2.723s] running install_data
+[2.723s] running install_egg_info
+[2.742s] removing '/home/bino/ros2_ws/install/evened_numbers/lib/python3.10/site-packages/evened_numbers-0.0.0-py3.10.egg-info' (and everything under it)
+[2.742s] Copying ../../build/evened_numbers/evened_numbers.egg-info to /home/bino/ros2_ws/install/evened_numbers/lib/python3.10/site-packages/evened_numbers-0.0.0-py3.10.egg-info
+[2.742s] running install_scripts
+[2.780s] Installing evn script to /home/bino/ros2_ws/install/evened_numbers/lib/evened_numbers
+[2.780s] Installing odde script to /home/bino/ros2_ws/install/evened_numbers/lib/evened_numbers
+[2.781s] writing list of installed files to '/home/bino/ros2_ws/build/evened_numbers/install.log'
+[2.852s] Invoked command in '/home/bino/ros2_ws/src/evened_numbers' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/odded_numbers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/odded_numbers LD_LIBRARY_PATH=/home/bino/ros2_ws/install/odded_numbers/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/evened_numbers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/evened_numbers/lib/python3.10/site-packages:/home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/evened_numbers build --build-base /home/bino/ros2_ws/build/evened_numbers/build install --record /home/bino/ros2_ws/build/evened_numbers/install.log --single-version-externally-managed install_data

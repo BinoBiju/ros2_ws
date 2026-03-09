@@ -1,0 +1,42 @@
+// generated from rosidl_generator_cpp/resource/rosidl_generator_cpp__visibility_control.hpp.in
+// generated code does not contain a copyright notice
+
+#ifndef ARRAY_NUMBER__MSG__ROSIDL_GENERATOR_CPP__VISIBILITY_CONTROL_HPP_
+#define ARRAY_NUMBER__MSG__ROSIDL_GENERATOR_CPP__VISIBILITY_CONTROL_HPP_
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+// This logic was borrowed (then namespaced) from the examples on the gcc wiki:
+//     https://gcc.gnu.org/wiki/Visibility
+
+#if defined _WIN32 || defined __CYGWIN__
+  #ifdef __GNUC__
+    #define ROSIDL_GENERATOR_CPP_EXPORT_array_number __attribute__ ((dllexport))
+    #define ROSIDL_GENERATOR_CPP_IMPORT_array_number __attribute__ ((dllimport))
+  #else
+    #define ROSIDL_GENERATOR_CPP_EXPORT_array_number __declspec(dllexport)
+    #define ROSIDL_GENERATOR_CPP_IMPORT_array_number __declspec(dllimport)
+  #endif
+  #ifdef ROSIDL_GENERATOR_CPP_BUILDING_DLL_array_number
+    #define ROSIDL_GENERATOR_CPP_PUBLIC_array_number ROSIDL_GENERATOR_CPP_EXPORT_array_number
+  #else
+    #define ROSIDL_GENERATOR_CPP_PUBLIC_array_number ROSIDL_GENERATOR_CPP_IMPORT_array_number
+  #endif
+#else
+  #define ROSIDL_GENERATOR_CPP_EXPORT_array_number __attribute__ ((visibility("default")))
+  #define ROSIDL_GENERATOR_CPP_IMPORT_array_number
+  #if __GNUC__ >= 4
+    #define ROSIDL_GENERATOR_CPP_PUBLIC_array_number __attribute__ ((visibility("default")))
+  #else
+    #define ROSIDL_GENERATOR_CPP_PUBLIC_array_number
+  #endif
+#endif
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // ARRAY_NUMBER__MSG__ROSIDL_GENERATOR_CPP__VISIBILITY_CONTROL_HPP_

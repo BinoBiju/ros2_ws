@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-093fa7861faa58f2139f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "combine_int__py",
+					"jsonFile" : "directory-combine_int__py-f264828f82564d59bcbf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/bino/ros2_ws/build/combine_int/combine_int__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "combine_int",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_combine_int_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_combine_int_egg-99e3aa07bc3b4bd29133.json",
+					"name" : "ament_cmake_python_build_combine_int_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_combine_int::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_combine_int-13b1d7488bc492e49db0.json",
+					"name" : "ament_cmake_python_copy_combine_int",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int-61a03226046a804a7cc0.json",
+					"name" : "combine_int",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__cpp-46da40133d36f5d61eff.json",
+					"name" : "combine_int__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "combine_int__py::@30f12d879644b6371956",
+					"jsonFile" : "target-combine_int__py-728363ade598fdaba3d7.json",
+					"name" : "combine_int__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_generator_c-d86b1cd6edfa8d875387.json",
+					"name" : "combine_int__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_generator_py-f805dca60ac41113eff6.json",
+					"name" : "combine_int__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_typesupport_c-fd7c20688e8c8a0d5b44.json",
+					"name" : "combine_int__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_typesupport_c__pyext-6be449c32255d7016702.json",
+					"name" : "combine_int__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_typesupport_cpp-3e03f22139c9ea180a27.json",
+					"name" : "combine_int__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_typesupport_fastrtps_c-9f6dfd8da305fb906aa3.json",
+					"name" : "combine_int__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_typesupport_fastrtps_c__pyext-a11a7c9bca9b66ddf0d3.json",
+					"name" : "combine_int__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_typesupport_fastrtps_cpp-557aa1de83221a4e6f69.json",
+					"name" : "combine_int__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_typesupport_introspection_c-059b9af0e13019248b4c.json",
+					"name" : "combine_int__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_typesupport_introspection_c__pyext-d098621c801deba52179.json",
+					"name" : "combine_int__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int__rosidl_typesupport_introspection_cpp-2d87cc05ee72c5c15914.json",
+					"name" : "combine_int__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "combine_int_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-combine_int_uninstall-a40d65134525a850a099.json",
+					"name" : "combine_int_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-005dea6d59754d89722a.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/bino/ros2_ws/build/combine_int",
+		"source" : "/home/bino/ros2_ws/src/combine_int"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

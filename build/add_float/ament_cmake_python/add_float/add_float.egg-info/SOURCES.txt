@@ -1,0 +1,8 @@
+setup.py
+add_float/__init__.py
+add_float.egg-info/PKG-INFO
+add_float.egg-info/SOURCES.txt
+add_float.egg-info/dependency_links.txt
+add_float.egg-info/top_level.txt
+add_float/srv/__init__.py
+add_float/srv/_float_ints.py

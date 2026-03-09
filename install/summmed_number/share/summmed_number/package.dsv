@@ -1,0 +1,6 @@
+source;share/summmed_number/hook/pythonpath.ps1
+source;share/summmed_number/hook/pythonpath.dsv
+source;share/summmed_number/hook/pythonpath.sh
+source;share/summmed_number/hook/ament_prefix_path.ps1
+source;share/summmed_number/hook/ament_prefix_path.dsv
+source;share/summmed_number/hook/ament_prefix_path.sh

@@ -1,0 +1,22 @@
+[2.807s] Invoking command in '/home/bino/ros2_ws/src/filter_number': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/array_number:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/array_number LD_LIBRARY_PATH=/home/bino/ros2_ws/install/array_number/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/filter_number/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/filter_number/lib/python3.10/site-packages:/home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/filter_number build --build-base /home/bino/ros2_ws/build/filter_number/build install --record /home/bino/ros2_ws/build/filter_number/install.log --single-version-externally-managed install_data
+[3.696s] running egg_info
+[3.699s] writing ../../build/filter_number/filter_number.egg-info/PKG-INFO
+[3.702s] writing dependency_links to ../../build/filter_number/filter_number.egg-info/dependency_links.txt
+[3.704s] writing entry points to ../../build/filter_number/filter_number.egg-info/entry_points.txt
+[3.706s] writing requirements to ../../build/filter_number/filter_number.egg-info/requires.txt
+[3.707s] writing top-level names to ../../build/filter_number/filter_number.egg-info/top_level.txt
+[3.716s] reading manifest file '../../build/filter_number/filter_number.egg-info/SOURCES.txt'
+[3.722s] writing manifest file '../../build/filter_number/filter_number.egg-info/SOURCES.txt'
+[3.722s] running build
+[3.722s] running build_py
+[3.734s] running install
+[3.734s] running install_lib
+[3.737s] running install_data
+[3.738s] running install_egg_info
+[3.744s] removing '/home/bino/ros2_ws/install/filter_number/lib/python3.10/site-packages/filter_number-0.0.0-py3.10.egg-info' (and everything under it)
+[3.746s] Copying ../../build/filter_number/filter_number.egg-info to /home/bino/ros2_ws/install/filter_number/lib/python3.10/site-packages/filter_number-0.0.0-py3.10.egg-info
+[3.747s] running install_scripts
+[3.832s] Installing fit script to /home/bino/ros2_ws/install/filter_number/lib/filter_number
+[3.833s] Installing tin script to /home/bino/ros2_ws/install/filter_number/lib/filter_number
+[3.843s] writing list of installed files to '/home/bino/ros2_ws/build/filter_number/install.log'
+[3.957s] Invoked command in '/home/bino/ros2_ws/src/filter_number' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/array_number:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/array_number LD_LIBRARY_PATH=/home/bino/ros2_ws/install/array_number/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/filter_number/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/filter_number/lib/python3.10/site-packages:/home/bino/ros2_ws/install/array_number/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/filter_number build --build-base /home/bino/ros2_ws/build/filter_number/build install --record /home/bino/ros2_ws/build/filter_number/install.log --single-version-externally-managed install_data

@@ -1,0 +1,4 @@
+[0.013s] Invoking command in '/home/bino/ros2_ws/build/lifecycle_pub_sub': /usr/bin/cmake /home/bino/ros2_ws/src/lifecycle_pub_sub -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/lifecycle_pub_sub
+[0.056s] [0mCMake Error: The source directory "/home/bino/ros2_ws/src/lifecycle_pub_sub" does not appear to contain CMakeLists.txt.
+[0.056s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.078s] Invoked command in '/home/bino/ros2_ws/build/lifecycle_pub_sub' returned '1': /usr/bin/cmake /home/bino/ros2_ws/src/lifecycle_pub_sub -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/lifecycle_pub_sub

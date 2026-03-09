@@ -1,0 +1,151 @@
+[0.048s] Invoking command in '/home/bino/ros2_ws/build/three_integers': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/three_integers -- -j2 -l2
+[0.345s] [  9%] Built target three_integers__rosidl_generator_c
+[0.433s] [ 12%] Built target three_integers__cpp
+[0.593s] [ 12%] Built target ament_cmake_python_copy_three_integers
+[0.686s] [ 22%] Built target three_integers__rosidl_typesupport_c
+[0.775s] [ 32%] Built target three_integers__rosidl_typesupport_fastrtps_cpp
+[0.882s] [ 41%] Built target three_integers__rosidl_typesupport_introspection_cpp
+[1.070s] [ 51%] Built target three_integers__rosidl_typesupport_cpp
+[1.270s] [ 61%] Built target three_integers__rosidl_typesupport_fastrtps_c
+[1.495s] [ 70%] Built target three_integers__rosidl_typesupport_introspection_c
+[3.773s] running egg_info
+[3.780s] writing three_integers.egg-info/PKG-INFO
+[3.780s] writing dependency_links to three_integers.egg-info/dependency_links.txt
+[3.788s] writing top-level names to three_integers.egg-info/top_level.txt
+[3.801s] reading manifest file 'three_integers.egg-info/SOURCES.txt'
+[3.816s] writing manifest file 'three_integers.egg-info/SOURCES.txt'
+[4.139s] [ 70%] Built target ament_cmake_python_build_three_integers_egg
+[4.377s] [ 70%] Built target three_integers
+[4.571s] [ 74%] Built target three_integers__py
+[4.777s] [ 80%] Built target three_integers__rosidl_generator_py
+[4.974s] [ 87%] Built target three_integers__rosidl_typesupport_fastrtps_c__pyext
+[5.230s] [ 93%] Built target three_integers__rosidl_typesupport_introspection_c__pyext
+[5.410s] [100%] Built target three_integers__rosidl_typesupport_c__pyext
+[5.502s] Invoked command in '/home/bino/ros2_ws/build/three_integers' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/three_integers -- -j2 -l2
+[5.514s] Invoking command in '/home/bino/ros2_ws/build/three_integers': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/three_integers
+[5.593s] -- Install configuration: ""
+[5.609s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/ament_index/resource_index/rosidl_interfaces/three_integers
+[5.613s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers
+[5.623s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/msg
+[5.632s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/msg/rosidl_generator_c__visibility_control.h
+[5.632s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv
+[5.644s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/maximum_three.h
+[5.651s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail
+[5.652s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__struct.h
+[5.660s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__functions.c
+[5.663s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__functions.h
+[5.663s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__type_support.h
+[5.670s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/environment/library_path.sh
+[5.670s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/environment/library_path.dsv
+[5.670s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/lib/libthree_integers__rosidl_generator_c.so
+[5.671s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers
+[5.671s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/msg
+[5.671s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.671s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv
+[5.671s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail
+[5.682s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__rosidl_typesupport_fastrtps_c.h
+[5.689s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/lib/libthree_integers__rosidl_typesupport_fastrtps_c.so
+[5.689s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers
+[5.690s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/msg
+[5.692s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.696s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv
+[5.707s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail
+[5.707s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__type_support.c
+[5.713s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__rosidl_typesupport_introspection_c.h
+[5.714s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/lib/libthree_integers__rosidl_typesupport_introspection_c.so
+[5.714s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/lib/libthree_integers__rosidl_typesupport_c.so
+[5.714s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers
+[5.714s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/msg
+[5.714s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.714s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv
+[5.719s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail
+[5.719s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__type_support.hpp
+[5.720s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__builder.hpp
+[5.720s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__traits.hpp
+[5.727s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__struct.hpp
+[5.727s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/maximum_three.hpp
+[5.727s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers
+[5.727s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/msg
+[5.729s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.730s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv
+[5.732s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail
+[5.735s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__rosidl_typesupport_fastrtps_cpp.hpp
+[5.736s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/dds_fastrtps
+[5.739s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/lib/libthree_integers__rosidl_typesupport_fastrtps_cpp.so
+[5.740s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers
+[5.740s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv
+[5.742s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail
+[5.743s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__type_support.cpp
+[5.743s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/include/three_integers/three_integers/srv/detail/maximum_three__rosidl_typesupport_introspection_cpp.hpp
+[5.745s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/lib/libthree_integers__rosidl_typesupport_introspection_cpp.so
+[5.745s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/lib/libthree_integers__rosidl_typesupport_cpp.so
+[5.746s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/environment/pythonpath.sh
+[5.746s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/environment/pythonpath.dsv
+[5.746s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers-0.0.0-py3.10.egg-info
+[5.746s] -- Installing: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers-0.0.0-py3.10.egg-info/PKG-INFO
+[5.746s] -- Installing: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers-0.0.0-py3.10.egg-info/SOURCES.txt
+[5.746s] -- Installing: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers-0.0.0-py3.10.egg-info/dependency_links.txt
+[5.747s] -- Installing: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers-0.0.0-py3.10.egg-info/top_level.txt
+[5.747s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers
+[5.747s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/__init__.py
+[5.747s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/_three_integers_s.ep.rosidl_typesupport_c.c
+[5.747s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/three_integers_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.747s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/_three_integers_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.747s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/srv
+[5.747s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/srv/__init__.py
+[5.752s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/srv/_maximum_three.py
+[5.752s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/srv/_maximum_three_s.c
+[5.753s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/_three_integers_s.ep.rosidl_typesupport_introspection_c.c
+[5.755s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/libthree_integers__rosidl_generator_py.so
+[5.757s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/three_integers_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.757s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/three_integers_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.951s] Listing '/home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers'...
+[5.952s] Listing '/home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/srv'...
+[5.994s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/three_integers_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.998s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/three_integers_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.007s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages/three_integers/three_integers_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.009s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/lib/libthree_integers__rosidl_generator_py.so
+[6.016s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/srv/MaximumThree.idl
+[6.016s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/srv/MaximumThree.srv
+[6.017s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/srv/MaximumThree_Request.msg
+[6.017s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/srv/MaximumThree_Response.msg
+[6.021s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/ament_index/resource_index/package_run_dependencies/three_integers
+[6.021s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/ament_index/resource_index/parent_prefix_path/three_integers
+[6.022s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/environment/ament_prefix_path.sh
+[6.022s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/environment/ament_prefix_path.dsv
+[6.022s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/environment/path.sh
+[6.022s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/environment/path.dsv
+[6.026s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/local_setup.bash
+[6.026s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/local_setup.sh
+[6.026s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/local_setup.zsh
+[6.028s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/local_setup.dsv
+[6.028s] -- Installing: /home/bino/ros2_ws/install/three_integers/share/three_integers/package.dsv
+[6.033s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/ament_index/resource_index/packages/three_integers
+[6.038s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/export_three_integers__rosidl_generator_cExport.cmake
+[6.041s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/export_three_integers__rosidl_generator_cExport-noconfig.cmake
+[6.041s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/export_three_integers__rosidl_typesupport_fastrtps_cExport.cmake
+[6.042s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/export_three_integers__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.045s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/three_integers__rosidl_typesupport_introspection_cExport.cmake
+[6.047s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/three_integers__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.050s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/three_integers__rosidl_typesupport_cExport.cmake
+[6.050s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/three_integers__rosidl_typesupport_cExport-noconfig.cmake
+[6.059s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/export_three_integers__rosidl_generator_cppExport.cmake
+[6.068s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/export_three_integers__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.068s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/export_three_integers__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.077s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/three_integers__rosidl_typesupport_introspection_cppExport.cmake
+[6.077s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/three_integers__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.081s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/three_integers__rosidl_typesupport_cppExport.cmake
+[6.081s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/three_integers__rosidl_typesupport_cppExport-noconfig.cmake
+[6.087s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/export_three_integers__rosidl_generator_pyExport.cmake
+[6.095s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/export_three_integers__rosidl_generator_pyExport-noconfig.cmake
+[6.098s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/rosidl_cmake-extras.cmake
+[6.098s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.098s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/ament_cmake_export_libraries-extras.cmake
+[6.098s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/ament_cmake_export_targets-extras.cmake
+[6.099s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.099s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.099s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.099s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/three_integersConfig.cmake
+[6.099s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/cmake/three_integersConfig-version.cmake
+[6.099s] -- Up-to-date: /home/bino/ros2_ws/install/three_integers/share/three_integers/package.xml
+[6.108s] Invoked command in '/home/bino/ros2_ws/build/three_integers' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/three_integers

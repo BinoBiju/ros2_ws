@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from accept_number/srv/AcceptedNumber.srv
+// generated code does not contain a copyright notice
+
+
+module accept_number {
+  module srv {
+    struct AcceptedNumber_Request {
+      int32 number;
+    };
+    struct AcceptedNumber_Response {
+      string result;
+    };
+  };
+};

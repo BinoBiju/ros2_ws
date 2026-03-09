@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/dvlp_float/dvlp_float.egg-info/PKG-INFO
+../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt
+../../build/dvlp_float/dvlp_float.egg-info/dependency_links.txt
+../../build/dvlp_float/dvlp_float.egg-info/entry_points.txt
+../../build/dvlp_float/dvlp_float.egg-info/requires.txt
+../../build/dvlp_float/dvlp_float.egg-info/top_level.txt
+../../build/dvlp_float/dvlp_float.egg-info/zip-safe
+dvlp_float/__init__.py
+dvlp_float/floating_client.py
+dvlp_float/floating_site.py
+resource/dvlp_float
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

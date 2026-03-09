@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/added_strings/added_strings.egg-info
+writing ../../build/added_strings/added_strings.egg-info/PKG-INFO
+writing dependency_links to ../../build/added_strings/added_strings.egg-info/dependency_links.txt
+writing entry points to ../../build/added_strings/added_strings.egg-info/entry_points.txt
+writing requirements to ../../build/added_strings/added_strings.egg-info/requires.txt
+writing top-level names to ../../build/added_strings/added_strings.egg-info/top_level.txt
+writing manifest file '../../build/added_strings/added_strings.egg-info/SOURCES.txt'
+reading manifest file '../../build/added_strings/added_strings.egg-info/SOURCES.txt'
+writing manifest file '../../build/added_strings/added_strings.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/bino/ros2_ws/build/added_strings/build
+creating /home/bino/ros2_ws/build/added_strings/build/lib
+creating /home/bino/ros2_ws/build/added_strings/build/lib/added_strings
+copying added_strings/__init__.py -> /home/bino/ros2_ws/build/added_strings/build/lib/added_strings
+copying added_strings/adding_clin.py -> /home/bino/ros2_ws/build/added_strings/build/lib/added_strings
+running install
+running install_lib
+creating /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings
+copying /home/bino/ros2_ws/build/added_strings/build/lib/added_strings/__init__.py -> /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings
+copying /home/bino/ros2_ws/build/added_strings/build/lib/added_strings/adding_clin.py -> /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings
+byte-compiling /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings/adding_clin.py to adding_clin.cpython-310.pyc
+running install_data
+creating /home/bino/ros2_ws/install/added_strings/share/ament_index
+creating /home/bino/ros2_ws/install/added_strings/share/ament_index/resource_index
+creating /home/bino/ros2_ws/install/added_strings/share/ament_index/resource_index/packages
+copying resource/added_strings -> /home/bino/ros2_ws/install/added_strings/share/ament_index/resource_index/packages
+copying package.xml -> /home/bino/ros2_ws/install/added_strings/share/added_strings
+running install_egg_info
+Copying ../../build/added_strings/added_strings.egg-info to /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings-0.0.0-py3.10.egg-info
+running install_scripts
+Installing key_clr script to /home/bino/ros2_ws/install/added_strings/lib/added_strings
+writing list of installed files to '/home/bino/ros2_ws/build/added_strings/install.log'

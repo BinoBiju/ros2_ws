@@ -1,0 +1,4 @@
+[console_scripts]
+bib = sting_number.bin_sir:main
+nib = sting_number.bin_clin:main
+

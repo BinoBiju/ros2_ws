@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/added_strings/added_strings.egg-info/PKG-INFO
+../../build/added_strings/added_strings.egg-info/SOURCES.txt
+../../build/added_strings/added_strings.egg-info/dependency_links.txt
+../../build/added_strings/added_strings.egg-info/entry_points.txt
+../../build/added_strings/added_strings.egg-info/requires.txt
+../../build/added_strings/added_strings.egg-info/top_level.txt
+../../build/added_strings/added_strings.egg-info/zip-safe
+added_strings/__init__.py
+added_strings/adding_clin.py
+added_strings/adding_sir.py
+resource/added_strings
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "two_strings__py",
+		"source" : "/home/bino/ros2_ws/build/two_strings/two_strings__py"
+	}
+}

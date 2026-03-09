@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "combine_int__py",
+		"source" : "/home/bino/ros2_ws/build/combine_int/combine_int__py"
+	}
+}

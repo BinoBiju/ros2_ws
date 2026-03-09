@@ -1,0 +1,4 @@
+[console_scripts]
+inte_server = combine_string.com_int:main
+str_client = combine_string.com_str:main
+

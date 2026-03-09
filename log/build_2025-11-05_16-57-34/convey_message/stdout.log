@@ -1,0 +1,19 @@
+running egg_info
+writing ../../build/convey_message/convey_message.egg-info/PKG-INFO
+writing dependency_links to ../../build/convey_message/convey_message.egg-info/dependency_links.txt
+writing entry points to ../../build/convey_message/convey_message.egg-info/entry_points.txt
+writing requirements to ../../build/convey_message/convey_message.egg-info/requires.txt
+writing top-level names to ../../build/convey_message/convey_message.egg-info/top_level.txt
+reading manifest file '../../build/convey_message/convey_message.egg-info/SOURCES.txt'
+writing manifest file '../../build/convey_message/convey_message.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages/convey_message-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/convey_message/convey_message.egg-info to /home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages/convey_message-0.0.0-py3.10.egg-info
+running install_scripts
+Installing string_server script to /home/bino/ros2_ws/install/convey_message/lib/convey_message
+writing list of installed files to '/home/bino/ros2_ws/build/convey_message/install.log'

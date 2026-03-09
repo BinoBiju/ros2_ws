@@ -1,0 +1,22 @@
+[3.015s] Invoking command in '/home/bino/ros2_ws/src/added_strings': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/two_strings:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/two_strings LD_LIBRARY_PATH=/home/bino/ros2_ws/install/two_strings/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/added_strings/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages:/home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/added_strings build --build-base /home/bino/ros2_ws/build/added_strings/build install --record /home/bino/ros2_ws/build/added_strings/install.log --single-version-externally-managed install_data
+[4.378s] running egg_info
+[4.385s] writing ../../build/added_strings/added_strings.egg-info/PKG-INFO
+[4.387s] writing dependency_links to ../../build/added_strings/added_strings.egg-info/dependency_links.txt
+[4.388s] writing entry points to ../../build/added_strings/added_strings.egg-info/entry_points.txt
+[4.389s] writing requirements to ../../build/added_strings/added_strings.egg-info/requires.txt
+[4.390s] writing top-level names to ../../build/added_strings/added_strings.egg-info/top_level.txt
+[4.396s] reading manifest file '../../build/added_strings/added_strings.egg-info/SOURCES.txt'
+[4.399s] writing manifest file '../../build/added_strings/added_strings.egg-info/SOURCES.txt'
+[4.399s] running build
+[4.401s] running build_py
+[4.401s] running install
+[4.402s] running install_lib
+[4.406s] running install_data
+[4.411s] running install_egg_info
+[4.419s] removing '/home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings-0.0.0-py3.10.egg-info' (and everything under it)
+[4.421s] Copying ../../build/added_strings/added_strings.egg-info to /home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages/added_strings-0.0.0-py3.10.egg-info
+[4.426s] running install_scripts
+[4.501s] Installing key_clr script to /home/bino/ros2_ws/install/added_strings/lib/added_strings
+[4.501s] Installing say_ssr script to /home/bino/ros2_ws/install/added_strings/lib/added_strings
+[4.505s] writing list of installed files to '/home/bino/ros2_ws/build/added_strings/install.log'
+[4.982s] Invoked command in '/home/bino/ros2_ws/src/added_strings' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/two_strings:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/two_strings LD_LIBRARY_PATH=/home/bino/ros2_ws/install/two_strings/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/added_strings/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/added_strings/lib/python3.10/site-packages:/home/bino/ros2_ws/install/two_strings/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/added_strings build --build-base /home/bino/ros2_ws/build/added_strings/build install --record /home/bino/ros2_ws/build/added_strings/install.log --single-version-externally-managed install_data

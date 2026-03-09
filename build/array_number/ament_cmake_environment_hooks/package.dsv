@@ -1,0 +1,4 @@
+source;share/array_number/local_setup.bash
+source;share/array_number/local_setup.dsv
+source;share/array_number/local_setup.sh
+source;share/array_number/local_setup.zsh

@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-225cad40a467b6838eec.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "two_strings__py",
+					"jsonFile" : "directory-two_strings__py-89f52508ffdae37e300c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/bino/ros2_ws/build/two_strings/two_strings__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "two_strings",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_two_strings_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_two_strings_egg-e8749d0d9e63990bcd9c.json",
+					"name" : "ament_cmake_python_build_two_strings_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_two_strings::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_two_strings-0ff907d55fa62182ba43.json",
+					"name" : "ament_cmake_python_copy_two_strings",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings-ebca8a2adcf6bd6e9030.json",
+					"name" : "two_strings",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__cpp-cf07859d4f6ec0c8e87c.json",
+					"name" : "two_strings__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "two_strings__py::@4df5f32d146fd1ecd85c",
+					"jsonFile" : "target-two_strings__py-f360c03d62de69c89155.json",
+					"name" : "two_strings__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_generator_c-74740aa9ead85f01c9bf.json",
+					"name" : "two_strings__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_generator_py-0c189d9d4dd05af30268.json",
+					"name" : "two_strings__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_typesupport_c-a6096d734e2650f1201a.json",
+					"name" : "two_strings__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_typesupport_c__pyext-2dbfeb7b395fb6c47c58.json",
+					"name" : "two_strings__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_typesupport_cpp-6d472931a89bbb258f62.json",
+					"name" : "two_strings__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_typesupport_fastrtps_c-dbef10d4821ae0ce4ae3.json",
+					"name" : "two_strings__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_typesupport_fastrtps_c__pyext-1bbf8fe177c7eb8c92c7.json",
+					"name" : "two_strings__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_typesupport_fastrtps_cpp-d09e0469a80aa06bbe0e.json",
+					"name" : "two_strings__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_typesupport_introspection_c-434cf5bb8d0c65f59f60.json",
+					"name" : "two_strings__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_typesupport_introspection_c__pyext-1742b42d29a78d17ea10.json",
+					"name" : "two_strings__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings__rosidl_typesupport_introspection_cpp-66056382e72206202bfa.json",
+					"name" : "two_strings__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "two_strings_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-two_strings_uninstall-fd1b0aadce139ad03cea.json",
+					"name" : "two_strings_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-817f6575f9f30d842acd.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/bino/ros2_ws/build/two_strings",
+		"source" : "/home/bino/ros2_ws/src/two_strings"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

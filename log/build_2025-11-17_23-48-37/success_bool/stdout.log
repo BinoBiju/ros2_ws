@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/success_bool/success_bool.egg-info
+writing ../../build/success_bool/success_bool.egg-info/PKG-INFO
+writing dependency_links to ../../build/success_bool/success_bool.egg-info/dependency_links.txt
+writing entry points to ../../build/success_bool/success_bool.egg-info/entry_points.txt
+writing requirements to ../../build/success_bool/success_bool.egg-info/requires.txt
+writing top-level names to ../../build/success_bool/success_bool.egg-info/top_level.txt
+writing manifest file '../../build/success_bool/success_bool.egg-info/SOURCES.txt'
+reading manifest file '../../build/success_bool/success_bool.egg-info/SOURCES.txt'
+writing manifest file '../../build/success_bool/success_bool.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/bino/ros2_ws/build/success_bool/build
+creating /home/bino/ros2_ws/build/success_bool/build/lib
+creating /home/bino/ros2_ws/build/success_bool/build/lib/success_bool
+copying success_bool/__init__.py -> /home/bino/ros2_ws/build/success_bool/build/lib/success_bool
+copying success_bool/bool_srv.py -> /home/bino/ros2_ws/build/success_bool/build/lib/success_bool
+running install
+running install_lib
+creating /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool
+copying /home/bino/ros2_ws/build/success_bool/build/lib/success_bool/__init__.py -> /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool
+copying /home/bino/ros2_ws/build/success_bool/build/lib/success_bool/bool_srv.py -> /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool
+byte-compiling /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool/bool_srv.py to bool_srv.cpython-310.pyc
+running install_data
+creating /home/bino/ros2_ws/install/success_bool/share/ament_index
+creating /home/bino/ros2_ws/install/success_bool/share/ament_index/resource_index
+creating /home/bino/ros2_ws/install/success_bool/share/ament_index/resource_index/packages
+copying resource/success_bool -> /home/bino/ros2_ws/install/success_bool/share/ament_index/resource_index/packages
+copying package.xml -> /home/bino/ros2_ws/install/success_bool/share/success_bool
+running install_egg_info
+Copying ../../build/success_bool/success_bool.egg-info to /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool-0.0.0-py3.10.egg-info
+running install_scripts
+Installing motor_servered script to /home/bino/ros2_ws/install/success_bool/lib/success_bool
+writing list of installed files to '/home/bino/ros2_ws/build/success_bool/install.log'

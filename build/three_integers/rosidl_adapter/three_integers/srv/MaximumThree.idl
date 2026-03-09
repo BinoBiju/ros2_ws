@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from three_integers/srv/MaximumThree.srv
+// generated code does not contain a copyright notice
+
+
+module three_integers {
+  module srv {
+    struct MaximumThree_Request {
+      int32 a;
+
+      int32 b;
+
+      int32 c;
+    };
+    struct MaximumThree_Response {
+      int32 maximum;
+    };
+  };
+};

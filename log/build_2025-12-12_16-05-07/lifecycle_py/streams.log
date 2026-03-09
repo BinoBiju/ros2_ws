@@ -1,0 +1,21 @@
+[2.105s] Invoking command in '/home/bino/ros2_ws/src/lifecycle_py': PYTHONPATH=/home/bino/ros2_ws/build/lifecycle_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/lifecycle_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lifecycle_py build --build-base /home/bino/ros2_ws/build/lifecycle_py/build install --record /home/bino/ros2_ws/build/lifecycle_py/install.log --single-version-externally-managed install_data
+[2.929s] running egg_info
+[2.932s] writing ../../build/lifecycle_py/lifecycle_py.egg-info/PKG-INFO
+[2.934s] writing dependency_links to ../../build/lifecycle_py/lifecycle_py.egg-info/dependency_links.txt
+[2.934s] writing entry points to ../../build/lifecycle_py/lifecycle_py.egg-info/entry_points.txt
+[2.935s] writing requirements to ../../build/lifecycle_py/lifecycle_py.egg-info/requires.txt
+[2.936s] writing top-level names to ../../build/lifecycle_py/lifecycle_py.egg-info/top_level.txt
+[2.942s] reading manifest file '../../build/lifecycle_py/lifecycle_py.egg-info/SOURCES.txt'
+[2.943s] writing manifest file '../../build/lifecycle_py/lifecycle_py.egg-info/SOURCES.txt'
+[2.944s] running build
+[2.945s] running build_py
+[2.945s] running install
+[2.946s] running install_lib
+[2.950s] running install_data
+[2.952s] running install_egg_info
+[2.956s] removing '/home/bino/ros2_ws/install/lifecycle_py/lib/python3.10/site-packages/lifecycle_py-0.0.0-py3.10.egg-info' (and everything under it)
+[2.963s] Copying ../../build/lifecycle_py/lifecycle_py.egg-info to /home/bino/ros2_ws/install/lifecycle_py/lib/python3.10/site-packages/lifecycle_py-0.0.0-py3.10.egg-info
+[2.968s] running install_scripts
+[3.028s] Installing lifese script to /home/bino/ros2_ws/install/lifecycle_py/lib/lifecycle_py
+[3.030s] writing list of installed files to '/home/bino/ros2_ws/build/lifecycle_py/install.log'
+[3.110s] Invoked command in '/home/bino/ros2_ws/src/lifecycle_py' returned '0': PYTHONPATH=/home/bino/ros2_ws/build/lifecycle_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/lifecycle_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lifecycle_py build --build-base /home/bino/ros2_ws/build/lifecycle_py/build install --record /home/bino/ros2_ws/build/lifecycle_py/install.log --single-version-externally-managed install_data

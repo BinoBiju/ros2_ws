@@ -1,0 +1,4 @@
+[console_scripts]
+fit = filter_number.filt_cln:main
+tin = filter_number.filt_ser:main
+

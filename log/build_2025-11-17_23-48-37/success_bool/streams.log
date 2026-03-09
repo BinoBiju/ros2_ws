@@ -1,0 +1,37 @@
+[3.759s] Invoking command in '/home/bino/ros2_ws/src/success_bool': PYTHONPATH=/home/bino/ros2_ws/build/success_bool/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/success_bool build --build-base /home/bino/ros2_ws/build/success_bool/build install --record /home/bino/ros2_ws/build/success_bool/install.log --single-version-externally-managed install_data
+[5.663s] running egg_info
+[5.664s] creating ../../build/success_bool/success_bool.egg-info
+[5.664s] writing ../../build/success_bool/success_bool.egg-info/PKG-INFO
+[5.673s] writing dependency_links to ../../build/success_bool/success_bool.egg-info/dependency_links.txt
+[5.673s] writing entry points to ../../build/success_bool/success_bool.egg-info/entry_points.txt
+[5.674s] writing requirements to ../../build/success_bool/success_bool.egg-info/requires.txt
+[5.674s] writing top-level names to ../../build/success_bool/success_bool.egg-info/top_level.txt
+[5.676s] writing manifest file '../../build/success_bool/success_bool.egg-info/SOURCES.txt'
+[5.676s] reading manifest file '../../build/success_bool/success_bool.egg-info/SOURCES.txt'
+[5.676s] writing manifest file '../../build/success_bool/success_bool.egg-info/SOURCES.txt'
+[5.676s] running build
+[5.677s] running build_py
+[5.677s] creating /home/bino/ros2_ws/build/success_bool/build
+[5.677s] creating /home/bino/ros2_ws/build/success_bool/build/lib
+[5.677s] creating /home/bino/ros2_ws/build/success_bool/build/lib/success_bool
+[5.677s] copying success_bool/__init__.py -> /home/bino/ros2_ws/build/success_bool/build/lib/success_bool
+[5.677s] copying success_bool/bool_srv.py -> /home/bino/ros2_ws/build/success_bool/build/lib/success_bool
+[5.692s] running install
+[5.698s] running install_lib
+[5.699s] creating /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool
+[5.702s] copying /home/bino/ros2_ws/build/success_bool/build/lib/success_bool/__init__.py -> /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool
+[5.704s] copying /home/bino/ros2_ws/build/success_bool/build/lib/success_bool/bool_srv.py -> /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool
+[5.709s] byte-compiling /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool/__init__.py to __init__.cpython-310.pyc
+[5.710s] byte-compiling /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool/bool_srv.py to bool_srv.cpython-310.pyc
+[5.712s] running install_data
+[5.714s] creating /home/bino/ros2_ws/install/success_bool/share/ament_index
+[5.715s] creating /home/bino/ros2_ws/install/success_bool/share/ament_index/resource_index
+[5.716s] creating /home/bino/ros2_ws/install/success_bool/share/ament_index/resource_index/packages
+[5.717s] copying resource/success_bool -> /home/bino/ros2_ws/install/success_bool/share/ament_index/resource_index/packages
+[5.717s] copying package.xml -> /home/bino/ros2_ws/install/success_bool/share/success_bool
+[5.724s] running install_egg_info
+[5.731s] Copying ../../build/success_bool/success_bool.egg-info to /home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages/success_bool-0.0.0-py3.10.egg-info
+[5.735s] running install_scripts
+[5.886s] Installing motor_servered script to /home/bino/ros2_ws/install/success_bool/lib/success_bool
+[5.893s] writing list of installed files to '/home/bino/ros2_ws/build/success_bool/install.log'
+[6.117s] Invoked command in '/home/bino/ros2_ws/src/success_bool' returned '0': PYTHONPATH=/home/bino/ros2_ws/build/success_bool/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/success_bool/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/success_bool build --build-base /home/bino/ros2_ws/build/success_bool/build install --record /home/bino/ros2_ws/build/success_bool/install.log --single-version-externally-managed install_data

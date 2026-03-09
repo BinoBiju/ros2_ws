@@ -1,0 +1,234 @@
+[0.018s] Invoking command in '/home/bino/ros2_ws/build/odded_numbers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/odded_numbers -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/odded_numbers
+[0.483s] -- The C compiler identification is GNU 11.4.0
+[0.721s] -- The CXX compiler identification is GNU 11.4.0
+[0.743s] -- Detecting C compiler ABI info
+[0.952s] -- Detecting C compiler ABI info - done
+[0.987s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.993s] -- Detecting C compile features
+[0.993s] -- Detecting C compile features - done
+[1.004s] -- Detecting CXX compiler ABI info
+[1.162s] -- Detecting CXX compiler ABI info - done
+[1.206s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.206s] -- Detecting CXX compile features
+[1.206s] -- Detecting CXX compile features - done
+[1.214s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.559s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.783s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.811s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.832s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.969s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.118s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.554s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.943s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.415s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.457s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[3.463s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.507s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[3.507s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.508s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.508s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[3.533s] -- Found PythonExtra: .so  
+[3.624s] -- Added test 'lint_cmake' to check CMake code style
+[3.628s] -- Added test 'xmllint' to check XML markup files
+[3.641s] -- Configuring done
+[3.699s] -- Generating done
+[3.714s] -- Build files have been written to: /home/bino/ros2_ws/build/odded_numbers
+[3.720s] Invoked command in '/home/bino/ros2_ws/build/odded_numbers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake /home/bino/ros2_ws/src/odded_numbers -DCMAKE_INSTALL_PREFIX=/home/bino/ros2_ws/install/odded_numbers
+[3.726s] Invoking command in '/home/bino/ros2_ws/build/odded_numbers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/odded_numbers -- -j2 -l2
+[3.782s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.817s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.571s] [  6%] Built target odded_numbers__cpp
+[4.653s] [  6%] Built target ament_cmake_python_copy_odded_numbers
+[4.669s] [  9%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[4.691s] [ 12%] [32mBuilding C object CMakeFiles/odded_numbers__rosidl_generator_c.dir/rosidl_generator_c/odded_numbers/srv/detail/get_odd_even__functions.c.o[0m
+[4.951s] [ 16%] [32m[1mLinking C shared library libodded_numbers__rosidl_generator_c.so[0m
+[5.047s] [ 16%] Built target odded_numbers__rosidl_generator_c
+[5.086s] [ 19%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.462s] [ 22%] [32mBuilding CXX object CMakeFiles/odded_numbers__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/odded_numbers/srv/detail/dds_fastrtps/get_odd_even__type_support.cpp.o[0m
+[5.550s] [ 25%] [32mBuilding CXX object CMakeFiles/odded_numbers__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/odded_numbers/srv/detail/get_odd_even__type_support.cpp.o[0m
+[6.699s] [ 29%] [32m[1mLinking CXX shared library libodded_numbers__rosidl_typesupport_introspection_cpp.so[0m
+[6.858s] [ 32%] [32m[1mLinking CXX shared library libodded_numbers__rosidl_typesupport_fastrtps_cpp.so[0m
+[6.867s] [ 32%] Built target odded_numbers__rosidl_typesupport_introspection_cpp
+[6.941s] [ 35%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[7.132s] [ 35%] Built target odded_numbers__rosidl_typesupport_fastrtps_cpp
+[7.513s] [ 38%] [32mBuilding CXX object CMakeFiles/odded_numbers__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/odded_numbers/srv/get_odd_even__type_support.cpp.o[0m
+[7.853s] running egg_info
+[7.854s] creating odded_numbers.egg-info
+[7.854s] writing odded_numbers.egg-info/PKG-INFO
+[7.855s] writing dependency_links to odded_numbers.egg-info/dependency_links.txt
+[7.855s] writing top-level names to odded_numbers.egg-info/top_level.txt
+[7.856s] writing manifest file 'odded_numbers.egg-info/SOURCES.txt'
+[7.869s] reading manifest file 'odded_numbers.egg-info/SOURCES.txt'
+[7.870s] writing manifest file 'odded_numbers.egg-info/SOURCES.txt'
+[8.025s] [ 38%] Built target ament_cmake_python_build_odded_numbers_egg
+[8.075s] [ 41%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[8.080s] [ 45%] [32m[1mLinking CXX shared library libodded_numbers__rosidl_typesupport_cpp.so[0m
+[8.198s] [ 45%] Built target odded_numbers__rosidl_typesupport_cpp
+[8.233s] [ 48%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[8.712s] [ 51%] [32mBuilding CXX object CMakeFiles/odded_numbers__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/odded_numbers/srv/detail/get_odd_even__type_support_c.cpp.o[0m
+[8.779s] [ 54%] [32mBuilding C object CMakeFiles/odded_numbers__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/odded_numbers/srv/detail/get_odd_even__type_support.c.o[0m
+[8.891s] [ 58%] [32m[1mLinking C shared library libodded_numbers__rosidl_typesupport_introspection_c.so[0m
+[8.993s] [ 58%] Built target odded_numbers__rosidl_typesupport_introspection_c
+[9.041s] [ 61%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[9.700s] [ 64%] [32m[1mLinking CXX shared library libodded_numbers__rosidl_typesupport_fastrtps_c.so[0m
+[9.830s] [ 67%] [32mBuilding CXX object CMakeFiles/odded_numbers__rosidl_typesupport_c.dir/rosidl_typesupport_c/odded_numbers/srv/get_odd_even__type_support.cpp.o[0m
+[9.944s] [ 70%] [32m[1mLinking CXX shared library libodded_numbers__rosidl_typesupport_c.so[0m
+[9.956s] [ 70%] Built target odded_numbers__rosidl_typesupport_fastrtps_c
+[10.031s] [ 70%] Built target odded_numbers__rosidl_typesupport_c
+[10.061s] [ 70%] Built target odded_numbers
+[10.113s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[10.654s] [ 74%] Built target odded_numbers__py
+[10.683s] [ 77%] [32mBuilding C object CMakeFiles/odded_numbers__rosidl_generator_py.dir/rosidl_generator_py/odded_numbers/srv/_get_odd_even_s.c.o[0m
+[10.970s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/odded_numbers/libodded_numbers__rosidl_generator_py.so[0m
+[11.055s] [ 80%] Built target odded_numbers__rosidl_generator_py
+[11.162s] [ 83%] [32mBuilding C object CMakeFiles/odded_numbers__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/odded_numbers/_odded_numbers_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[11.188s] [ 87%] [32mBuilding C object CMakeFiles/odded_numbers__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/odded_numbers/_odded_numbers_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[11.368s] [ 90%] [32m[1mLinking C shared library rosidl_generator_py/odded_numbers/odded_numbers_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[11.498s] [ 90%] Built target odded_numbers__rosidl_typesupport_fastrtps_c__pyext
+[11.512s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/odded_numbers/odded_numbers_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[11.557s] [ 96%] [32mBuilding C object CMakeFiles/odded_numbers__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/odded_numbers/_odded_numbers_s.ep.rosidl_typesupport_c.c.o[0m
+[11.570s] [ 96%] Built target odded_numbers__rosidl_typesupport_introspection_c__pyext
+[11.695s] [100%] [32m[1mLinking C shared library rosidl_generator_py/odded_numbers/odded_numbers_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[11.738s] [100%] Built target odded_numbers__rosidl_typesupport_c__pyext
+[11.765s] Invoked command in '/home/bino/ros2_ws/build/odded_numbers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/odded_numbers -- -j2 -l2
+[11.765s] Invoking command in '/home/bino/ros2_ws/build/odded_numbers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/odded_numbers
+[11.779s] -- Install configuration: ""
+[11.779s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/ament_index/resource_index/rosidl_interfaces/odded_numbers
+[11.779s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers
+[11.779s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/msg
+[11.779s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/msg/rosidl_generator_c__visibility_control.h
+[11.780s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv
+[11.780s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/get_odd_even.h
+[11.780s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail
+[11.780s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__struct.h
+[11.780s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__type_support.h
+[11.781s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__functions.c
+[11.781s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__functions.h
+[11.781s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/environment/library_path.sh
+[11.781s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/environment/library_path.dsv
+[11.782s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_generator_c.so
+[11.782s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_generator_c.so" to ""
+[11.782s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers
+[11.783s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/msg
+[11.783s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[11.783s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv
+[11.783s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail
+[11.783s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__rosidl_typesupport_fastrtps_c.h
+[11.783s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_fastrtps_c.so
+[11.784s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_fastrtps_c.so" to ""
+[11.784s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers
+[11.784s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/msg
+[11.784s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[11.785s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv
+[11.785s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail
+[11.785s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__type_support.c
+[11.785s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__rosidl_typesupport_introspection_c.h
+[11.785s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_introspection_c.so
+[11.786s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_introspection_c.so" to ""
+[11.786s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_c.so
+[11.786s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_c.so" to ""
+[11.786s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers
+[11.787s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/msg
+[11.787s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/msg/rosidl_generator_cpp__visibility_control.hpp
+[11.787s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv
+[11.787s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/get_odd_even.hpp
+[11.787s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail
+[11.788s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__struct.hpp
+[11.788s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__builder.hpp
+[11.788s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__type_support.hpp
+[11.788s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__traits.hpp
+[11.789s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers
+[11.789s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/msg
+[11.789s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[11.789s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv
+[11.789s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail
+[11.789s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/dds_fastrtps
+[11.789s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__rosidl_typesupport_fastrtps_cpp.hpp
+[11.790s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_fastrtps_cpp.so
+[11.791s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_fastrtps_cpp.so" to ""
+[11.791s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers
+[11.791s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv
+[11.791s] -- Up-to-date: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail
+[11.791s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__rosidl_typesupport_introspection_cpp.hpp
+[11.792s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/include/odded_numbers/odded_numbers/srv/detail/get_odd_even__type_support.cpp
+[11.792s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_introspection_cpp.so
+[11.792s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_introspection_cpp.so" to ""
+[11.793s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_cpp.so
+[11.793s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_typesupport_cpp.so" to ""
+[11.793s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/environment/pythonpath.sh
+[11.793s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/environment/pythonpath.dsv
+[11.794s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers-0.0.0-py3.10.egg-info
+[11.794s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers-0.0.0-py3.10.egg-info/PKG-INFO
+[11.794s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers-0.0.0-py3.10.egg-info/SOURCES.txt
+[11.794s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers-0.0.0-py3.10.egg-info/dependency_links.txt
+[11.795s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers-0.0.0-py3.10.egg-info/top_level.txt
+[11.795s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers
+[11.795s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/_odded_numbers_s.ep.rosidl_typesupport_fastrtps_c.c
+[11.796s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/__init__.py
+[11.796s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/odded_numbers_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[11.796s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/srv
+[11.797s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/srv/__init__.py
+[11.797s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/srv/_get_odd_even_s.c
+[11.797s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/srv/_get_odd_even.py
+[11.798s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/_odded_numbers_s.ep.rosidl_typesupport_introspection_c.c
+[11.798s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/_odded_numbers_s.ep.rosidl_typesupport_c.c
+[11.798s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/odded_numbers_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[11.798s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/odded_numbers_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[11.798s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/libodded_numbers__rosidl_generator_py.so
+[11.842s] Listing '/home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers'...
+[11.842s] Compiling '/home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/__init__.py'...
+[11.842s] Listing '/home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/srv'...
+[11.842s] Compiling '/home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/srv/__init__.py'...
+[11.842s] Compiling '/home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/srv/_get_odd_even.py'...
+[11.857s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/odded_numbers_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[11.857s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/odded_numbers_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[11.857s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/odded_numbers_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[11.858s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/odded_numbers_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[11.859s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/odded_numbers_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[11.859s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/local/lib/python3.10/dist-packages/odded_numbers/odded_numbers_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[11.859s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_generator_py.so
+[11.860s] -- Set runtime path of "/home/bino/ros2_ws/install/odded_numbers/lib/libodded_numbers__rosidl_generator_py.so" to ""
+[11.861s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/srv/GetOddEven.idl
+[11.861s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/srv/GetOddEven.srv
+[11.862s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/srv/GetOddEven_Request.msg
+[11.864s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/srv/GetOddEven_Response.msg
+[11.864s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/ament_index/resource_index/package_run_dependencies/odded_numbers
+[11.864s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/ament_index/resource_index/parent_prefix_path/odded_numbers
+[11.864s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/environment/ament_prefix_path.sh
+[11.865s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/environment/ament_prefix_path.dsv
+[11.865s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/environment/path.sh
+[11.867s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/environment/path.dsv
+[11.868s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/local_setup.bash
+[11.869s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/local_setup.sh
+[11.869s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/local_setup.zsh
+[11.871s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/local_setup.dsv
+[11.871s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/package.dsv
+[11.871s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/ament_index/resource_index/packages/odded_numbers
+[11.872s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/export_odded_numbers__rosidl_generator_cExport.cmake
+[11.872s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/export_odded_numbers__rosidl_generator_cExport-noconfig.cmake
+[11.872s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/export_odded_numbers__rosidl_typesupport_fastrtps_cExport.cmake
+[11.872s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/export_odded_numbers__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[11.872s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/odded_numbers__rosidl_typesupport_introspection_cExport.cmake
+[11.873s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/odded_numbers__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[11.875s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/odded_numbers__rosidl_typesupport_cExport.cmake
+[11.876s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/odded_numbers__rosidl_typesupport_cExport-noconfig.cmake
+[11.876s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/export_odded_numbers__rosidl_generator_cppExport.cmake
+[11.878s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/export_odded_numbers__rosidl_typesupport_fastrtps_cppExport.cmake
+[11.878s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/export_odded_numbers__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[11.879s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/odded_numbers__rosidl_typesupport_introspection_cppExport.cmake
+[11.879s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/odded_numbers__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[11.880s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/odded_numbers__rosidl_typesupport_cppExport.cmake
+[11.880s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/odded_numbers__rosidl_typesupport_cppExport-noconfig.cmake
+[11.881s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/export_odded_numbers__rosidl_generator_pyExport.cmake
+[11.881s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/export_odded_numbers__rosidl_generator_pyExport-noconfig.cmake
+[11.881s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/rosidl_cmake-extras.cmake
+[11.882s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/ament_cmake_export_include_directories-extras.cmake
+[11.882s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/ament_cmake_export_libraries-extras.cmake
+[11.883s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/ament_cmake_export_targets-extras.cmake
+[11.883s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[11.884s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/ament_cmake_export_dependencies-extras.cmake
+[11.884s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[11.884s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/odded_numbersConfig.cmake
+[11.885s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/cmake/odded_numbersConfig-version.cmake
+[11.888s] -- Installing: /home/bino/ros2_ws/install/odded_numbers/share/odded_numbers/package.xml
+[11.890s] Invoked command in '/home/bino/ros2_ws/build/odded_numbers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/odded_numbers

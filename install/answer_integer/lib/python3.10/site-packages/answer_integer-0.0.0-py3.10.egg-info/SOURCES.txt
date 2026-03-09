@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/answer_integer/answer_integer.egg-info/PKG-INFO
+../../build/answer_integer/answer_integer.egg-info/SOURCES.txt
+../../build/answer_integer/answer_integer.egg-info/dependency_links.txt
+../../build/answer_integer/answer_integer.egg-info/entry_points.txt
+../../build/answer_integer/answer_integer.egg-info/requires.txt
+../../build/answer_integer/answer_integer.egg-info/top_level.txt
+../../build/answer_integer/answer_integer.egg-info/zip-safe
+answer_integer/__init__.py
+answer_integer/max_three_cli.py
+answer_integer/max_three_srv.py
+resource/answer_integer
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

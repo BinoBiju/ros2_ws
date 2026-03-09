@@ -1,0 +1,36 @@
+[1.335s] Invoking command in '/home/bino/ros2_ws/src/dvlp_float': PYTHONPATH=/home/bino/ros2_ws/build/dvlp_float/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dvlp_float build --build-base /home/bino/ros2_ws/build/dvlp_float/build install --record /home/bino/ros2_ws/build/dvlp_float/install.log --single-version-externally-managed install_data
+[1.834s] running egg_info
+[1.834s] creating ../../build/dvlp_float/dvlp_float.egg-info
+[1.834s] writing ../../build/dvlp_float/dvlp_float.egg-info/PKG-INFO
+[1.835s] writing dependency_links to ../../build/dvlp_float/dvlp_float.egg-info/dependency_links.txt
+[1.836s] writing entry points to ../../build/dvlp_float/dvlp_float.egg-info/entry_points.txt
+[1.839s] writing requirements to ../../build/dvlp_float/dvlp_float.egg-info/requires.txt
+[1.840s] writing top-level names to ../../build/dvlp_float/dvlp_float.egg-info/top_level.txt
+[1.840s] writing manifest file '../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt'
+[1.844s] reading manifest file '../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt'
+[1.847s] writing manifest file '../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt'
+[1.847s] running build
+[1.848s] running build_py
+[1.850s] creating /home/bino/ros2_ws/build/dvlp_float/build
+[1.850s] creating /home/bino/ros2_ws/build/dvlp_float/build/lib
+[1.850s] creating /home/bino/ros2_ws/build/dvlp_float/build/lib/dvlp_float
+[1.850s] copying dvlp_float/__init__.py -> /home/bino/ros2_ws/build/dvlp_float/build/lib/dvlp_float
+[1.850s] copying dvlp_float/floating_site.py -> /home/bino/ros2_ws/build/dvlp_float/build/lib/dvlp_float
+[1.851s] running install
+[1.853s] running install_lib
+[1.853s] creating /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float
+[1.853s] copying /home/bino/ros2_ws/build/dvlp_float/build/lib/dvlp_float/__init__.py -> /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float
+[1.854s] copying /home/bino/ros2_ws/build/dvlp_float/build/lib/dvlp_float/floating_site.py -> /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float
+[1.855s] byte-compiling /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float/__init__.py to __init__.cpython-310.pyc
+[1.856s] byte-compiling /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float/floating_site.py to floating_site.cpython-310.pyc
+[1.856s] running install_data
+[1.856s] creating /home/bino/ros2_ws/install/dvlp_float/share/ament_index
+[1.857s] creating /home/bino/ros2_ws/install/dvlp_float/share/ament_index/resource_index
+[1.857s] creating /home/bino/ros2_ws/install/dvlp_float/share/ament_index/resource_index/packages
+[1.859s] copying resource/dvlp_float -> /home/bino/ros2_ws/install/dvlp_float/share/ament_index/resource_index/packages
+[1.859s] copying package.xml -> /home/bino/ros2_ws/install/dvlp_float/share/dvlp_float
+[1.859s] running install_egg_info
+[1.864s] Copying ../../build/dvlp_float/dvlp_float.egg-info to /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float-0.0.0-py3.10.egg-info
+[1.866s] running install_scripts
+[1.898s] writing list of installed files to '/home/bino/ros2_ws/build/dvlp_float/install.log'
+[1.999s] Invoked command in '/home/bino/ros2_ws/src/dvlp_float' returned '0': PYTHONPATH=/home/bino/ros2_ws/build/dvlp_float/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dvlp_float build --build-base /home/bino/ros2_ws/build/dvlp_float/build install --record /home/bino/ros2_ws/build/dvlp_float/install.log --single-version-externally-managed install_data

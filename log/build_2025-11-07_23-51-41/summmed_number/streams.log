@@ -1,0 +1,37 @@
+[0.904s] Invoking command in '/home/bino/ros2_ws/src/summmed_number': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/product_number:/home/bino/ros2_ws/install/two_strings:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/three_integers:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/odded_numbers:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/product_number/lib:/home/bino/ros2_ws/install/two_strings/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/three_integers/lib:/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/odded_numbers/lib:/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/summmed_number/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/summmed_number build --build-base /home/bino/ros2_ws/build/summmed_number/build install --record /home/bino/ros2_ws/build/summmed_number/install.log --single-version-externally-managed install_data
+[1.185s] running egg_info
+[1.190s] creating ../../build/summmed_number/summmed_number.egg-info
+[1.190s] writing ../../build/summmed_number/summmed_number.egg-info/PKG-INFO
+[1.190s] writing dependency_links to ../../build/summmed_number/summmed_number.egg-info/dependency_links.txt
+[1.190s] writing entry points to ../../build/summmed_number/summmed_number.egg-info/entry_points.txt
+[1.191s] writing requirements to ../../build/summmed_number/summmed_number.egg-info/requires.txt
+[1.191s] writing top-level names to ../../build/summmed_number/summmed_number.egg-info/top_level.txt
+[1.191s] writing manifest file '../../build/summmed_number/summmed_number.egg-info/SOURCES.txt'
+[1.191s] reading manifest file '../../build/summmed_number/summmed_number.egg-info/SOURCES.txt'
+[1.191s] writing manifest file '../../build/summmed_number/summmed_number.egg-info/SOURCES.txt'
+[1.191s] running build
+[1.191s] running build_py
+[1.191s] creating /home/bino/ros2_ws/build/summmed_number/build
+[1.191s] creating /home/bino/ros2_ws/build/summmed_number/build/lib
+[1.191s] creating /home/bino/ros2_ws/build/summmed_number/build/lib/summmed_number
+[1.191s] copying summmed_number/__init__.py -> /home/bino/ros2_ws/build/summmed_number/build/lib/summmed_number
+[1.191s] copying summmed_number/summing_inte.py -> /home/bino/ros2_ws/build/summmed_number/build/lib/summmed_number
+[1.192s] running install
+[1.192s] running install_lib
+[1.195s] creating /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number
+[1.195s] copying /home/bino/ros2_ws/build/summmed_number/build/lib/summmed_number/__init__.py -> /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number
+[1.196s] copying /home/bino/ros2_ws/build/summmed_number/build/lib/summmed_number/summing_inte.py -> /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number
+[1.196s] byte-compiling /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number/__init__.py to __init__.cpython-310.pyc
+[1.196s] byte-compiling /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number/summing_inte.py to summing_inte.cpython-310.pyc
+[1.196s] running install_data
+[1.196s] creating /home/bino/ros2_ws/install/summmed_number/share/ament_index
+[1.196s] creating /home/bino/ros2_ws/install/summmed_number/share/ament_index/resource_index
+[1.196s] creating /home/bino/ros2_ws/install/summmed_number/share/ament_index/resource_index/packages
+[1.196s] copying resource/summmed_number -> /home/bino/ros2_ws/install/summmed_number/share/ament_index/resource_index/packages
+[1.196s] copying package.xml -> /home/bino/ros2_ws/install/summmed_number/share/summmed_number
+[1.196s] running install_egg_info
+[1.198s] Copying ../../build/summmed_number/summmed_number.egg-info to /home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages/summmed_number-0.0.0-py3.10.egg-info
+[1.198s] running install_scripts
+[1.226s] Installing indl script to /home/bino/ros2_ws/install/summmed_number/lib/summmed_number
+[1.228s] writing list of installed files to '/home/bino/ros2_ws/build/summmed_number/install.log'
+[1.260s] Invoked command in '/home/bino/ros2_ws/src/summmed_number' returned '0': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/product_number:/home/bino/ros2_ws/install/two_strings:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/three_integers:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/odded_numbers:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/add_float LD_LIBRARY_PATH=/home/bino/ros2_ws/install/product_number/lib:/home/bino/ros2_ws/install/two_strings/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/three_integers/lib:/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/odded_numbers/lib:/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/add_float/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/summmed_number/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/summmed_number/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/summmed_number build --build-base /home/bino/ros2_ws/build/summmed_number/build install --record /home/bino/ros2_ws/build/summmed_number/install.log --single-version-externally-managed install_data

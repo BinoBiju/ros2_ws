@@ -1,0 +1,26 @@
+[1.957s] Invoking command in '/home/bino/ros2_ws/src/add_three_ints_py': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/three_ints:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/three_ints LD_LIBRARY_PATH=/home/bino/ros2_ws/install/three_ints/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/add_three_ints_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages:/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/add_three_ints_py build --build-base /home/bino/ros2_ws/build/add_three_ints_py/build install --record /home/bino/ros2_ws/build/add_three_ints_py/install.log --single-version-externally-managed install_data
+[2.544s] running egg_info
+[2.549s] writing ../../build/add_three_ints_py/add_three_ints_py.egg-info/PKG-INFO
+[2.550s] writing dependency_links to ../../build/add_three_ints_py/add_three_ints_py.egg-info/dependency_links.txt
+[2.551s] writing entry points to ../../build/add_three_ints_py/add_three_ints_py.egg-info/entry_points.txt
+[2.551s] writing requirements to ../../build/add_three_ints_py/add_three_ints_py.egg-info/requires.txt
+[2.551s] writing top-level names to ../../build/add_three_ints_py/add_three_ints_py.egg-info/top_level.txt
+[2.554s] reading manifest file '../../build/add_three_ints_py/add_three_ints_py.egg-info/SOURCES.txt'
+[2.557s] writing manifest file '../../build/add_three_ints_py/add_three_ints_py.egg-info/SOURCES.txt'
+[2.558s] running build
+[2.558s] running build_py
+[2.559s] copying add_three_ints_py/addpara_client.py -> /home/bino/ros2_ws/build/add_three_ints_py/build/lib/add_three_ints_py
+[2.559s] running install
+[2.560s] running install_lib
+[2.562s] copying /home/bino/ros2_ws/build/add_three_ints_py/build/lib/add_three_ints_py/addpara_client.py -> /home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages/add_three_ints_py
+[2.564s] byte-compiling /home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages/add_three_ints_py/addpara_client.py to addpara_client.cpython-310.pyc
+[2.566s] running install_data
+[2.567s] running install_egg_info
+[2.572s] removing '/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages/add_three_ints_py-0.0.0-py3.10.egg-info' (and everything under it)
+[2.573s] Copying ../../build/add_three_ints_py/add_three_ints_py.egg-info to /home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages/add_three_ints_py-0.0.0-py3.10.egg-info
+[2.574s] running install_scripts
+[2.625s] Installing add_three_ints_cliented script to /home/bino/ros2_ws/install/add_three_ints_py/lib/add_three_ints_py
+[2.626s] Installing add_three_ints_server script to /home/bino/ros2_ws/install/add_three_ints_py/lib/add_three_ints_py
+[2.626s] Installing addpara script to /home/bino/ros2_ws/install/add_three_ints_py/lib/add_three_ints_py
+[2.631s] writing list of installed files to '/home/bino/ros2_ws/build/add_three_ints_py/install.log'
+[2.708s] Invoked command in '/home/bino/ros2_ws/src/add_three_ints_py' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/three_ints:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/three_ints LD_LIBRARY_PATH=/home/bino/ros2_ws/install/three_ints/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/add_three_ints_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/add_three_ints_py/lib/python3.10/site-packages:/home/bino/ros2_ws/install/three_ints/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/add_three_ints_py build --build-base /home/bino/ros2_ws/build/add_three_ints_py/build install --record /home/bino/ros2_ws/build/add_three_ints_py/install.log --single-version-externally-managed install_data

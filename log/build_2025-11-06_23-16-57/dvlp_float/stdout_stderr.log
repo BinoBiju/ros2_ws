@@ -1,0 +1,34 @@
+running egg_info
+creating ../../build/dvlp_float/dvlp_float.egg-info
+writing ../../build/dvlp_float/dvlp_float.egg-info/PKG-INFO
+writing dependency_links to ../../build/dvlp_float/dvlp_float.egg-info/dependency_links.txt
+writing entry points to ../../build/dvlp_float/dvlp_float.egg-info/entry_points.txt
+writing requirements to ../../build/dvlp_float/dvlp_float.egg-info/requires.txt
+writing top-level names to ../../build/dvlp_float/dvlp_float.egg-info/top_level.txt
+writing manifest file '../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt'
+reading manifest file '../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt'
+writing manifest file '../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/bino/ros2_ws/build/dvlp_float/build
+creating /home/bino/ros2_ws/build/dvlp_float/build/lib
+creating /home/bino/ros2_ws/build/dvlp_float/build/lib/dvlp_float
+copying dvlp_float/__init__.py -> /home/bino/ros2_ws/build/dvlp_float/build/lib/dvlp_float
+copying dvlp_float/floating_site.py -> /home/bino/ros2_ws/build/dvlp_float/build/lib/dvlp_float
+running install
+running install_lib
+creating /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float
+copying /home/bino/ros2_ws/build/dvlp_float/build/lib/dvlp_float/__init__.py -> /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float
+copying /home/bino/ros2_ws/build/dvlp_float/build/lib/dvlp_float/floating_site.py -> /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float
+byte-compiling /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float/floating_site.py to floating_site.cpython-310.pyc
+running install_data
+creating /home/bino/ros2_ws/install/dvlp_float/share/ament_index
+creating /home/bino/ros2_ws/install/dvlp_float/share/ament_index/resource_index
+creating /home/bino/ros2_ws/install/dvlp_float/share/ament_index/resource_index/packages
+copying resource/dvlp_float -> /home/bino/ros2_ws/install/dvlp_float/share/ament_index/resource_index/packages
+copying package.xml -> /home/bino/ros2_ws/install/dvlp_float/share/dvlp_float
+running install_egg_info
+Copying ../../build/dvlp_float/dvlp_float.egg-info to /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/bino/ros2_ws/build/dvlp_float/install.log'

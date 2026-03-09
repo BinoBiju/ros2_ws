@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/convey_message/convey_message.egg-info/PKG-INFO
+../../build/convey_message/convey_message.egg-info/SOURCES.txt
+../../build/convey_message/convey_message.egg-info/dependency_links.txt
+../../build/convey_message/convey_message.egg-info/entry_points.txt
+../../build/convey_message/convey_message.egg-info/requires.txt
+../../build/convey_message/convey_message.egg-info/top_level.txt
+../../build/convey_message/convey_message.egg-info/zip-safe
+convey_message/__init__.py
+convey_message/messages.py
+convey_message/messages_client.py
+resource/convey_message
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

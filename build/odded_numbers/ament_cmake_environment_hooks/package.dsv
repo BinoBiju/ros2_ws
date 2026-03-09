@@ -1,0 +1,4 @@
+source;share/odded_numbers/local_setup.bash
+source;share/odded_numbers/local_setup.dsv
+source;share/odded_numbers/local_setup.sh
+source;share/odded_numbers/local_setup.zsh

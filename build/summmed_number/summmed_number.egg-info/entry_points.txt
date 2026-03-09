@@ -1,0 +1,4 @@
+[console_scripts]
+cltl = summmed_number.summing_clin:main
+indl = summmed_number.summing_inte:main
+

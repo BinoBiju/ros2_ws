@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from array_number/srv/ArrayedNumber.srv
+// generated code does not contain a copyright notice
+
+
+module array_number {
+  module srv {
+    struct ArrayedNumber_Request {
+      sequence<int32> numbers;
+    };
+    struct ArrayedNumber_Response {
+      sequence<int32> even_numbers;
+    };
+  };
+};

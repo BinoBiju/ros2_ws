@@ -1,0 +1,22 @@
+[1.755s] Invoking command in '/home/bino/ros2_ws/src/launch_file': PYTHONPATH=/home/bino/ros2_ws/build/launch_file/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/launch_file/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/launch_file build --build-base /home/bino/ros2_ws/build/launch_file/build install --record /home/bino/ros2_ws/build/launch_file/install.log --single-version-externally-managed install_data
+[2.403s] running egg_info
+[2.404s] writing ../../build/launch_file/launch_file.egg-info/PKG-INFO
+[2.405s] writing dependency_links to ../../build/launch_file/launch_file.egg-info/dependency_links.txt
+[2.406s] writing entry points to ../../build/launch_file/launch_file.egg-info/entry_points.txt
+[2.406s] writing requirements to ../../build/launch_file/launch_file.egg-info/requires.txt
+[2.406s] writing top-level names to ../../build/launch_file/launch_file.egg-info/top_level.txt
+[2.408s] reading manifest file '../../build/launch_file/launch_file.egg-info/SOURCES.txt'
+[2.410s] writing manifest file '../../build/launch_file/launch_file.egg-info/SOURCES.txt'
+[2.410s] running build
+[2.410s] running build_py
+[2.414s] running install
+[2.415s] running install_lib
+[2.416s] running install_data
+[2.416s] copying package.xml -> /home/bino/ros2_ws/install/launch_file/share/launch_file
+[2.417s] running install_egg_info
+[2.420s] removing '/home/bino/ros2_ws/install/launch_file/lib/python3.10/site-packages/launch_file-0.0.0-py3.10.egg-info' (and everything under it)
+[2.421s] Copying ../../build/launch_file/launch_file.egg-info to /home/bino/ros2_ws/install/launch_file/lib/python3.10/site-packages/launch_file-0.0.0-py3.10.egg-info
+[2.426s] running install_scripts
+[2.479s] Installing sim_pub =launch_file.pubbb:mainsim_sub script to /home/bino/ros2_ws/install/launch_file/lib/launch_file
+[2.480s] writing list of installed files to '/home/bino/ros2_ws/build/launch_file/install.log'
+[2.558s] Invoked command in '/home/bino/ros2_ws/src/launch_file' returned '0': PYTHONPATH=/home/bino/ros2_ws/build/launch_file/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/launch_file/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/launch_file build --build-base /home/bino/ros2_ws/build/launch_file/build install --record /home/bino/ros2_ws/build/launch_file/install.log --single-version-externally-managed install_data

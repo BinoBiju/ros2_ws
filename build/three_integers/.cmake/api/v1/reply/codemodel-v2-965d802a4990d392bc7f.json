@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-5c1e8a0fb29d5fec49f7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "three_integers__py",
+					"jsonFile" : "directory-three_integers__py-03dedb039294bbe3fd40.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/bino/ros2_ws/build/three_integers/three_integers__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "three_integers",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_three_integers_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_three_integers_egg-bca873e651d1c959b429.json",
+					"name" : "ament_cmake_python_build_three_integers_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_three_integers::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_three_integers-3a042a0e495bf6b620ed.json",
+					"name" : "ament_cmake_python_copy_three_integers",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers-4975cb6967ddd71fce00.json",
+					"name" : "three_integers",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__cpp-6ed344f23382ac71e839.json",
+					"name" : "three_integers__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "three_integers__py::@393074d73d4a105ca6c1",
+					"jsonFile" : "target-three_integers__py-d851f9393bd74949f1d7.json",
+					"name" : "three_integers__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_generator_c-d1016a2a147589e8e06f.json",
+					"name" : "three_integers__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_generator_py-dc062a3e9e6534361dcb.json",
+					"name" : "three_integers__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_typesupport_c-9cf1746c25236ca925fa.json",
+					"name" : "three_integers__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_typesupport_c__pyext-cb9dfaabbe3d7ad7f4c5.json",
+					"name" : "three_integers__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_typesupport_cpp-dbfd202003ca13002e0a.json",
+					"name" : "three_integers__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_typesupport_fastrtps_c-13ac3dd2a8b9aa5c73fd.json",
+					"name" : "three_integers__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_typesupport_fastrtps_c__pyext-f07d8b3ba1bfbb7ff1d6.json",
+					"name" : "three_integers__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_typesupport_fastrtps_cpp-9633f2c6e1674a0abe0f.json",
+					"name" : "three_integers__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_typesupport_introspection_c-0371949ce8016fdaff23.json",
+					"name" : "three_integers__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_typesupport_introspection_c__pyext-9e50a6b7a64b2e8ffe20.json",
+					"name" : "three_integers__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers__rosidl_typesupport_introspection_cpp-e9fd9a897886f9b20233.json",
+					"name" : "three_integers__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_integers_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_integers_uninstall-15dced33d6cce072e9c7.json",
+					"name" : "three_integers_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-5f817c8748ed90612925.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/bino/ros2_ws/build/three_integers",
+		"source" : "/home/bino/ros2_ws/src/three_integers"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

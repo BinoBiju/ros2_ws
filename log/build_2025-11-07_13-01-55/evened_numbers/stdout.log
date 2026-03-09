@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/evened_numbers/evened_numbers.egg-info/PKG-INFO
+writing dependency_links to ../../build/evened_numbers/evened_numbers.egg-info/dependency_links.txt
+writing entry points to ../../build/evened_numbers/evened_numbers.egg-info/entry_points.txt
+writing requirements to ../../build/evened_numbers/evened_numbers.egg-info/requires.txt
+writing top-level names to ../../build/evened_numbers/evened_numbers.egg-info/top_level.txt
+reading manifest file '../../build/evened_numbers/evened_numbers.egg-info/SOURCES.txt'
+writing manifest file '../../build/evened_numbers/evened_numbers.egg-info/SOURCES.txt'
+running build
+running build_py
+copying evened_numbers/ineven_sir.py -> /home/bino/ros2_ws/build/evened_numbers/build/lib/evened_numbers
+running install
+running install_lib
+copying /home/bino/ros2_ws/build/evened_numbers/build/lib/evened_numbers/ineven_sir.py -> /home/bino/ros2_ws/install/evened_numbers/lib/python3.10/site-packages/evened_numbers
+byte-compiling /home/bino/ros2_ws/install/evened_numbers/lib/python3.10/site-packages/evened_numbers/ineven_sir.py to ineven_sir.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/bino/ros2_ws/install/evened_numbers/lib/python3.10/site-packages/evened_numbers-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/evened_numbers/evened_numbers.egg-info to /home/bino/ros2_ws/install/evened_numbers/lib/python3.10/site-packages/evened_numbers-0.0.0-py3.10.egg-info
+running install_scripts
+Installing evn script to /home/bino/ros2_ws/install/evened_numbers/lib/evened_numbers
+Installing odde script to /home/bino/ros2_ws/install/evened_numbers/lib/evened_numbers
+writing list of installed files to '/home/bino/ros2_ws/build/evened_numbers/install.log'

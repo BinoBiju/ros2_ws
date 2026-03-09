@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "accept_number__py",
+		"source" : "/home/bino/ros2_ws/build/accept_number/accept_number__py"
+	}
+}

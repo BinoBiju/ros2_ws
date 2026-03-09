@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-abc01d0f8a515c7a55b3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "three_ints__py",
+					"jsonFile" : "directory-three_ints__py-3406cbf1bab0e7c4f11d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/bino/ros2_ws/build/three_ints/three_ints__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "three_ints",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_three_ints_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_three_ints_egg-ee6b547aad644d4e0e68.json",
+					"name" : "ament_cmake_python_build_three_ints_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_three_ints::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_three_ints-dd77940636037746faf6.json",
+					"name" : "ament_cmake_python_copy_three_ints",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints-7c102e0ce066d5befe65.json",
+					"name" : "three_ints",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__cpp-12a6f5e6b7b9bfb0eaa1.json",
+					"name" : "three_ints__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "three_ints__py::@12b57270892d3bd12fc4",
+					"jsonFile" : "target-three_ints__py-9419810b2ff70795aae4.json",
+					"name" : "three_ints__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_generator_c-f5bb7c738eadd848fc1f.json",
+					"name" : "three_ints__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_generator_py-95290508d171f7c09d4d.json",
+					"name" : "three_ints__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_typesupport_c-5b680f045044f60950c6.json",
+					"name" : "three_ints__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_typesupport_c__pyext-5d5321e0917d26e64aeb.json",
+					"name" : "three_ints__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_typesupport_cpp-4595caef0b452f417eeb.json",
+					"name" : "three_ints__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_typesupport_fastrtps_c-cce83e07ec0dd0529976.json",
+					"name" : "three_ints__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_typesupport_fastrtps_c__pyext-b5d56b53eadac3174f5d.json",
+					"name" : "three_ints__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_typesupport_fastrtps_cpp-f4ab14e9be9d78cd681d.json",
+					"name" : "three_ints__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_typesupport_introspection_c-6cd4be8f09626230d4d1.json",
+					"name" : "three_ints__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_typesupport_introspection_c__pyext-82a3a25d12b7307c1b5b.json",
+					"name" : "three_ints__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints__rosidl_typesupport_introspection_cpp-a3dfc454159c9ce08146.json",
+					"name" : "three_ints__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "three_ints_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-three_ints_uninstall-2bf360a3fb10a8d9437a.json",
+					"name" : "three_ints_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-314465c8e8d4c0af6dde.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/bino/ros2_ws/build/three_ints",
+		"source" : "/home/bino/ros2_ws/src/three_ints"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

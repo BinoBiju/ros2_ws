@@ -1,0 +1,4 @@
+source;share/combine_int/environment/ament_prefix_path.sh
+source;share/combine_int/environment/library_path.sh
+source;share/combine_int/environment/path.sh
+source;share/combine_int/environment/pythonpath.sh

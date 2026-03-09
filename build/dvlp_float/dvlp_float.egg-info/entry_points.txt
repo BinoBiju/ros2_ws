@@ -1,0 +1,4 @@
+[console_scripts]
+key_server = dvlp_float.floating_site:main
+sey_client = dvlp_float.floating_client:main
+

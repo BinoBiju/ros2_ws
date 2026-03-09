@@ -1,0 +1,4 @@
+[console_scripts]
+pune = lifecycle_pub_sub.pub:main
+sune = lifecycle_pub_sub.sub:main
+

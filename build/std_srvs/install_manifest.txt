@@ -1,0 +1,15 @@
+/home/bino/ros2_ws/install/std_srvs/share/ament_index/resource_index/package_run_dependencies/std_srvs
+/home/bino/ros2_ws/install/std_srvs/share/ament_index/resource_index/parent_prefix_path/std_srvs
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/environment/ament_prefix_path.sh
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/environment/ament_prefix_path.dsv
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/environment/path.sh
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/environment/path.dsv
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/local_setup.bash
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/local_setup.sh
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/local_setup.zsh
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/local_setup.dsv
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/package.dsv
+/home/bino/ros2_ws/install/std_srvs/share/ament_index/resource_index/packages/std_srvs
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/cmake/std_srvsConfig.cmake
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/cmake/std_srvsConfig-version.cmake
+/home/bino/ros2_ws/install/std_srvs/share/std_srvs/package.xml

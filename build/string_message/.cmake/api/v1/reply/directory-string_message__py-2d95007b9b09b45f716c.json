@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "string_message__py",
+		"source" : "/home/bino/ros2_ws/build/string_message/string_message__py"
+	}
+}

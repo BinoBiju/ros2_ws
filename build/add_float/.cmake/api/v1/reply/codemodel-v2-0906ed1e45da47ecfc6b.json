@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-362b203732f4e3d8080a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "add_float__py",
+					"jsonFile" : "directory-add_float__py-a7355ec3feada8973e20.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/bino/ros2_ws/build/add_float/add_float__py",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "add_float",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float-109627983c5ece95d0de.json",
+					"name" : "add_float",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__cpp-ad67253214478bacb180.json",
+					"name" : "add_float__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "add_float__py::@05b4c597b4e6ed79a8ae",
+					"jsonFile" : "target-add_float__py-ddf5ee39e806ad3dc3c0.json",
+					"name" : "add_float__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_generator_c-79e470570126c34e5f2b.json",
+					"name" : "add_float__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_generator_py-bffe7c713e47d229b235.json",
+					"name" : "add_float__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_typesupport_c-3aacaed06fbf44d13ea6.json",
+					"name" : "add_float__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_typesupport_c__pyext-750234c69665bca1ff03.json",
+					"name" : "add_float__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_typesupport_cpp-0b9d527ef7dd3789058b.json",
+					"name" : "add_float__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_typesupport_fastrtps_c-9a6e41b388bb6c9c955f.json",
+					"name" : "add_float__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_typesupport_fastrtps_c__pyext-7a63476b515ae29cd60c.json",
+					"name" : "add_float__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_typesupport_fastrtps_cpp-470376ee9db6d90af81e.json",
+					"name" : "add_float__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_typesupport_introspection_c-d22aa26b225664f2953d.json",
+					"name" : "add_float__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_typesupport_introspection_c__pyext-fdc0ee1d960f2c993a00.json",
+					"name" : "add_float__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float__rosidl_typesupport_introspection_cpp-595505c47d60ccd5af2b.json",
+					"name" : "add_float__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "add_float_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_float_uninstall-062a6d1c8a7e0fbd32c3.json",
+					"name" : "add_float_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_add_float_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_add_float_egg-a01b53c5200e15eb8a74.json",
+					"name" : "ament_cmake_python_build_add_float_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_add_float::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_add_float-fe9cf96dcbd0e910018e.json",
+					"name" : "ament_cmake_python_copy_add_float",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-ab0d41ce082328f9b748.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/bino/ros2_ws/build/add_float",
+		"source" : "/home/bino/ros2_ws/src/add_float"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

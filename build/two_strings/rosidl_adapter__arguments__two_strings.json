@@ -1,0 +1,6 @@
+{
+  "package_name": "two_strings",
+  "non_idl_tuples": [
+    "/home/bino/ros2_ws/src/two_strings:srv/TwoStringed.srv"
+  ]
+}

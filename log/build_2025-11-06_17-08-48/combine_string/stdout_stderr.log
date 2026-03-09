@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/combine_string/combine_string.egg-info
+writing ../../build/combine_string/combine_string.egg-info/PKG-INFO
+writing dependency_links to ../../build/combine_string/combine_string.egg-info/dependency_links.txt
+writing entry points to ../../build/combine_string/combine_string.egg-info/entry_points.txt
+writing requirements to ../../build/combine_string/combine_string.egg-info/requires.txt
+writing top-level names to ../../build/combine_string/combine_string.egg-info/top_level.txt
+writing manifest file '../../build/combine_string/combine_string.egg-info/SOURCES.txt'
+reading manifest file '../../build/combine_string/combine_string.egg-info/SOURCES.txt'
+writing manifest file '../../build/combine_string/combine_string.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/bino/ros2_ws/build/combine_string/build
+creating /home/bino/ros2_ws/build/combine_string/build/lib
+creating /home/bino/ros2_ws/build/combine_string/build/lib/combine_string
+copying combine_string/__init__.py -> /home/bino/ros2_ws/build/combine_string/build/lib/combine_string
+copying combine_string/com_int.py -> /home/bino/ros2_ws/build/combine_string/build/lib/combine_string
+running install
+running install_lib
+creating /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string
+copying /home/bino/ros2_ws/build/combine_string/build/lib/combine_string/__init__.py -> /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string
+copying /home/bino/ros2_ws/build/combine_string/build/lib/combine_string/com_int.py -> /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string
+byte-compiling /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string/com_int.py to com_int.cpython-310.pyc
+running install_data
+creating /home/bino/ros2_ws/install/combine_string/share/ament_index
+creating /home/bino/ros2_ws/install/combine_string/share/ament_index/resource_index
+creating /home/bino/ros2_ws/install/combine_string/share/ament_index/resource_index/packages
+copying resource/combine_string -> /home/bino/ros2_ws/install/combine_string/share/ament_index/resource_index/packages
+copying package.xml -> /home/bino/ros2_ws/install/combine_string/share/combine_string
+running install_egg_info
+Copying ../../build/combine_string/combine_string.egg-info to /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string-0.0.0-py3.10.egg-info
+running install_scripts
+Installing inte_server script to /home/bino/ros2_ws/install/combine_string/lib/combine_string
+writing list of installed files to '/home/bino/ros2_ws/build/combine_string/install.log'

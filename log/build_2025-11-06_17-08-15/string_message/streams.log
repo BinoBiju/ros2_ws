@@ -1,0 +1,23 @@
+[0.040s] Invoking command in '/home/bino/ros2_ws/build/string_message': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/string_message -- -j2 -l2
+[0.384s] [  3%] Built target string_message__cpp
+[0.398s] [ 12%] Built target string_message__rosidl_generator_c
+[0.434s] [ 12%] Built target ament_cmake_python_copy_string_message
+[0.463s] [ 22%] Built target string_message__rosidl_typesupport_cpp
+[0.487s] [ 32%] Built target string_message__rosidl_typesupport_fastrtps_c
+[0.498s] [ 41%] Built target string_message__rosidl_typesupport_introspection_c
+[0.517s] [ 51%] Built target string_message__rosidl_typesupport_c
+[0.557s] [ 61%] Built target string_message__rosidl_typesupport_fastrtps_cpp
+[0.582s] [ 70%] Built target string_message__rosidl_typesupport_introspection_cpp
+[0.613s] [ 70%] Built target string_message
+[0.640s] [ 74%] Built target string_message__py
+[0.708s] [ 80%] Built target string_message__rosidl_generator_py
+[0.767s] [ 87%] Built target string_message__rosidl_typesupport_fastrtps_c__pyext
+[0.797s] [ 93%] Built target string_message__rosidl_typesupport_introspection_c__pyext
+[0.831s] [100%] Built target string_message__rosidl_typesupport_c__pyext
+[0.920s] running egg_info
+[0.921s] writing string_message.egg-info/PKG-INFO
+[0.921s] writing dependency_links to string_message.egg-info/dependency_links.txt
+[0.922s] writing top-level names to string_message.egg-info/top_level.txt
+[0.928s] reading manifest file 'string_message.egg-info/SOURCES.txt'
+[0.931s] writing manifest file 'string_message.egg-info/SOURCES.txt'
+[0.982s] [100%] Built target ament_cmake_python_build_string_message_egg

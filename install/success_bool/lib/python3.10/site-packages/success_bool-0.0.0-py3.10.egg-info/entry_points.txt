@@ -1,0 +1,4 @@
+[console_scripts]
+motor_clin = success_bool.bool_clin:main
+motor_servered = success_bool.bool_srv:main
+

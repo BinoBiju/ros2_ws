@@ -1,0 +1,8 @@
+setup.py
+array_number/__init__.py
+array_number.egg-info/PKG-INFO
+array_number.egg-info/SOURCES.txt
+array_number.egg-info/dependency_links.txt
+array_number.egg-info/top_level.txt
+array_number/srv/__init__.py
+array_number/srv/_arrayed_number.py

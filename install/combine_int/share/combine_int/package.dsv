@@ -1,0 +1,11 @@
+source;share/combine_int/hook/cmake_prefix_path.ps1
+source;share/combine_int/hook/cmake_prefix_path.dsv
+source;share/combine_int/hook/cmake_prefix_path.sh
+source;share/combine_int/hook/ld_library_path_lib.ps1
+source;share/combine_int/hook/ld_library_path_lib.dsv
+source;share/combine_int/hook/ld_library_path_lib.sh
+source;share/combine_int/local_setup.bash
+source;share/combine_int/local_setup.dsv
+source;share/combine_int/local_setup.ps1
+source;share/combine_int/local_setup.sh
+source;share/combine_int/local_setup.zsh

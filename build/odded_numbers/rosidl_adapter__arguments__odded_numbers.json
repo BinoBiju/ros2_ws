@@ -1,0 +1,6 @@
+{
+  "package_name": "odded_numbers",
+  "non_idl_tuples": [
+    "/home/bino/ros2_ws/src/odded_numbers:srv/GetOddEven.srv"
+  ]
+}

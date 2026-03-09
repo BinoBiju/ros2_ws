@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from string_message/srv/HelloMessage.srv
+// generated code does not contain a copyright notice
+
+
+module string_message {
+  module srv {
+    struct HelloMessage_Request {
+      string request_text;
+    };
+    struct HelloMessage_Response {
+      string response_text;
+    };
+  };
+};

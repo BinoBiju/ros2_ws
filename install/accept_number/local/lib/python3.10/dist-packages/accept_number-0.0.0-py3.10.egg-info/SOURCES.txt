@@ -1,0 +1,8 @@
+setup.py
+accept_number/__init__.py
+accept_number.egg-info/PKG-INFO
+accept_number.egg-info/SOURCES.txt
+accept_number.egg-info/dependency_links.txt
+accept_number.egg-info/top_level.txt
+accept_number/srv/__init__.py
+accept_number/srv/_accepted_number.py

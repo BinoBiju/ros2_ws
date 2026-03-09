@@ -1,0 +1,5 @@
+[console_scripts]
+add_three_ints_cliented = add_three_ints_py.add_three_client:main
+add_three_ints_server = add_three_ints_py.add_three_ints:main
+addpara = add_three_ints_py.addpara_client:main
+

@@ -1,0 +1,25 @@
+[1.568s] Invoking command in '/home/bino/ros2_ws/src/combine_string': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/cpp_pubsub LD_LIBRARY_PATH=/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/string_message/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/combine_string/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/combine_string build --build-base /home/bino/ros2_ws/build/combine_string/build install --record /home/bino/ros2_ws/build/combine_string/install.log --single-version-externally-managed install_data
+[2.076s] running egg_info
+[2.077s] writing ../../build/combine_string/combine_string.egg-info/PKG-INFO
+[2.078s] writing dependency_links to ../../build/combine_string/combine_string.egg-info/dependency_links.txt
+[2.079s] writing entry points to ../../build/combine_string/combine_string.egg-info/entry_points.txt
+[2.079s] writing requirements to ../../build/combine_string/combine_string.egg-info/requires.txt
+[2.080s] writing top-level names to ../../build/combine_string/combine_string.egg-info/top_level.txt
+[2.086s] reading manifest file '../../build/combine_string/combine_string.egg-info/SOURCES.txt'
+[2.087s] writing manifest file '../../build/combine_string/combine_string.egg-info/SOURCES.txt'
+[2.087s] running build
+[2.090s] running build_py
+[2.094s] copying combine_string/com_int.py -> /home/bino/ros2_ws/build/combine_string/build/lib/combine_string
+[2.094s] running install
+[2.094s] running install_lib
+[2.096s] copying /home/bino/ros2_ws/build/combine_string/build/lib/combine_string/com_int.py -> /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string
+[2.098s] byte-compiling /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string/com_int.py to com_int.cpython-310.pyc
+[2.099s] running install_data
+[2.102s] running install_egg_info
+[2.107s] removing '/home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string-0.0.0-py3.10.egg-info' (and everything under it)
+[2.109s] Copying ../../build/combine_string/combine_string.egg-info to /home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages/combine_string-0.0.0-py3.10.egg-info
+[2.110s] running install_scripts
+[2.177s] Installing inte_server script to /home/bino/ros2_ws/install/combine_string/lib/combine_string
+[2.178s] Installing str_client script to /home/bino/ros2_ws/install/combine_string/lib/combine_string
+[2.180s] writing list of installed files to '/home/bino/ros2_ws/build/combine_string/install.log'
+[2.243s] Invoked command in '/home/bino/ros2_ws/src/combine_string' returned '0': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/combine_int:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/cpp_pubsub LD_LIBRARY_PATH=/home/bino/ros2_ws/install/combine_int/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/string_message/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/combine_string/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/combine_string/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/combine_string build --build-base /home/bino/ros2_ws/build/combine_string/build install --record /home/bino/ros2_ws/build/combine_string/install.log --single-version-externally-managed install_data

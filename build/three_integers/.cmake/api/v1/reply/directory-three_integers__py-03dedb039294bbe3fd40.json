@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "three_integers__py",
+		"source" : "/home/bino/ros2_ws/build/three_integers/three_integers__py"
+	}
+}

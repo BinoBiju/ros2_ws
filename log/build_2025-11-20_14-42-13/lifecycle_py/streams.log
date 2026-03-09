@@ -1,0 +1,25 @@
+[1.574s] Invoking command in '/home/bino/ros2_ws/src/lifecycle_py': PYTHONPATH=/home/bino/ros2_ws/build/lifecycle_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/lifecycle_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lifecycle_py build --build-base /home/bino/ros2_ws/build/lifecycle_py/build install --record /home/bino/ros2_ws/build/lifecycle_py/install.log --single-version-externally-managed install_data
+[2.306s] running egg_info
+[2.307s] writing ../../build/lifecycle_py/lifecycle_py.egg-info/PKG-INFO
+[2.308s] writing dependency_links to ../../build/lifecycle_py/lifecycle_py.egg-info/dependency_links.txt
+[2.308s] writing entry points to ../../build/lifecycle_py/lifecycle_py.egg-info/entry_points.txt
+[2.309s] writing requirements to ../../build/lifecycle_py/lifecycle_py.egg-info/requires.txt
+[2.309s] writing top-level names to ../../build/lifecycle_py/lifecycle_py.egg-info/top_level.txt
+[2.313s] reading manifest file '../../build/lifecycle_py/lifecycle_py.egg-info/SOURCES.txt'
+[2.316s] writing manifest file '../../build/lifecycle_py/lifecycle_py.egg-info/SOURCES.txt'
+[2.316s] running build
+[2.317s] running build_py
+[2.318s] copying lifecycle_py/lifecycle.py -> /home/bino/ros2_ws/build/lifecycle_py/build/lib/lifecycle_py
+[2.319s] running install
+[2.320s] running install_lib
+[2.322s] copying /home/bino/ros2_ws/build/lifecycle_py/build/lib/lifecycle_py/lifecycle.py -> /home/bino/ros2_ws/install/lifecycle_py/lib/python3.10/site-packages/lifecycle_py
+[2.325s] byte-compiling /home/bino/ros2_ws/install/lifecycle_py/lib/python3.10/site-packages/lifecycle_py/lifecycle.py to lifecycle.cpython-310.pyc
+[2.326s] running install_data
+[2.327s] running install_egg_info
+[2.331s] Sorry: IndentationError: unindent does not match any outer indentation level (lifecycle.py, line 32)
+[2.336s] removing '/home/bino/ros2_ws/install/lifecycle_py/lib/python3.10/site-packages/lifecycle_py-0.0.0-py3.10.egg-info' (and everything under it)
+[2.337s] Copying ../../build/lifecycle_py/lifecycle_py.egg-info to /home/bino/ros2_ws/install/lifecycle_py/lib/python3.10/site-packages/lifecycle_py-0.0.0-py3.10.egg-info
+[2.343s] running install_scripts
+[2.451s] Installing lifese script to /home/bino/ros2_ws/install/lifecycle_py/lib/lifecycle_py
+[2.452s] writing list of installed files to '/home/bino/ros2_ws/build/lifecycle_py/install.log'
+[2.621s] Invoked command in '/home/bino/ros2_ws/src/lifecycle_py' returned '0': PYTHONPATH=/home/bino/ros2_ws/build/lifecycle_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/lifecycle_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lifecycle_py build --build-base /home/bino/ros2_ws/build/lifecycle_py/build install --record /home/bino/ros2_ws/build/lifecycle_py/install.log --single-version-externally-managed install_data

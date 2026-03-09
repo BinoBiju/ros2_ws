@@ -1,0 +1,151 @@
+[0.063s] Invoking command in '/home/bino/ros2_ws/build/string_message': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/string_message -- -j2 -l2
+[0.310s] [  3%] Built target string_message__cpp
+[0.338s] [ 12%] Built target string_message__rosidl_generator_c
+[0.465s] [ 22%] Built target string_message__rosidl_typesupport_cpp
+[0.479s] [ 22%] Built target ament_cmake_python_copy_string_message
+[0.573s] [ 32%] Built target string_message__rosidl_typesupport_introspection_c
+[0.577s] [ 41%] Built target string_message__rosidl_typesupport_fastrtps_c
+[0.802s] [ 51%] Built target string_message__rosidl_typesupport_c
+[0.857s] [ 61%] Built target string_message__rosidl_typesupport_fastrtps_cpp
+[0.919s] [ 70%] Built target string_message__rosidl_typesupport_introspection_cpp
+[1.041s] [ 70%] Built target string_message
+[1.173s] [ 74%] Built target string_message__py
+[1.328s] [ 80%] Built target string_message__rosidl_generator_py
+[1.496s] [ 87%] Built target string_message__rosidl_typesupport_fastrtps_c__pyext
+[1.643s] [ 93%] Built target string_message__rosidl_typesupport_introspection_c__pyext
+[1.812s] [100%] Built target string_message__rosidl_typesupport_c__pyext
+[2.327s] running egg_info
+[2.330s] writing string_message.egg-info/PKG-INFO
+[2.335s] writing dependency_links to string_message.egg-info/dependency_links.txt
+[2.335s] writing top-level names to string_message.egg-info/top_level.txt
+[2.347s] reading manifest file 'string_message.egg-info/SOURCES.txt'
+[2.347s] writing manifest file 'string_message.egg-info/SOURCES.txt'
+[2.501s] [100%] Built target ament_cmake_python_build_string_message_egg
+[2.580s] Invoked command in '/home/bino/ros2_ws/build/string_message' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --build /home/bino/ros2_ws/build/string_message -- -j2 -l2
+[2.587s] Invoking command in '/home/bino/ros2_ws/build/string_message': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/string_message
+[2.622s] -- Install configuration: ""
+[2.622s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/ament_index/resource_index/rosidl_interfaces/string_message
+[2.622s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message
+[2.622s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/msg
+[2.622s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/msg/rosidl_generator_c__visibility_control.h
+[2.622s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__type_support.h
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__struct.h
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__functions.h
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__functions.c
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/hello_message.h
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/environment/library_path.sh
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/environment/library_path.dsv
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/lib/libstring_message__rosidl_generator_c.so
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/msg
+[2.626s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.631s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv
+[2.631s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail
+[2.631s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__rosidl_typesupport_fastrtps_c.h
+[2.631s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/lib/libstring_message__rosidl_typesupport_fastrtps_c.so
+[2.631s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message
+[2.631s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/msg
+[2.631s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.631s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv
+[2.631s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail
+[2.632s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__rosidl_typesupport_introspection_c.h
+[2.632s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__type_support.c
+[2.632s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/lib/libstring_message__rosidl_typesupport_introspection_c.so
+[2.635s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/lib/libstring_message__rosidl_typesupport_c.so
+[2.635s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message
+[2.635s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/msg
+[2.638s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__builder.hpp
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__traits.hpp
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__type_support.hpp
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__struct.hpp
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/hello_message.hpp
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/msg
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.639s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv
+[2.645s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail
+[2.645s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__rosidl_typesupport_fastrtps_cpp.hpp
+[2.645s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/dds_fastrtps
+[2.645s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/lib/libstring_message__rosidl_typesupport_fastrtps_cpp.so
+[2.645s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message
+[2.645s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv
+[2.645s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail
+[2.646s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__rosidl_typesupport_introspection_cpp.hpp
+[2.646s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/include/string_message/string_message/srv/detail/hello_message__type_support.cpp
+[2.646s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/lib/libstring_message__rosidl_typesupport_introspection_cpp.so
+[2.646s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/lib/libstring_message__rosidl_typesupport_cpp.so
+[2.646s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/environment/pythonpath.sh
+[2.646s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/environment/pythonpath.dsv
+[2.646s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message-0.0.0-py3.10.egg-info
+[2.646s] -- Installing: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message-0.0.0-py3.10.egg-info/PKG-INFO
+[2.646s] -- Installing: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.646s] -- Installing: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.646s] -- Installing: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message-0.0.0-py3.10.egg-info/top_level.txt
+[2.646s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message
+[2.650s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/__init__.py
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/_string_message_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/string_message_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/libstring_message__rosidl_generator_py.so
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/srv
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/srv/__init__.py
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/srv/_hello_message_s.c
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/srv/_hello_message.py
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/_string_message_s.ep.rosidl_typesupport_c.c
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/string_message_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.651s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/_string_message_s.ep.rosidl_typesupport_introspection_c.c
+[2.652s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/string_message_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.852s] Listing '/home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message'...
+[2.852s] Listing '/home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/srv'...
+[2.870s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/string_message_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.870s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/string_message_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.870s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages/string_message/string_message_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.870s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/lib/libstring_message__rosidl_generator_py.so
+[2.870s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/srv/HelloMessage.idl
+[2.870s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/srv/HelloMessage.srv
+[2.870s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/srv/HelloMessage_Request.msg
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/srv/HelloMessage_Response.msg
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/ament_index/resource_index/package_run_dependencies/string_message
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/ament_index/resource_index/parent_prefix_path/string_message
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/environment/ament_prefix_path.sh
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/environment/ament_prefix_path.dsv
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/environment/path.sh
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/environment/path.dsv
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/local_setup.bash
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/local_setup.sh
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/local_setup.zsh
+[2.871s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/local_setup.dsv
+[2.871s] -- Installing: /home/bino/ros2_ws/install/string_message/share/string_message/package.dsv
+[2.878s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/ament_index/resource_index/packages/string_message
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/export_string_message__rosidl_generator_cExport.cmake
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/export_string_message__rosidl_generator_cExport-noconfig.cmake
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/export_string_message__rosidl_typesupport_fastrtps_cExport.cmake
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/export_string_message__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/string_message__rosidl_typesupport_introspection_cExport.cmake
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/string_message__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/string_message__rosidl_typesupport_cExport.cmake
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/string_message__rosidl_typesupport_cExport-noconfig.cmake
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/export_string_message__rosidl_generator_cppExport.cmake
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/export_string_message__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.879s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/export_string_message__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.880s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/string_message__rosidl_typesupport_introspection_cppExport.cmake
+[2.880s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/string_message__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.880s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/string_message__rosidl_typesupport_cppExport.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/string_message__rosidl_typesupport_cppExport-noconfig.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/export_string_message__rosidl_generator_pyExport.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/export_string_message__rosidl_generator_pyExport-noconfig.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/rosidl_cmake-extras.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/ament_cmake_export_libraries-extras.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/ament_cmake_export_targets-extras.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.888s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/string_messageConfig.cmake
+[2.889s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/cmake/string_messageConfig-version.cmake
+[2.889s] -- Up-to-date: /home/bino/ros2_ws/install/string_message/share/string_message/package.xml
+[2.928s] Invoked command in '/home/bino/ros2_ws/build/string_message' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bino/ros2_ws/install/added_strings:/home/bino/ros2_ws/install/add_three_ints_py:/home/bino/ros2_ws/install/answer_integer:/home/bino/ros2_ws/install/summmed_number:/home/bino/ros2_ws/install/convey_message:/home/bino/ros2_ws/install/sting_number:/home/bino/ros2_ws/install/py_pubsub:/home/bino/ros2_ws/install/evened_numbers:/home/bino/ros2_ws/install/filter_number:/home/bino/ros2_ws/install/dvlp_float:/home/bino/ros2_ws/install/combine_string:/opt/ros/humble /usr/bin/cmake --install /home/bino/ros2_ws/build/string_message

@@ -1,0 +1,22 @@
+[1.530s] Invoking command in '/home/bino/ros2_ws/src/custom_msg_py': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/custom_msg_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/custom_msg_pkg LD_LIBRARY_PATH=/home/bino/ros2_ws/install/custom_msg_pkg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/custom_msg_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/custom_msg_py/lib/python3.10/site-packages:/home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/custom_msg_py build --build-base /home/bino/ros2_ws/build/custom_msg_py/build install --record /home/bino/ros2_ws/build/custom_msg_py/install.log --single-version-externally-managed install_data
+[2.011s] running egg_info
+[2.013s] writing ../../build/custom_msg_py/custom_msg_py.egg-info/PKG-INFO
+[2.013s] writing dependency_links to ../../build/custom_msg_py/custom_msg_py.egg-info/dependency_links.txt
+[2.014s] writing entry points to ../../build/custom_msg_py/custom_msg_py.egg-info/entry_points.txt
+[2.015s] writing requirements to ../../build/custom_msg_py/custom_msg_py.egg-info/requires.txt
+[2.015s] writing top-level names to ../../build/custom_msg_py/custom_msg_py.egg-info/top_level.txt
+[2.018s] reading manifest file '../../build/custom_msg_py/custom_msg_py.egg-info/SOURCES.txt'
+[2.018s] writing manifest file '../../build/custom_msg_py/custom_msg_py.egg-info/SOURCES.txt'
+[2.018s] running build
+[2.019s] running build_py
+[2.020s] running install
+[2.020s] running install_lib
+[2.022s] running install_data
+[2.032s] running install_egg_info
+[2.032s] removing '/home/bino/ros2_ws/install/custom_msg_py/lib/python3.10/site-packages/custom_msg_py-0.0.0-py3.10.egg-info' (and everything under it)
+[2.032s] Copying ../../build/custom_msg_py/custom_msg_py.egg-info to /home/bino/ros2_ws/install/custom_msg_py/lib/python3.10/site-packages/custom_msg_py-0.0.0-py3.10.egg-info
+[2.033s] running install_scripts
+[2.078s] Installing cons script to /home/bino/ros2_ws/install/custom_msg_py/lib/custom_msg_py
+[2.079s] Installing sins script to /home/bino/ros2_ws/install/custom_msg_py/lib/custom_msg_py
+[2.081s] writing list of installed files to '/home/bino/ros2_ws/build/custom_msg_py/install.log'
+[2.132s] Invoked command in '/home/bino/ros2_ws/src/custom_msg_py' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/custom_msg_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/custom_msg_pkg LD_LIBRARY_PATH=/home/bino/ros2_ws/install/custom_msg_pkg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/custom_msg_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/custom_msg_py/lib/python3.10/site-packages:/home/bino/ros2_ws/install/custom_msg_pkg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/custom_msg_py build --build-base /home/bino/ros2_ws/build/custom_msg_py/build install --record /home/bino/ros2_ws/build/custom_msg_py/install.log --single-version-externally-managed install_data

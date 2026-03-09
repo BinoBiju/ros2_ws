@@ -1,0 +1,22 @@
+[2.355s] Invoking command in '/home/bino/ros2_ws/src/convey_message': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/string_message:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/string_message LD_LIBRARY_PATH=/home/bino/ros2_ws/install/string_message/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/convey_message/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages:/home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/convey_message build --build-base /home/bino/ros2_ws/build/convey_message/build install --record /home/bino/ros2_ws/build/convey_message/install.log --single-version-externally-managed install_data
+[3.062s] running egg_info
+[3.069s] writing ../../build/convey_message/convey_message.egg-info/PKG-INFO
+[3.069s] writing dependency_links to ../../build/convey_message/convey_message.egg-info/dependency_links.txt
+[3.070s] writing entry points to ../../build/convey_message/convey_message.egg-info/entry_points.txt
+[3.070s] writing requirements to ../../build/convey_message/convey_message.egg-info/requires.txt
+[3.073s] writing top-level names to ../../build/convey_message/convey_message.egg-info/top_level.txt
+[3.077s] reading manifest file '../../build/convey_message/convey_message.egg-info/SOURCES.txt'
+[3.081s] writing manifest file '../../build/convey_message/convey_message.egg-info/SOURCES.txt'
+[3.081s] running build
+[3.081s] running build_py
+[3.082s] running install
+[3.082s] running install_lib
+[3.086s] running install_data
+[3.091s] running install_egg_info
+[3.094s] removing '/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages/convey_message-0.0.0-py3.10.egg-info' (and everything under it)
+[3.095s] Copying ../../build/convey_message/convey_message.egg-info to /home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages/convey_message-0.0.0-py3.10.egg-info
+[3.099s] running install_scripts
+[3.157s] Installing string_client script to /home/bino/ros2_ws/install/convey_message/lib/convey_message
+[3.165s] Installing string_server script to /home/bino/ros2_ws/install/convey_message/lib/convey_message
+[3.165s] writing list of installed files to '/home/bino/ros2_ws/build/convey_message/install.log'
+[3.263s] Invoked command in '/home/bino/ros2_ws/src/convey_message' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/string_message:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/string_message LD_LIBRARY_PATH=/home/bino/ros2_ws/install/string_message/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/convey_message/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/convey_message/lib/python3.10/site-packages:/home/bino/ros2_ws/install/string_message/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/convey_message build --build-base /home/bino/ros2_ws/build/convey_message/build install --record /home/bino/ros2_ws/build/convey_message/install.log --single-version-externally-managed install_data

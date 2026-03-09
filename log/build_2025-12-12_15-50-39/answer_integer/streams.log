@@ -1,0 +1,22 @@
+[1.899s] Invoking command in '/home/bino/ros2_ws/src/answer_integer': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/three_integers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/three_integers LD_LIBRARY_PATH=/home/bino/ros2_ws/install/three_integers/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/answer_integer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/answer_integer/lib/python3.10/site-packages:/home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/answer_integer build --build-base /home/bino/ros2_ws/build/answer_integer/build install --record /home/bino/ros2_ws/build/answer_integer/install.log --single-version-externally-managed install_data
+[2.443s] running egg_info
+[2.447s] writing ../../build/answer_integer/answer_integer.egg-info/PKG-INFO
+[2.447s] writing dependency_links to ../../build/answer_integer/answer_integer.egg-info/dependency_links.txt
+[2.447s] writing entry points to ../../build/answer_integer/answer_integer.egg-info/entry_points.txt
+[2.448s] writing requirements to ../../build/answer_integer/answer_integer.egg-info/requires.txt
+[2.455s] writing top-level names to ../../build/answer_integer/answer_integer.egg-info/top_level.txt
+[2.455s] reading manifest file '../../build/answer_integer/answer_integer.egg-info/SOURCES.txt'
+[2.455s] writing manifest file '../../build/answer_integer/answer_integer.egg-info/SOURCES.txt'
+[2.456s] running build
+[2.456s] running build_py
+[2.457s] running install
+[2.457s] running install_lib
+[2.461s] running install_data
+[2.461s] running install_egg_info
+[2.465s] removing '/home/bino/ros2_ws/install/answer_integer/lib/python3.10/site-packages/answer_integer-0.0.0-py3.10.egg-info' (and everything under it)
+[2.472s] Copying ../../build/answer_integer/answer_integer.egg-info to /home/bino/ros2_ws/install/answer_integer/lib/python3.10/site-packages/answer_integer-0.0.0-py3.10.egg-info
+[2.472s] running install_scripts
+[2.512s] Installing abhi script to /home/bino/ros2_ws/install/answer_integer/lib/answer_integer
+[2.513s] Installing ftma script to /home/bino/ros2_ws/install/answer_integer/lib/answer_integer
+[2.514s] writing list of installed files to '/home/bino/ros2_ws/build/answer_integer/install.log'
+[2.589s] Invoked command in '/home/bino/ros2_ws/src/answer_integer' returned '0': AMENT_PREFIX_PATH=/home/bino/ros2_ws/install/three_integers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/three_integers LD_LIBRARY_PATH=/home/bino/ros2_ws/install/three_integers/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bino/ros2_ws/build/answer_integer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/answer_integer/lib/python3.10/site-packages:/home/bino/ros2_ws/install/three_integers/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/answer_integer build --build-base /home/bino/ros2_ws/build/answer_integer/build install --record /home/bino/ros2_ws/build/answer_integer/install.log --single-version-externally-managed install_data

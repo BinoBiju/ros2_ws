@@ -1,0 +1,22 @@
+[0.947s] Invoking command in '/home/bino/ros2_ws/src/dvlp_float': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/add_float:/home/bino/ros2_ws/install/two_strings:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/three_integers:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/odded_numbers:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int LD_LIBRARY_PATH=/home/bino/ros2_ws/install/add_float/lib:/home/bino/ros2_ws/install/two_strings/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/three_integers/lib:/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/odded_numbers/lib:/home/bino/ros2_ws/install/combine_int/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/dvlp_float/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dvlp_float build --build-base /home/bino/ros2_ws/build/dvlp_float/build install --record /home/bino/ros2_ws/build/dvlp_float/install.log --single-version-externally-managed install_data
+[1.541s] running egg_info
+[1.542s] writing ../../build/dvlp_float/dvlp_float.egg-info/PKG-INFO
+[1.543s] writing dependency_links to ../../build/dvlp_float/dvlp_float.egg-info/dependency_links.txt
+[1.543s] writing entry points to ../../build/dvlp_float/dvlp_float.egg-info/entry_points.txt
+[1.543s] writing requirements to ../../build/dvlp_float/dvlp_float.egg-info/requires.txt
+[1.544s] writing top-level names to ../../build/dvlp_float/dvlp_float.egg-info/top_level.txt
+[1.547s] reading manifest file '../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt'
+[1.547s] writing manifest file '../../build/dvlp_float/dvlp_float.egg-info/SOURCES.txt'
+[1.547s] running build
+[1.547s] running build_py
+[1.548s] running install
+[1.548s] running install_lib
+[1.549s] running install_data
+[1.550s] running install_egg_info
+[1.561s] removing '/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float-0.0.0-py3.10.egg-info' (and everything under it)
+[1.561s] Copying ../../build/dvlp_float/dvlp_float.egg-info to /home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages/dvlp_float-0.0.0-py3.10.egg-info
+[1.561s] running install_scripts
+[1.581s] Installing key_server script to /home/bino/ros2_ws/install/dvlp_float/lib/dvlp_float
+[1.581s] Installing sey_client script to /home/bino/ros2_ws/install/dvlp_float/lib/dvlp_float
+[1.582s] writing list of installed files to '/home/bino/ros2_ws/build/dvlp_float/install.log'
+[1.738s] Invoked command in '/home/bino/ros2_ws/src/dvlp_float' returned '0': CMAKE_PREFIX_PATH=/home/bino/ros2_ws/install/add_float:/home/bino/ros2_ws/install/two_strings:/home/bino/ros2_ws/install/three_ints:/home/bino/ros2_ws/install/three_integers:/home/bino/ros2_ws/install/string_message:/home/bino/ros2_ws/install/odded_numbers:/home/bino/ros2_ws/install/cpp_pubsub:/home/bino/ros2_ws/install/combine_int LD_LIBRARY_PATH=/home/bino/ros2_ws/install/add_float/lib:/home/bino/ros2_ws/install/two_strings/lib:/home/bino/ros2_ws/install/three_ints/lib:/home/bino/ros2_ws/install/three_integers/lib:/home/bino/ros2_ws/install/string_message/lib:/home/bino/ros2_ws/install/odded_numbers/lib:/home/bino/ros2_ws/install/combine_int/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/bino/ros2_ws/build/dvlp_float/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/ros2_ws/install/dvlp_float/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dvlp_float build --build-base /home/bino/ros2_ws/build/dvlp_float/build install --record /home/bino/ros2_ws/build/dvlp_float/install.log --single-version-externally-managed install_data

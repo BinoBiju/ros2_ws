@@ -1,0 +1,9 @@
+/home/bino/ros2_ws/build/std_srvs/CMakeFiles/uninstall.dir
+/home/bino/ros2_ws/build/std_srvs/CMakeFiles/std_srvs_uninstall.dir
+/home/bino/ros2_ws/build/std_srvs/CMakeFiles/test.dir
+/home/bino/ros2_ws/build/std_srvs/CMakeFiles/edit_cache.dir
+/home/bino/ros2_ws/build/std_srvs/CMakeFiles/rebuild_cache.dir
+/home/bino/ros2_ws/build/std_srvs/CMakeFiles/list_install_components.dir
+/home/bino/ros2_ws/build/std_srvs/CMakeFiles/install.dir
+/home/bino/ros2_ws/build/std_srvs/CMakeFiles/install/local.dir
+/home/bino/ros2_ws/build/std_srvs/CMakeFiles/install/strip.dir

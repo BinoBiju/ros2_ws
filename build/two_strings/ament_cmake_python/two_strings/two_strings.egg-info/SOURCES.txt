@@ -1,0 +1,8 @@
+setup.py
+two_strings/__init__.py
+two_strings.egg-info/PKG-INFO
+two_strings.egg-info/SOURCES.txt
+two_strings.egg-info/dependency_links.txt
+two_strings.egg-info/top_level.txt
+two_strings/srv/__init__.py
+two_strings/srv/_two_stringed.py

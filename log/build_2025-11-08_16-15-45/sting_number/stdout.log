@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/sting_number/sting_number.egg-info
+writing ../../build/sting_number/sting_number.egg-info/PKG-INFO
+writing dependency_links to ../../build/sting_number/sting_number.egg-info/dependency_links.txt
+writing entry points to ../../build/sting_number/sting_number.egg-info/entry_points.txt
+writing requirements to ../../build/sting_number/sting_number.egg-info/requires.txt
+writing top-level names to ../../build/sting_number/sting_number.egg-info/top_level.txt
+writing manifest file '../../build/sting_number/sting_number.egg-info/SOURCES.txt'
+reading manifest file '../../build/sting_number/sting_number.egg-info/SOURCES.txt'
+writing manifest file '../../build/sting_number/sting_number.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/bino/ros2_ws/build/sting_number/build
+creating /home/bino/ros2_ws/build/sting_number/build/lib
+creating /home/bino/ros2_ws/build/sting_number/build/lib/sting_number
+copying sting_number/bin_sir.py -> /home/bino/ros2_ws/build/sting_number/build/lib/sting_number
+copying sting_number/__init__.py -> /home/bino/ros2_ws/build/sting_number/build/lib/sting_number
+running install
+running install_lib
+creating /home/bino/ros2_ws/install/sting_number/lib/python3.10/site-packages/sting_number
+copying /home/bino/ros2_ws/build/sting_number/build/lib/sting_number/bin_sir.py -> /home/bino/ros2_ws/install/sting_number/lib/python3.10/site-packages/sting_number
+copying /home/bino/ros2_ws/build/sting_number/build/lib/sting_number/__init__.py -> /home/bino/ros2_ws/install/sting_number/lib/python3.10/site-packages/sting_number
+byte-compiling /home/bino/ros2_ws/install/sting_number/lib/python3.10/site-packages/sting_number/bin_sir.py to bin_sir.cpython-310.pyc
+byte-compiling /home/bino/ros2_ws/install/sting_number/lib/python3.10/site-packages/sting_number/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/bino/ros2_ws/install/sting_number/share/ament_index
+creating /home/bino/ros2_ws/install/sting_number/share/ament_index/resource_index
+creating /home/bino/ros2_ws/install/sting_number/share/ament_index/resource_index/packages
+copying resource/sting_number -> /home/bino/ros2_ws/install/sting_number/share/ament_index/resource_index/packages
+copying package.xml -> /home/bino/ros2_ws/install/sting_number/share/sting_number
+running install_egg_info
+Copying ../../build/sting_number/sting_number.egg-info to /home/bino/ros2_ws/install/sting_number/lib/python3.10/site-packages/sting_number-0.0.0-py3.10.egg-info
+running install_scripts
+Installing bib script to /home/bino/ros2_ws/install/sting_number/lib/sting_number
+writing list of installed files to '/home/bino/ros2_ws/build/sting_number/install.log'

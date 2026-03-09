@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from add_float/srv/FloatInts.srv
+// generated code does not contain a copyright notice
+
+
+module add_float {
+  module srv {
+    struct FloatInts_Request {
+      int32 a;
+
+      float b;
+    };
+    struct FloatInts_Response {
+      float result;
+    };
+  };
+};

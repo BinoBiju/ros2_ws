@@ -1,0 +1,4 @@
+source;share/string_message/local_setup.bash
+source;share/string_message/local_setup.dsv
+source;share/string_message/local_setup.sh
+source;share/string_message/local_setup.zsh

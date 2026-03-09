@@ -1,0 +1,4 @@
+[console_scripts]
+sim_pub = launch_file.pubbb:main
+sim_sub = launch_file.subbb:main
+
